@@ -1,0 +1,423 @@
+# =====================================================================
+# MULTI-SERVER EXECUTABLE HASH SCANNER
+# PowerShell / Offline / No External Modules Required
+# =====================================================================
+#
+# Changes in this version:
+#   1. Skips Event Logs / *.evtx entirely.
+#   2. Uses a runspace pool to scan multiple server folders in parallel.
+#   3. Deduplicates by the exact hash value across ALL servers.
+#   4. Reports every unique hash, the servers it appeared on, and source paths.
+#
+# Example:
+#   SERVER01 -> netbanner.exe -> AAAA
+#   SERVER02 -> netbanner.exe -> AAAA
+#   SERVER03 -> netbanner.exe -> BBBB
+#   SERVER10 -> netbanner.exe -> CCCC
+#
+# Final result: netbanner.exe = 3 unique hashes
+# =====================================================================
+
+# =============================
+# CONFIGURATION
+# =============================
+
+# Top-level folder containing one subfolder per server.
+$RootFolder = "C:\Users\admin\Documents\Collection"
+
+# Output report file.
+$OutputFile = "executable_hash_report.txt"
+
+# Number of servers to scan at the same time.
+# Start with 4. If the laptop handles it well, try 6 or 8.
+$MaxThreads = 4
+
+# Number of lines before/after an executable occurrence to inspect for hashes.
+$ContextLines = 5
+
+# =============================
+# EXECUTABLES TO SEARCH FOR
+# =============================
+
+# Copy/paste executable names here.
+$Executables = @(
+    "powershell.exe"
+    "cmd.exe"
+    "netbanner.exe"
+)
+
+# =============================
+# FILE TYPES TO SEARCH
+# =============================
+
+$AllowedExtensions = @(
+    ".txt"
+    ".log"
+    ".csv"
+    ".json"
+    ".xml"
+    ".yaml"
+    ".yml"
+    ".conf"
+    ".cfg"
+)
+
+# =============================
+# EVENT LOG / CATEGORY EXCLUSIONS
+# =============================
+
+$ExcludedDirectoryNames = @(
+    "event logs"
+    "eventlogs"
+    "event_logs"
+    "windows event logs"
+    "winevent"
+    "evtx"
+)
+
+# =============================
+# VALIDATE ROOT FOLDER
+# =============================
+
+if (-not (Test-Path -LiteralPath $RootFolder -PathType Container)) {
+    Write-Host ""
+    Write-Host "[!] ERROR: Root folder does not exist:"
+    Write-Host "    $RootFolder"
+    Write-Host ""
+    exit 1
+}
+
+# =============================
+# FIND SERVER FOLDERS
+# =============================
+
+$ServerFolders = Get-ChildItem `
+    -LiteralPath $RootFolder `
+    -Directory `
+    -ErrorAction Stop
+
+if ($ServerFolders.Count -eq 0) {
+    Write-Host ""
+    Write-Host "[!] No server folders found beneath:"
+    Write-Host "    $RootFolder"
+    Write-Host ""
+    exit 1
+}
+
+# =============================
+# RUNSPACE WORKER SCRIPT
+# =============================
+
+$ScanServerScript = {
+    param(
+        [string]$ServerPath,
+        [string]$ServerName,
+        [string[]]$Executables,
+        [string[]]$AllowedExtensions,
+        [string[]]$ExcludedDirectoryNames,
+        [int]$ContextLines
+    )
+
+    $HashPatterns = [ordered]@{
+        "SHA512" = '\b[a-fA-F0-9]{128}\b'
+        "SHA256" = '\b[a-fA-F0-9]{64}\b'
+        "SHA1"   = '\b[a-fA-F0-9]{40}\b'
+        "MD5"    = '\b[a-fA-F0-9]{32}\b'
+    }
+
+    function Test-ExcludedPath {
+        param([string]$Path)
+
+        if ([System.IO.Path]::GetExtension($Path) -ieq ".evtx") {
+            return $true
+        }
+
+        $Parts = $Path -split '[\\/]'
+        foreach ($Part in $Parts) {
+            foreach ($ExcludedName in $ExcludedDirectoryNames) {
+                if ($Part.Trim() -ieq $ExcludedName) {
+                    return $true
+                }
+            }
+        }
+
+        return $false
+    }
+
+    $ServerResults = New-Object System.Collections.ArrayList
+    $FilesChecked = 0
+
+    $Files = Get-ChildItem `
+        -LiteralPath $ServerPath `
+        -File `
+        -Recurse `
+        -ErrorAction SilentlyContinue |
+        Where-Object {
+            (-not (Test-ExcludedPath -Path $_.FullName)) -and
+            ($AllowedExtensions -contains $_.Extension.ToLower())
+        }
+
+    foreach ($File in $Files) {
+        $FilesChecked++
+
+        try {
+            $Lines = Get-Content `
+                -LiteralPath $File.FullName `
+                -ErrorAction Stop
+        }
+        catch {
+            continue
+        }
+
+        for ($LineIndex = 0; $LineIndex -lt $Lines.Count; $LineIndex++) {
+            $CurrentLine = [string]$Lines[$LineIndex]
+
+            foreach ($Executable in $Executables) {
+                $ExecutablePattern = [regex]::Escape($Executable)
+
+                if ($CurrentLine -notmatch $ExecutablePattern) {
+                    continue
+                }
+
+                $StartIndex = [Math]::Max(0, $LineIndex - $ContextLines)
+                $EndIndex = [Math]::Min($Lines.Count - 1, $LineIndex + $ContextLines)
+                $ContextText = ($Lines[$StartIndex..$EndIndex] -join "`n")
+
+                foreach ($HashType in $HashPatterns.Keys) {
+                    $Pattern = $HashPatterns[$HashType]
+                    $HashMatches = [regex]::Matches($ContextText, $Pattern)
+
+                    foreach ($HashMatch in $HashMatches) {
+                        $HashValue = $HashMatch.Value.ToLower()
+
+                        [void]$ServerResults.Add(
+                            [PSCustomObject]@{
+                                Executable = $Executable
+                                HashType = $HashType
+                                Hash = $HashValue
+                                Server = $ServerName
+                                SourceFile = $File.FullName
+                                Line = $LineIndex + 1
+                                Entry = $CurrentLine.Trim()
+                            }
+                        )
+                    }
+                }
+            }
+        }
+    }
+
+    [PSCustomObject]@{
+        Server = $ServerName
+        FilesChecked = $FilesChecked
+        Findings = $ServerResults
+    }
+}
+
+# =============================
+# CREATE RUNSPACE POOL
+# =============================
+
+Write-Host ""
+Write-Host ("=" * 72)
+Write-Host "MULTI-SERVER EXECUTABLE HASH SCANNER"
+Write-Host ("=" * 72)
+Write-Host ""
+Write-Host "Root Folder: $RootFolder"
+Write-Host "Servers found: $($ServerFolders.Count)"
+Write-Host "Parallel server scans: $MaxThreads"
+Write-Host "Event Logs: SKIPPED"
+Write-Host ""
+
+$RunspacePool = [runspacefactory]::CreateRunspacePool(1, $MaxThreads)
+$RunspacePool.Open()
+
+$Jobs = New-Object System.Collections.ArrayList
+
+foreach ($ServerFolder in $ServerFolders) {
+    Write-Host "[+] Queuing server: $($ServerFolder.Name)"
+
+    $PowerShell = [powershell]::Create()
+    $PowerShell.RunspacePool = $RunspacePool
+
+    [void]$PowerShell.AddScript($ScanServerScript)
+    [void]$PowerShell.AddArgument($ServerFolder.FullName)
+    [void]$PowerShell.AddArgument($ServerFolder.Name)
+    [void]$PowerShell.AddArgument($Executables)
+    [void]$PowerShell.AddArgument($AllowedExtensions)
+    [void]$PowerShell.AddArgument($ExcludedDirectoryNames)
+    [void]$PowerShell.AddArgument($ContextLines)
+
+    $Handle = $PowerShell.BeginInvoke()
+
+    [void]$Jobs.Add(
+        [PSCustomObject]@{
+            Server = $ServerFolder.Name
+            PowerShell = $PowerShell
+            Handle = $Handle
+        }
+    )
+}
+
+# =============================
+# COLLECT RESULTS
+# =============================
+
+$AllFindings = New-Object System.Collections.ArrayList
+$TotalFilesChecked = 0
+
+foreach ($Job in $Jobs) {
+    $Result = $Job.PowerShell.EndInvoke($Job.Handle)
+
+    foreach ($ServerResult in $Result) {
+        Write-Host "[+] Completed: $($ServerResult.Server) - Files checked: $($ServerResult.FilesChecked)"
+        $TotalFilesChecked += $ServerResult.FilesChecked
+
+        foreach ($Finding in $ServerResult.Findings) {
+            [void]$AllFindings.Add($Finding)
+        }
+    }
+
+    $Job.PowerShell.Dispose()
+}
+
+$RunspacePool.Close()
+$RunspacePool.Dispose()
+
+# =============================
+# BUILD REPORT
+# =============================
+
+$Report = New-Object System.Collections.Generic.List[string]
+
+$Report.Add("=" * 90)
+$Report.Add("MULTI-SERVER EXECUTABLE HASH REPORT")
+$Report.Add("=" * 90)
+$Report.Add("")
+$Report.Add("Root Directory:")
+$Report.Add($RootFolder)
+$Report.Add("")
+$Report.Add("Servers Scanned: $($ServerFolders.Count)")
+$Report.Add("Files Checked: $TotalFilesChecked")
+$Report.Add("Event Log Files / Categories: SKIPPED")
+$Report.Add("")
+
+foreach ($Executable in $Executables) {
+    $Report.Add("")
+    $Report.Add("=" * 90)
+    $Report.Add("EXECUTABLE: $Executable")
+    $Report.Add("=" * 90)
+
+    $ExecutableFindings = @(
+        $AllFindings |
+        Where-Object { $_.Executable -ieq $Executable }
+    )
+
+    if ($ExecutableFindings.Count -eq 0) {
+        $Report.Add("")
+        $Report.Add("No hashes found.")
+        continue
+    }
+
+    # Group by the EXACT hash value.
+    # Same hash on multiple servers counts only once.
+    $UniqueHashGroups = @(
+        $ExecutableFindings |
+        Group-Object -Property Hash |
+        Sort-Object Name
+    )
+
+    $Report.Add("")
+    $Report.Add("TOTAL UNIQUE HASH VALUES: $($UniqueHashGroups.Count)")
+
+    foreach ($HashGroup in $UniqueHashGroups) {
+        $HashValue = $HashGroup.Name
+        $HashType = ($HashGroup.Group | Select-Object -First 1).HashType
+
+        $ServersWithHash = @(
+            $HashGroup.Group |
+            Select-Object -ExpandProperty Server -Unique |
+            Sort-Object
+        )
+
+        $Report.Add("")
+        $Report.Add("-" * 90)
+        $Report.Add("HASH TYPE   : $HashType")
+        $Report.Add("HASH        : $HashValue")
+        $Report.Add("SERVERS     : $($ServersWithHash -join ', ')")
+        $Report.Add("SERVER COUNT: $($ServersWithHash.Count)")
+        $Report.Add("")
+        $Report.Add("SOURCE LOCATIONS:")
+
+        $UniqueLocations = @(
+            $HashGroup.Group |
+            Sort-Object Server, SourceFile, Line -Unique
+        )
+
+        foreach ($Location in $UniqueLocations) {
+            $Report.Add("")
+            $Report.Add("  Server: $($Location.Server)")
+            $Report.Add("  File  : $($Location.SourceFile)")
+            $Report.Add("  Line  : $($Location.Line)")
+            $Report.Add("  Entry : $($Location.Entry)")
+        }
+    }
+}
+
+# =============================
+# SUMMARY
+# =============================
+
+$Report.Add("")
+$Report.Add("")
+$Report.Add("=" * 90)
+$Report.Add("SUMMARY - TRUE UNIQUE HASH VALUES ACROSS ALL SERVERS")
+$Report.Add("=" * 90)
+$Report.Add("")
+
+foreach ($Executable in $Executables) {
+    $ExecutableFindings = @(
+        $AllFindings |
+        Where-Object { $_.Executable -ieq $Executable }
+    )
+
+    $UniqueHashCount = @(
+        $ExecutableFindings |
+        Select-Object -ExpandProperty Hash -Unique
+    ).Count
+
+    $Report.Add("${Executable}: $UniqueHashCount unique hash value(s)")
+}
+
+# =============================
+# SAVE REPORT
+# =============================
+
+$OutputPath = Join-Path -Path $RootFolder -ChildPath $OutputFile
+
+try {
+    $Report |
+        Out-File `
+            -LiteralPath $OutputPath `
+            -Encoding UTF8 `
+            -Force
+
+    Write-Host ""
+    Write-Host ("=" * 72)
+    Write-Host "SCAN COMPLETE"
+    Write-Host ("=" * 72)
+    Write-Host ""
+    Write-Host "Servers scanned : $($ServerFolders.Count)"
+    Write-Host "Files checked   : $TotalFilesChecked"
+    Write-Host "Event Logs      : SKIPPED"
+    Write-Host ""
+    Write-Host "[+] Report created:"
+    Write-Host "    $OutputPath"
+    Write-Host ""
+}
+catch {
+    Write-Host ""
+    Write-Host "[!] ERROR: Could not write report."
+    Write-Host "    $($_.Exception.Message)"
+    Write-Host ""
+}

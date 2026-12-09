@@ -1,0 +1,504 @@
+# ============================================================
+# EXECUTABLE HASH SCANNER - POWERSHELL
+# ============================================================
+#
+# Purpose:
+# Recursively scan one server folder and all category files
+# beneath it for specified executable names.
+#
+# For each executable found, the script searches nearby lines
+# for MD5, SHA1, SHA256, and SHA512-looking hash values.
+#
+# Output includes:
+#   - Executable name
+#   - Unique hashes found
+#   - Hash type
+#   - Source file path
+#   - Line number where the executable was found
+#   - Matching line text
+#
+# No external modules required.
+# Works offline with built-in PowerShell.
+# ============================================================
+
+
+# ============================================================
+# CONFIGURATION
+# ============================================================
+
+# Change this to the folder for ONE server.
+#
+# Example:
+# $ServerFolder = "C:\Server_Data\SERVER01"
+#
+$ServerFolder = "C:\Server_Data\SERVER01"
+
+
+# Output report name.
+$OutputFile = "executable_hash_report.txt"
+
+
+# Number of lines before and after an executable occurrence
+# to inspect for nearby hash values.
+$ContextLines = 5
+
+
+# ============================================================
+# EXECUTABLES TO SEARCH FOR
+# ============================================================
+
+# ------------------------------------------------------------
+# COPY / PASTE YOUR EXECUTABLE NAMES INTO THIS SECTION.
+#
+# Remove the # characters when you are ready to use the list.
+#
+# Example:
+#
+# $Executables = @(
+#     "powershell.exe"
+#     "cmd.exe"
+#     "svchost.exe"
+#     "rundll32.exe"
+#     "certutil.exe"
+#     "regsvr32.exe"
+# )
+# ------------------------------------------------------------
+
+
+# Temporary example list.
+# DELETE OR COMMENT THIS OUT once you add your real list.
+
+$Executables = @(
+    "powershell.exe"
+    "cmd.exe"
+)
+
+
+# ============================================================
+# FILE TYPES TO SEARCH
+# ============================================================
+
+$AllowedExtensions = @(
+    ".txt"
+    ".log"
+    ".csv"
+    ".json"
+    ".xml"
+    ".yaml"
+    ".yml"
+    ".conf"
+    ".cfg"
+)
+
+
+# ============================================================
+# HASH REGULAR EXPRESSIONS
+# ============================================================
+
+# MD5    = 32 hexadecimal characters
+# SHA1   = 40 hexadecimal characters
+# SHA256 = 64 hexadecimal characters
+# SHA512 = 128 hexadecimal characters
+
+$HashPatterns = [ordered]@{
+    "SHA512" = '\b[a-fA-F0-9]{128}\b'
+    "SHA256" = '\b[a-fA-F0-9]{64}\b'
+    "SHA1"   = '\b[a-fA-F0-9]{40}\b'
+    "MD5"    = '\b[a-fA-F0-9]{32}\b'
+}
+
+
+# ============================================================
+# RESULTS STORAGE
+# ============================================================
+
+# Each executable gets:
+#   Hashes    = unique hashes by type
+#   Locations = source file locations
+
+$Results = @{}
+
+
+foreach ($Executable in $Executables) {
+
+    $Results[$Executable] = @{
+        Hashes = @{
+            MD5    = New-Object System.Collections.Generic.HashSet[string]
+            SHA1   = New-Object System.Collections.Generic.HashSet[string]
+            SHA256 = New-Object System.Collections.Generic.HashSet[string]
+            SHA512 = New-Object System.Collections.Generic.HashSet[string]
+        }
+
+        Locations = New-Object System.Collections.ArrayList
+    }
+}
+
+
+# ============================================================
+# VALIDATE SERVER FOLDER
+# ============================================================
+
+if (-not (Test-Path -LiteralPath $ServerFolder)) {
+
+    Write-Host ""
+    Write-Host "[!] ERROR: Server folder does not exist:"
+    Write-Host "    $ServerFolder"
+    Write-Host ""
+
+    exit 1
+}
+
+
+# ============================================================
+# START SCAN
+# ============================================================
+
+Write-Host ""
+Write-Host ("=" * 70)
+Write-Host "Executable Hash Scanner"
+Write-Host ("=" * 70)
+
+Write-Host ""
+Write-Host "Server Folder:"
+Write-Host $ServerFolder
+
+Write-Host ""
+Write-Host "Searching for:"
+
+foreach ($Executable in $Executables) {
+    Write-Host "  - $Executable"
+}
+
+Write-Host ""
+Write-Host "Beginning scan..."
+Write-Host ""
+
+
+$FilesChecked = 0
+$MatchesFound = 0
+
+
+# ============================================================
+# GET ALL FILES RECURSIVELY
+# ============================================================
+
+$Files = Get-ChildItem `
+    -LiteralPath $ServerFolder `
+    -File `
+    -Recurse `
+    -ErrorAction SilentlyContinue |
+    Where-Object {
+        $AllowedExtensions -contains $_.Extension.ToLower()
+    }
+
+
+foreach ($File in $Files) {
+
+    $FilesChecked++
+
+    Write-Host "[+] Checking: $($File.FullName)"
+
+
+    # --------------------------------------------------------
+    # READ FILE
+    # --------------------------------------------------------
+
+    try {
+
+        $Lines = Get-Content `
+            -LiteralPath $File.FullName `
+            -ErrorAction Stop
+
+    }
+    catch {
+
+        Write-Host "[!] Could not read: $($File.FullName)"
+        Write-Host "    $($_.Exception.Message)"
+
+        continue
+    }
+
+
+    # --------------------------------------------------------
+    # SEARCH EACH LINE
+    # --------------------------------------------------------
+
+    for ($LineIndex = 0; $LineIndex -lt $Lines.Count; $LineIndex++) {
+
+        $CurrentLine = [string]$Lines[$LineIndex]
+
+
+        foreach ($Executable in $Executables) {
+
+            # Escape executable name so dots and other regex
+            # characters are treated literally.
+
+            $ExecutablePattern = [regex]::Escape($Executable)
+
+
+            if ($CurrentLine -match $ExecutablePattern) {
+
+                # ------------------------------------------------
+                # DEFINE CONTEXT WINDOW
+                # ------------------------------------------------
+
+                $StartIndex = [Math]::Max(
+                    0,
+                    $LineIndex - $ContextLines
+                )
+
+                $EndIndex = [Math]::Min(
+                    $Lines.Count - 1,
+                    $LineIndex + $ContextLines
+                )
+
+
+                $ContextText = (
+                    $Lines[$StartIndex..$EndIndex] -join "`n"
+                )
+
+
+                $HashFoundNearExecutable = $false
+
+
+                # ------------------------------------------------
+                # SEARCH CONTEXT FOR HASHES
+                # ------------------------------------------------
+
+                foreach ($HashType in $HashPatterns.Keys) {
+
+                    $Pattern = $HashPatterns[$HashType]
+
+                    $Matches = [regex]::Matches(
+                        $ContextText,
+                        $Pattern
+                    )
+
+
+                    foreach ($Match in $Matches) {
+
+                        $HashValue = $Match.Value.ToLower()
+
+                        # Add() returns true only if hash is new.
+                        [void]$Results[$Executable].Hashes[$HashType].Add(
+                            $HashValue
+                        )
+
+                        $HashFoundNearExecutable = $true
+                    }
+                }
+
+
+                # ------------------------------------------------
+                # SAVE LOCATION IF HASH WAS FOUND
+                # ------------------------------------------------
+
+                if ($HashFoundNearExecutable) {
+
+                    $MatchesFound++
+
+                    $LocationRecord = [PSCustomObject]@{
+                        File = $File.FullName
+                        Line = $LineIndex + 1
+                        Text = $CurrentLine.Trim()
+                    }
+
+
+                    [void]$Results[$Executable].Locations.Add(
+                        $LocationRecord
+                    )
+                }
+            }
+        }
+    }
+}
+
+
+# ============================================================
+# BUILD OUTPUT PATH
+# ============================================================
+
+$OutputPath = Join-Path `
+    -Path $ServerFolder `
+    -ChildPath $OutputFile
+
+
+# ============================================================
+# WRITE REPORT
+# ============================================================
+
+$Report = New-Object System.Collections.Generic.List[string]
+
+
+$Report.Add("=" * 80)
+$Report.Add("EXECUTABLE HASH REPORT")
+$Report.Add("=" * 80)
+$Report.Add("")
+$Report.Add("Server Directory:")
+$Report.Add($ServerFolder)
+$Report.Add("")
+
+
+foreach ($Executable in $Executables) {
+
+    $Report.Add("")
+    $Report.Add("=" * 80)
+    $Report.Add("EXECUTABLE: $Executable")
+    $Report.Add("=" * 80)
+
+
+    $TotalHashes = 0
+
+    foreach ($HashType in @(
+        "MD5",
+        "SHA1",
+        "SHA256",
+        "SHA512"
+    )) {
+
+        $TotalHashes += $Results[$Executable].Hashes[$HashType].Count
+    }
+
+
+    if ($TotalHashes -eq 0) {
+
+        $Report.Add("")
+        $Report.Add("No hashes found.")
+
+        continue
+    }
+
+
+    # --------------------------------------------------------
+    # HASHES
+    # --------------------------------------------------------
+
+    $Report.Add("")
+    $Report.Add("HASHES FOUND")
+    $Report.Add("-" * 80)
+
+
+    foreach ($HashType in @(
+        "MD5",
+        "SHA1",
+        "SHA256",
+        "SHA512"
+    )) {
+
+        $Hashes = $Results[$Executable].Hashes[$HashType]
+
+
+        if ($Hashes.Count -eq 0) {
+            continue
+        }
+
+
+        $Report.Add("")
+        $Report.Add("${HashType}:")
+
+
+        foreach ($HashValue in ($Hashes | Sort-Object)) {
+
+            $Report.Add(
+                "    $HashValue"
+            )
+        }
+    }
+
+
+    # --------------------------------------------------------
+    # SOURCE LOCATIONS
+    # --------------------------------------------------------
+
+    $Report.Add("")
+    $Report.Add("")
+    $Report.Add("SOURCE LOCATIONS")
+    $Report.Add("-" * 80)
+
+
+    foreach ($Location in $Results[$Executable].Locations) {
+
+        $Report.Add("")
+        $Report.Add(
+            "File: $($Location.File)"
+        )
+
+        $Report.Add(
+            "Line: $($Location.Line)"
+        )
+
+        $Report.Add(
+            "Entry: $($Location.Text)"
+        )
+    }
+}
+
+
+# ============================================================
+# SUMMARY
+# ============================================================
+
+$Report.Add("")
+$Report.Add("")
+$Report.Add("=" * 80)
+$Report.Add("SUMMARY")
+$Report.Add("=" * 80)
+$Report.Add("")
+
+
+foreach ($Executable in $Executables) {
+
+    $TotalHashes = 0
+
+
+    foreach ($HashType in @(
+        "MD5",
+        "SHA1",
+        "SHA256",
+        "SHA512"
+    )) {
+
+        $TotalHashes += $Results[$Executable].Hashes[$HashType].Count
+    }
+
+
+    $Report.Add(
+        "${Executable}: $TotalHashes unique hashes"
+    )
+}
+
+
+# ============================================================
+# SAVE REPORT
+# ============================================================
+
+try {
+
+    $Report | Out-File `
+        -LiteralPath $OutputPath `
+        -Encoding UTF8 `
+        -Force
+
+
+    Write-Host ""
+    Write-Host ("=" * 70)
+    Write-Host "SCAN COMPLETE"
+    Write-Host ("=" * 70)
+
+    Write-Host ""
+    Write-Host "Files checked: $FilesChecked"
+    Write-Host "Executable/hash matches: $MatchesFound"
+
+    Write-Host ""
+    Write-Host "[+] Report created:"
+    Write-Host "    $OutputPath"
+    Write-Host ""
+
+}
+catch {
+
+    Write-Host ""
+    Write-Host "[!] ERROR: Could not write report."
+    Write-Host "    $($_.Exception.Message)"
+    Write-Host ""
+}

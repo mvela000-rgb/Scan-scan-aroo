@@ -1,0 +1,420 @@
+import os
+import re
+from collections import defaultdict
+
+
+# ============================================================
+# CONFIGURATION
+# ============================================================
+
+# Folder containing the files/categories for ONE server.
+#
+# Example:
+# SERVER_FOLDER = r"C:\Server_Data\SERVER01"
+#
+# Linux example:
+# SERVER_FOLDER = "/home/user/server_data/SERVER01"
+#
+SERVER_FOLDER = r"C:\Server_Data\SERVER01"
+
+
+# Name of the output report.
+OUTPUT_FILE = "executable_hash_report.txt"
+
+
+# ============================================================
+# EXECUTABLES TO SEARCH FOR
+# ============================================================
+
+# ------------------------------------------------------------
+# COPY / PASTE YOUR EXECUTABLE NAMES INTO THIS SECTION.
+#
+# Remove the # from the lines when you are ready to use them.
+#
+# Example:
+#
+# EXECUTABLES = [
+#     "powershell.exe",
+#     "cmd.exe",
+#     "svchost.exe",
+#     "rundll32.exe",
+#     "certutil.exe",
+#     "regsvr32.exe",
+# ]
+# ------------------------------------------------------------
+
+
+# Temporary example list.
+# DELETE OR COMMENT THIS OUT once you uncomment your real list.
+
+EXECUTABLES = [
+    "powershell.exe",
+    "cmd.exe",
+]
+
+
+# ============================================================
+# HASH REGEX
+# ============================================================
+
+# Common Windows/file hash lengths:
+#
+# MD5    = 32 hexadecimal characters
+# SHA1   = 40 hexadecimal characters
+# SHA256 = 64 hexadecimal characters
+# SHA512 = 128 hexadecimal characters
+
+HASH_PATTERNS = {
+    "MD5": re.compile(r"\b[a-fA-F0-9]{32}\b"),
+    "SHA1": re.compile(r"\b[a-fA-F0-9]{40}\b"),
+    "SHA256": re.compile(r"\b[a-fA-F0-9]{64}\b"),
+    "SHA512": re.compile(r"\b[a-fA-F0-9]{128}\b"),
+}
+
+
+# ============================================================
+# SETTINGS
+# ============================================================
+
+# Number of lines before/after an executable occurrence
+# that should be searched for hashes.
+CONTEXT_LINES = 5
+
+
+# File extensions that the script should attempt to read.
+ALLOWED_EXTENSIONS = (
+    ".txt",
+    ".log",
+    ".csv",
+    ".json",
+    ".xml",
+    ".yaml",
+    ".yml",
+    ".conf",
+    ".cfg",
+)
+
+
+# ============================================================
+# FUNCTIONS
+# ============================================================
+
+def extract_hashes(text):
+    """
+    Search supplied text for MD5, SHA1, SHA256, and SHA512 hashes.
+    """
+    hashes = defaultdict(set)
+
+    for hash_type in ["SHA512", "SHA256", "SHA1", "MD5"]:
+        matches = HASH_PATTERNS[hash_type].findall(text)
+
+        for match in matches:
+            hashes[hash_type].add(match.lower())
+
+    return hashes
+
+
+def merge_hashes(destination, source):
+    """
+    Add hashes from one dictionary into another.
+    """
+    for hash_type, values in source.items():
+        destination[hash_type].update(values)
+
+
+def scan_file(file_path, executables):
+    """
+    Search one file for the requested executables.
+
+    When an executable is found, inspect several surrounding
+    lines for hash values.
+    """
+    findings = {}
+
+    try:
+        with open(
+            file_path,
+            "r",
+            encoding="utf-8",
+            errors="ignore"
+        ) as f:
+            lines = f.readlines()
+
+    except Exception as e:
+        print(f"[!] Could not read: {file_path}")
+        print(f"    Error: {e}")
+        return findings
+
+    for line_number, line in enumerate(lines):
+        lower_line = line.lower()
+
+        for executable in executables:
+            executable_lower = executable.lower()
+
+            if executable_lower in lower_line:
+                start = max(
+                    0,
+                    line_number - CONTEXT_LINES
+                )
+
+                end = min(
+                    len(lines),
+                    line_number + CONTEXT_LINES + 1
+                )
+
+                context = "".join(lines[start:end])
+                discovered_hashes = extract_hashes(context)
+
+                if discovered_hashes:
+                    if executable not in findings:
+                        findings[executable] = {
+                            "hashes": defaultdict(set),
+                            "locations": []
+                        }
+
+                    merge_hashes(
+                        findings[executable]["hashes"],
+                        discovered_hashes
+                    )
+
+                    findings[executable]["locations"].append({
+                        "file": file_path,
+                        "line": line_number + 1,
+                        "text": line.strip()
+                    })
+
+    return findings
+
+
+def merge_findings(master_results, file_results):
+    """
+    Combine results from individual files into the server-wide
+    results dictionary.
+    """
+    for executable, data in file_results.items():
+        if executable not in master_results:
+            master_results[executable] = {
+                "hashes": defaultdict(set),
+                "locations": []
+            }
+
+        merge_hashes(
+            master_results[executable]["hashes"],
+            data["hashes"]
+        )
+
+        master_results[executable]["locations"].extend(
+            data["locations"]
+        )
+
+
+def scan_server(server_folder):
+    """
+    Recursively scan every category/subfolder belonging to a
+    server.
+    """
+    results = {}
+
+    print("=" * 70)
+    print("Executable Hash Scanner")
+    print("=" * 70)
+
+    print(f"\nServer Folder:")
+    print(server_folder)
+
+    print("\nSearching for:")
+
+    for executable in EXECUTABLES:
+        print(f"  - {executable}")
+
+    print("\nBeginning scan...\n")
+
+    files_checked = 0
+
+    for root, directories, files in os.walk(server_folder):
+        for filename in files:
+            file_path = os.path.join(
+                root,
+                filename
+            )
+
+            if not filename.lower().endswith(
+                ALLOWED_EXTENSIONS
+            ):
+                continue
+
+            files_checked += 1
+
+            print(
+                f"[+] Checking: {file_path}"
+            )
+
+            file_results = scan_file(
+                file_path,
+                EXECUTABLES
+            )
+
+            merge_findings(
+                results,
+                file_results
+            )
+
+    print(
+        f"\nScan complete. Files checked: {files_checked}"
+    )
+
+    return results
+
+
+def write_report(results, server_folder):
+    """
+    Write findings to a text file.
+    """
+    output_path = os.path.join(
+        server_folder,
+        OUTPUT_FILE
+    )
+
+    with open(
+        output_path,
+        "w",
+        encoding="utf-8"
+    ) as report:
+
+        report.write(
+            "=" * 80 + "\n"
+        )
+
+        report.write(
+            "EXECUTABLE HASH REPORT\n"
+        )
+
+        report.write(
+            "=" * 80 + "\n\n"
+        )
+
+        report.write(
+            f"Server Directory:\n{server_folder}\n\n"
+        )
+
+        for executable in EXECUTABLES:
+            report.write(
+                "\n" + "=" * 80 + "\n"
+            )
+
+            report.write(
+                f"EXECUTABLE: {executable}\n"
+            )
+
+            report.write(
+                "=" * 80 + "\n"
+            )
+
+            if executable not in results:
+                report.write(
+                    "\nNo hashes found.\n"
+                )
+                continue
+
+            data = results[executable]
+
+            report.write(
+                "\nHASHES FOUND\n"
+            )
+
+            report.write(
+                "-" * 80 + "\n"
+            )
+
+            for hash_type in [
+                "MD5",
+                "SHA1",
+                "SHA256",
+                "SHA512"
+            ]:
+                hashes = data["hashes"].get(
+                    hash_type,
+                    set()
+                )
+
+                if not hashes:
+                    continue
+
+                report.write(
+                    f"\n{hash_type}:\n"
+                )
+
+                for hash_value in sorted(hashes):
+                    report.write(
+                        f"    {hash_value}\n"
+                    )
+
+            report.write(
+                "\n\nSOURCE LOCATIONS\n"
+            )
+
+            report.write(
+                "-" * 80 + "\n"
+            )
+
+            for location in data["locations"]:
+                report.write(
+                    f"\nFile: {location['file']}\n"
+                )
+
+                report.write(
+                    f"Line: {location['line']}\n"
+                )
+
+                report.write(
+                    f"Entry: {location['text']}\n"
+                )
+
+        report.write(
+            "\n\n" + "=" * 80 + "\n"
+        )
+
+        report.write(
+            "SUMMARY\n"
+        )
+
+        report.write(
+            "=" * 80 + "\n\n"
+        )
+
+        for executable in EXECUTABLES:
+            if executable not in results:
+                report.write(
+                    f"{executable}: 0 unique hashes\n"
+                )
+                continue
+
+            total_hashes = sum(
+                len(values)
+                for values
+                in results[executable]["hashes"].values()
+            )
+
+            report.write(
+                f"{executable}: {total_hashes} unique hashes\n"
+            )
+
+    print(
+        f"\n[+] Report created:\n{output_path}"
+    )
+
+
+# ============================================================
+# MAIN
+# ============================================================
+
+if __name__ == "__main__":
+
+    results = scan_server(
+        SERVER_FOLDER
+    )
+
+    write_report(
+        results,
+        SERVER_FOLDER
+    )

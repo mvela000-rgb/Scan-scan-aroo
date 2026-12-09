@@ -1,0 +1,3363 @@
+﻿==========================================================================================
+MULTI-SERVER EXECUTABLE HASH REPORT
+==========================================================================================
+
+Root Directory:
+C:\Users\admin\Documents\SPRN001_20260908_095526
+
+Servers Scanned: 18
+Files Checked: 1431
+Event Log Files / Categories: SKIPPED
+
+
+==========================================================================================
+EXECUTABLE: CustomerExperienceImprovement.exe
+==========================================================================================
+
+TOTAL UNIQUE HASH VALUES: 1
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 58a5ba4698088f869f6a13e5737838781b12ca89bad145bfbec9c40d5ae89d7e
+SERVERS     : SVWSPT1_20260908_134741
+SERVER COUNT: 1
+
+SOURCE LOCATIONS:
+
+  Server: SVWSPT1_20260908_134741
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSPT1_20260908_134741\Execution_Artifacts\FileHashes.txt
+  Line  : 43
+  Entry : FilePath        : C:\Program Files\AppFabric 1.1 for Windows Server\CustomerExperienceImprovement.exe
+
+==========================================================================================
+EXECUTABLE: DWTRIG20.EXE
+==========================================================================================
+
+TOTAL UNIQUE HASH VALUES: 1
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 87531c2227bdc15229f002e467e43d9bbcc996f6d318200de3a833873c1e0c6f
+SERVERS     : SVWSPT1_20260908_134741
+SERVER COUNT: 1
+
+SOURCE LOCATIONS:
+
+  Server: SVWSPT1_20260908_134741
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSPT1_20260908_134741\Execution_Artifacts\FileHashes.txt
+  Line  : 93
+  Entry : FilePath        : C:\Program Files\Common Files\microsoft shared\DW\DWTRIG20.EXE
+
+==========================================================================================
+EXECUTABLE: smsdpmon.exe
+==========================================================================================
+
+TOTAL UNIQUE HASH VALUES: 1
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 2f03625f53acce9641db58284c1aaa60020064d8424c4d9f3aeddb7eaddc27ae
+SERVERS     : SVWMEM1_20260908_133621
+SERVER COUNT: 1
+
+SOURCE LOCATIONS:
+
+  Server: SVWMEM1_20260908_133621
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMEM1_20260908_133621\Execution_Artifacts\FileHashes.txt
+  Line  : 5065
+  Entry : FilePath        : E:\SMS_DP$\sms\bin\smsdpmon.exe
+
+==========================================================================================
+EXECUTABLE: smsdpusage.exe
+==========================================================================================
+
+TOTAL UNIQUE HASH VALUES: 1
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : bac5b9d0ef2e25e2997c78b9053b8bab832eba265ec47a6f98b0a7b4af5ffc13
+SERVERS     : SVWMEM1_20260908_133621
+SERVER COUNT: 1
+
+SOURCE LOCATIONS:
+
+  Server: SVWMEM1_20260908_133621
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMEM1_20260908_133621\Execution_Artifacts\FileHashes.txt
+  Line  : 5075
+  Entry : FilePath        : E:\SMS_DP$\sms\bin\smsdpusage.exe
+
+==========================================================================================
+EXECUTABLE: certutil.exe
+==========================================================================================
+
+No hashes found.
+
+==========================================================================================
+EXECUTABLE: regsvr32.exe
+==========================================================================================
+
+No hashes found.
+
+==========================================================================================
+EXECUTABLE: la57setup.exe
+==========================================================================================
+
+TOTAL UNIQUE HASH VALUES: 1
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 0df42e045bca512d9312e0ca7ac248b81e67824773476c6121e8f34e5ab5ee26
+SERVERS     : SVWBNU02_20260908_132052, SVWDNS02_20260908_132603, SVWRPS03_20260908_134607
+SERVER COUNT: 3
+
+SOURCE LOCATIONS:
+
+  Server: SVWBNU02_20260908_132052
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU02_20260908_132052\Execution_Artifacts\FileHashes.txt
+  Line  : 4563
+  Entry : FilePath        : C:\WINDOWS\system32\la57setup.exe
+
+  Server: SVWDNS02_20260908_132603
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS02_20260908_132603\Execution_Artifacts\FileHashes.txt
+  Line  : 5033
+  Entry : FilePath        : C:\WINDOWS\system32\la57setup.exe
+
+  Server: SVWRPS03_20260908_134607
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRPS03_20260908_134607\Execution_Artifacts\FileHashes.txt
+  Line  : 4923
+  Entry : FilePath        : C:\WINDOWS\system32\la57setup.exe
+
+==========================================================================================
+EXECUTABLE: OOBEFodSetup.exe
+==========================================================================================
+
+TOTAL UNIQUE HASH VALUES: 1
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 47204e404567d0adea48fd2b7821da40bd7456a0e945d709e62f227c4fb590c3
+SERVERS     : SVWBNU02_20260908_132052, SVWDNS02_20260908_132603, SVWRPS03_20260908_134607
+SERVER COUNT: 3
+
+SOURCE LOCATIONS:
+
+  Server: SVWBNU02_20260908_132052
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU02_20260908_132052\Execution_Artifacts\FileHashes.txt
+  Line  : 4653
+  Entry : FilePath        : C:\WINDOWS\system32\OOBEFodSetup.exe
+
+  Server: SVWDNS02_20260908_132603
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS02_20260908_132603\Execution_Artifacts\FileHashes.txt
+  Line  : 5153
+  Entry : FilePath        : C:\WINDOWS\system32\OOBEFodSetup.exe
+
+  Server: SVWRPS03_20260908_134607
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRPS03_20260908_134607\Execution_Artifacts\FileHashes.txt
+  Line  : 5003
+  Entry : FilePath        : C:\WINDOWS\system32\OOBEFodSetup.exe
+
+==========================================================================================
+EXECUTABLE: UCConfigTask.exe
+==========================================================================================
+
+TOTAL UNIQUE HASH VALUES: 1
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 6f56d669fa425e718186a6fa133c6ee3d30550a634f639a7e19b0a364be75e2e
+SERVERS     : SVWBNU02_20260908_132052, SVWDNS02_20260908_132603, SVWRPS03_20260908_134607
+SERVER COUNT: 3
+
+SOURCE LOCATIONS:
+
+  Server: SVWBNU02_20260908_132052
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU02_20260908_132052\Execution_Artifacts\FileHashes.txt
+  Line  : 4975
+  Entry : FilePath        : C:\WINDOWS\system32\UCConfigTask.exe
+
+  Server: SVWDNS02_20260908_132603
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS02_20260908_132603\Execution_Artifacts\FileHashes.txt
+  Line  : 5455
+  Entry : FilePath        : C:\WINDOWS\system32\UCConfigTask.exe
+
+  Server: SVWRPS03_20260908_134607
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRPS03_20260908_134607\Execution_Artifacts\FileHashes.txt
+  Line  : 5326
+  Entry : FilePath        : C:\WINDOWS\system32\UCConfigTask.exe
+
+==========================================================================================
+EXECUTABLE: wmpnscfg.exe 
+==========================================================================================
+
+No hashes found.
+
+==========================================================================================
+EXECUTABLE: DVTrayApp.exe
+==========================================================================================
+
+TOTAL UNIQUE HASH VALUES: 2
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 21996443cb7b50f08c61b867568d97a60d04cbb1c900749f977bfdfd8eba6968
+SERVERS     : SPRN001_20260908_095526, SVWADS1_20260908_131223, SVWADS2_20260908_131604, SVWDAT1_20260908_132233, SVWDIP1_20260908_103936, SVWICA1_20260908_133119, SVWMEM1_20260908_133621, SVWSPT1_20260908_134741, SVWSQL1_20260908_135257
+SERVER COUNT: 9
+
+SOURCE LOCATIONS:
+
+  Server: SPRN001_20260908_095526
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SPRN001_20260908_095526\Execution_Artifacts\FileHashes.txt
+  Line  : 301
+  Entry : SourceNames     : DVTrayApp, DVTrayApp.exe
+
+  Server: SVWADS1_20260908_131223
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS1_20260908_131223\Execution_Artifacts\FileHashes.txt
+  Line  : 381
+  Entry : SourceNames     : DVTrayApp, DVTrayApp.exe
+
+  Server: SVWADS2_20260908_131604
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS2_20260908_131604\Execution_Artifacts\FileHashes.txt
+  Line  : 371
+  Entry : SourceNames     : DVTrayApp, DVTrayApp.exe
+
+  Server: SVWDAT1_20260908_132233
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDAT1_20260908_132233\Execution_Artifacts\FileHashes.txt
+  Line  : 361
+  Entry : SourceNames     : DVTrayApp, DVTrayApp.exe
+
+  Server: SVWDIP1_20260908_103936
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDIP1_20260908_103936\Execution_Artifacts\FileHashes.txt
+  Line  : 341
+  Entry : SourceNames     : DVTrayApp, DVTrayApp.exe
+
+  Server: SVWICA1_20260908_133119
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWICA1_20260908_133119\Execution_Artifacts\FileHashes.txt
+  Line  : 311
+  Entry : SourceNames     : DVTrayApp, DVTrayApp.exe
+
+  Server: SVWMEM1_20260908_133621
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMEM1_20260908_133621\Execution_Artifacts\FileHashes.txt
+  Line  : 311
+  Entry : SourceNames     : DVTrayApp, DVTrayApp.exe
+
+  Server: SVWSPT1_20260908_134741
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSPT1_20260908_134741\Execution_Artifacts\FileHashes.txt
+  Line  : 461
+  Entry : SourceNames     : DVTrayApp, DVTrayApp.exe
+
+  Server: SVWSQL1_20260908_135257
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSQL1_20260908_135257\Execution_Artifacts\FileHashes.txt
+  Line  : 351
+  Entry : SourceNames     : DVTrayApp, DVTrayApp.exe
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : d958d64f4304fdbe0c5156c21b3cf52baee88def933144afcf6cec7add6f5304
+SERVERS     : SPRN001_20260908_095526, SVWADS1_20260908_131223, SVWADS2_20260908_131604, SVWDAT1_20260908_132233, SVWDIP1_20260908_103936, SVWICA1_20260908_133119, SVWMEM1_20260908_133621, SVWSPT1_20260908_134741, SVWSQL1_20260908_135257
+SERVER COUNT: 9
+
+SOURCE LOCATIONS:
+
+  Server: SPRN001_20260908_095526
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SPRN001_20260908_095526\Execution_Artifacts\FileHashes.txt
+  Line  : 293
+  Entry : FilePath        : C:\Program Files\Tumbleweed\Desktop Validator\DVTrayApp.exe
+
+  Server: SVWADS1_20260908_131223
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS1_20260908_131223\Execution_Artifacts\FileHashes.txt
+  Line  : 373
+  Entry : FilePath        : C:\Program Files\Tumbleweed\Desktop Validator\DVTrayApp.exe
+
+  Server: SVWADS2_20260908_131604
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS2_20260908_131604\Execution_Artifacts\FileHashes.txt
+  Line  : 363
+  Entry : FilePath        : C:\Program Files\Tumbleweed\Desktop Validator\DVTrayApp.exe
+
+  Server: SVWDAT1_20260908_132233
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDAT1_20260908_132233\Execution_Artifacts\FileHashes.txt
+  Line  : 353
+  Entry : FilePath        : C:\Program Files\Tumbleweed\Desktop Validator\DVTrayApp.exe
+
+  Server: SVWDIP1_20260908_103936
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDIP1_20260908_103936\Execution_Artifacts\FileHashes.txt
+  Line  : 333
+  Entry : FilePath        : C:\Program Files\Tumbleweed\Desktop Validator\DVTrayApp.exe
+
+  Server: SVWICA1_20260908_133119
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWICA1_20260908_133119\Execution_Artifacts\FileHashes.txt
+  Line  : 303
+  Entry : FilePath        : C:\Program Files\Tumbleweed\Desktop Validator\DVTrayApp.exe
+
+  Server: SVWMEM1_20260908_133621
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMEM1_20260908_133621\Execution_Artifacts\FileHashes.txt
+  Line  : 303
+  Entry : FilePath        : C:\Program Files\Tumbleweed\Desktop Validator\DVTrayApp.exe
+
+  Server: SVWSPT1_20260908_134741
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSPT1_20260908_134741\Execution_Artifacts\FileHashes.txt
+  Line  : 453
+  Entry : FilePath        : C:\Program Files\Tumbleweed\Desktop Validator\DVTrayApp.exe
+
+  Server: SVWSQL1_20260908_135257
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSQL1_20260908_135257\Execution_Artifacts\FileHashes.txt
+  Line  : 343
+  Entry : FilePath        : C:\Program Files\Tumbleweed\Desktop Validator\DVTrayApp.exe
+
+==========================================================================================
+EXECUTABLE: devicecensus.exe
+==========================================================================================
+
+TOTAL UNIQUE HASH VALUES: 2
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 7e043611246650b705809e856c12cc6f200d34ced92810781a47935abc657bf6
+SERVERS     : SPRN001_20260908_095526, SVWACS1_20260908_110451, SVWADS1_20260908_131223, SVWADS2_20260908_131604, SVWBNU01_20260908_131940, SVWDAT1_20260908_132233, SVWDIP1_20260908_103936, SVWDNS01_20260908_132401, SVWICA1_20260908_133119, SVWMEM1_20260908_133621, SVWMGT1_20260908_134016, SVWRLY01_20260908_134426, SVWSPT1_20260908_134741, SVWSQL1_20260908_135257
+SERVER COUNT: 14
+
+SOURCE LOCATIONS:
+
+  Server: SPRN001_20260908_095526
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SPRN001_20260908_095526\Execution_Artifacts\FileHashes.txt
+  Line  : 703
+  Entry : FilePath        : C:\Windows\system32\devicecensus.exe
+
+  Server: SVWACS1_20260908_110451
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWACS1_20260908_110451\Execution_Artifacts\FileHashes.txt
+  Line  : 493
+  Entry : FilePath        : C:\Windows\system32\devicecensus.exe
+
+  Server: SVWADS1_20260908_131223
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS1_20260908_131223\Execution_Artifacts\FileHashes.txt
+  Line  : 803
+  Entry : FilePath        : C:\Windows\system32\devicecensus.exe
+
+  Server: SVWADS2_20260908_131604
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS2_20260908_131604\Execution_Artifacts\FileHashes.txt
+  Line  : 773
+  Entry : FilePath        : C:\Windows\system32\devicecensus.exe
+
+  Server: SVWBNU01_20260908_131940
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU01_20260908_131940\Execution_Artifacts\FileHashes.txt
+  Line  : 613
+  Entry : FilePath        : C:\Windows\system32\devicecensus.exe
+
+  Server: SVWDAT1_20260908_132233
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDAT1_20260908_132233\Execution_Artifacts\FileHashes.txt
+  Line  : 773
+  Entry : FilePath        : C:\Windows\system32\devicecensus.exe
+
+  Server: SVWDIP1_20260908_103936
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDIP1_20260908_103936\Execution_Artifacts\FileHashes.txt
+  Line  : 723
+  Entry : FilePath        : C:\Windows\system32\devicecensus.exe
+
+  Server: SVWDNS01_20260908_132401
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS01_20260908_132401\Execution_Artifacts\FileHashes.txt
+  Line  : 723
+  Entry : FilePath        : C:\Windows\system32\devicecensus.exe
+
+  Server: SVWICA1_20260908_133119
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWICA1_20260908_133119\Execution_Artifacts\FileHashes.txt
+  Line  : 683
+  Entry : FilePath        : C:\Windows\system32\devicecensus.exe
+
+  Server: SVWMEM1_20260908_133621
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMEM1_20260908_133621\Execution_Artifacts\FileHashes.txt
+  Line  : 693
+  Entry : FilePath        : C:\Windows\system32\devicecensus.exe
+
+  Server: SVWMGT1_20260908_134016
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMGT1_20260908_134016\Execution_Artifacts\FileHashes.txt
+  Line  : 693
+  Entry : FilePath        : C:\Windows\system32\devicecensus.exe
+
+  Server: SVWRLY01_20260908_134426
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRLY01_20260908_134426\Execution_Artifacts\FileHashes.txt
+  Line  : 653
+  Entry : FilePath        : C:\Windows\system32\devicecensus.exe
+
+  Server: SVWSPT1_20260908_134741
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSPT1_20260908_134741\Execution_Artifacts\FileHashes.txt
+  Line  : 873
+  Entry : FilePath        : C:\Windows\system32\devicecensus.exe
+
+  Server: SVWSQL1_20260908_135257
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSQL1_20260908_135257\Execution_Artifacts\FileHashes.txt
+  Line  : 783
+  Entry : FilePath        : C:\Windows\system32\devicecensus.exe
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : fe8b8243faa1af3999ddfd8c71c2f42b1f0e5cc06ddd01fff4b52948f0ce59dd
+SERVERS     : SVWBNU02_20260908_132052, SVWDNS02_20260908_132603, SVWRPS03_20260908_134607
+SERVER COUNT: 3
+
+SOURCE LOCATIONS:
+
+  Server: SVWBNU02_20260908_132052
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU02_20260908_132052\Execution_Artifacts\FileHashes.txt
+  Line  : 453
+  Entry : FilePath        : C:\WINDOWS\system32\devicecensus.exe
+
+  Server: SVWDNS02_20260908_132603
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS02_20260908_132603\Execution_Artifacts\FileHashes.txt
+  Line  : 623
+  Entry : FilePath        : C:\WINDOWS\system32\devicecensus.exe
+
+  Server: SVWRPS03_20260908_134607
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRPS03_20260908_134607\Execution_Artifacts\FileHashes.txt
+  Line  : 603
+  Entry : FilePath        : C:\WINDOWS\system32\devicecensus.exe
+
+==========================================================================================
+EXECUTABLE: MbaeParserTask.exe
+==========================================================================================
+
+TOTAL UNIQUE HASH VALUES: 1
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : d60be154d0807e322f110a8cb51d25776b6d08547921283ae6e5cf7bc98e686f
+SERVERS     : SPRN001_20260908_095526, SVWACS1_20260908_110451, SVWADS1_20260908_131223, SVWADS2_20260908_131604, SVWBNU01_20260908_131940, SVWDAT1_20260908_132233, SVWDIP1_20260908_103936, SVWDNS01_20260908_132401, SVWICA1_20260908_133119, SVWMEM1_20260908_133621, SVWMGT1_20260908_134016, SVWRLY01_20260908_134426, SVWSPT1_20260908_134741, SVWSQL1_20260908_135257
+SERVER COUNT: 14
+
+SOURCE LOCATIONS:
+
+  Server: SPRN001_20260908_095526
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SPRN001_20260908_095526\Execution_Artifacts\FileHashes.txt
+  Line  : 4593
+  Entry : FilePath        : C:\Windows\System32\MbaeParserTask.exe
+
+  Server: SVWACS1_20260908_110451
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWACS1_20260908_110451\Execution_Artifacts\FileHashes.txt
+  Line  : 4103
+  Entry : FilePath        : C:\Windows\System32\MbaeParserTask.exe
+
+  Server: SVWADS1_20260908_131223
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS1_20260908_131223\Execution_Artifacts\FileHashes.txt
+  Line  : 4753
+  Entry : FilePath        : C:\Windows\System32\MbaeParserTask.exe
+
+  Server: SVWADS2_20260908_131604
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS2_20260908_131604\Execution_Artifacts\FileHashes.txt
+  Line  : 4723
+  Entry : FilePath        : C:\Windows\System32\MbaeParserTask.exe
+
+  Server: SVWBNU01_20260908_131940
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU01_20260908_131940\Execution_Artifacts\FileHashes.txt
+  Line  : 4493
+  Entry : FilePath        : C:\Windows\System32\MbaeParserTask.exe
+
+  Server: SVWDAT1_20260908_132233
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDAT1_20260908_132233\Execution_Artifacts\FileHashes.txt
+  Line  : 4763
+  Entry : FilePath        : C:\Windows\System32\MbaeParserTask.exe
+
+  Server: SVWDIP1_20260908_103936
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDIP1_20260908_103936\Execution_Artifacts\FileHashes.txt
+  Line  : 4603
+  Entry : FilePath        : C:\Windows\System32\MbaeParserTask.exe
+
+  Server: SVWDNS01_20260908_132401
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS01_20260908_132401\Execution_Artifacts\FileHashes.txt
+  Line  : 4643
+  Entry : FilePath        : C:\Windows\System32\MbaeParserTask.exe
+
+  Server: SVWICA1_20260908_133119
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWICA1_20260908_133119\Execution_Artifacts\FileHashes.txt
+  Line  : 4583
+  Entry : FilePath        : C:\Windows\System32\MbaeParserTask.exe
+
+  Server: SVWMEM1_20260908_133621
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMEM1_20260908_133621\Execution_Artifacts\FileHashes.txt
+  Line  : 4583
+  Entry : FilePath        : C:\Windows\System32\MbaeParserTask.exe
+
+  Server: SVWMGT1_20260908_134016
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMGT1_20260908_134016\Execution_Artifacts\FileHashes.txt
+  Line  : 4573
+  Entry : FilePath        : C:\Windows\System32\MbaeParserTask.exe
+
+  Server: SVWRLY01_20260908_134426
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRLY01_20260908_134426\Execution_Artifacts\FileHashes.txt
+  Line  : 4543
+  Entry : FilePath        : C:\Windows\System32\MbaeParserTask.exe
+
+  Server: SVWSPT1_20260908_134741
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSPT1_20260908_134741\Execution_Artifacts\FileHashes.txt
+  Line  : 4773
+  Entry : FilePath        : C:\Windows\System32\MbaeParserTask.exe
+
+  Server: SVWSQL1_20260908_135257
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSQL1_20260908_135257\Execution_Artifacts\FileHashes.txt
+  Line  : 4673
+  Entry : FilePath        : C:\Windows\System32\MbaeParserTask.exe
+
+==========================================================================================
+EXECUTABLE: ac.activclient.gui.scagent.exe
+==========================================================================================
+
+TOTAL UNIQUE HASH VALUES: 4
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 0bc920d841fef8ae1a944325383516cfa86c496cb9b06d6f501e503243cfb9d7
+SERVERS     : SPRN001_20260908_095526, SVWACS1_20260908_110451, SVWBNU01_20260908_131940, SVWBNU02_20260908_132052, SVWDAT1_20260908_132233, SVWDIP1_20260908_103936, SVWDNS01_20260908_132401, SVWDNS02_20260908_132603, SVWICA1_20260908_133119, SVWMEM1_20260908_133621, SVWMGT1_20260908_134016, SVWRLY01_20260908_134426, SVWRPS03_20260908_134607, SVWSPT1_20260908_134741, SVWSQL1_20260908_135257
+SERVER COUNT: 15
+
+SOURCE LOCATIONS:
+
+  Server: SPRN001_20260908_095526
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SPRN001_20260908_095526\Execution_Artifacts\FileHashes.txt
+  Line  : 61
+  Entry : SourceNames     : ac.activclient.gui.scagent.exe
+
+  Server: SVWACS1_20260908_110451
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWACS1_20260908_110451\Execution_Artifacts\FileHashes.txt
+  Line  : 41
+  Entry : SourceNames     : ac.activclient.gui.scagent.exe
+
+  Server: SVWBNU01_20260908_131940
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU01_20260908_131940\Execution_Artifacts\FileHashes.txt
+  Line  : 51
+  Entry : SourceNames     : ac.activclient.gui.scagent.exe
+
+  Server: SVWBNU02_20260908_132052
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU02_20260908_132052\Execution_Artifacts\FileHashes.txt
+  Line  : 11
+  Entry : SourceNames     : ac.activclient.gui.scagent.exe
+
+  Server: SVWDAT1_20260908_132233
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDAT1_20260908_132233\Execution_Artifacts\FileHashes.txt
+  Line  : 81
+  Entry : SourceNames     : ac.activclient.gui.scagent.exe
+
+  Server: SVWDIP1_20260908_103936
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDIP1_20260908_103936\Execution_Artifacts\FileHashes.txt
+  Line  : 81
+  Entry : SourceNames     : ac.activclient.gui.scagent.exe
+
+  Server: SVWDNS01_20260908_132401
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS01_20260908_132401\Execution_Artifacts\FileHashes.txt
+  Line  : 81
+  Entry : SourceNames     : ac.activclient.gui.scagent.exe
+
+  Server: SVWDNS02_20260908_132603
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS02_20260908_132603\Execution_Artifacts\FileHashes.txt
+  Line  : 51
+  Entry : SourceNames     : ac.activclient.gui.scagent.exe
+
+  Server: SVWICA1_20260908_133119
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWICA1_20260908_133119\Execution_Artifacts\FileHashes.txt
+  Line  : 51
+  Entry : SourceNames     : ac.activclient.gui.scagent.exe
+
+  Server: SVWMEM1_20260908_133621
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMEM1_20260908_133621\Execution_Artifacts\FileHashes.txt
+  Line  : 51
+  Entry : SourceNames     : ac.activclient.gui.scagent.exe
+
+  Server: SVWMGT1_20260908_134016
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMGT1_20260908_134016\Execution_Artifacts\FileHashes.txt
+  Line  : 71
+  Entry : SourceNames     : ac.activclient.gui.scagent.exe
+
+  Server: SVWRLY01_20260908_134426
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRLY01_20260908_134426\Execution_Artifacts\FileHashes.txt
+  Line  : 51
+  Entry : SourceNames     : ac.activclient.gui.scagent.exe
+
+  Server: SVWRPS03_20260908_134607
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRPS03_20260908_134607\Execution_Artifacts\FileHashes.txt
+  Line  : 41
+  Entry : SourceNames     : ac.activclient.gui.scagent.exe
+
+  Server: SVWSPT1_20260908_134741
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSPT1_20260908_134741\Execution_Artifacts\FileHashes.txt
+  Line  : 191
+  Entry : SourceNames     : ac.activclient.gui.scagent.exe
+
+  Server: SVWSQL1_20260908_135257
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSQL1_20260908_135257\Execution_Artifacts\FileHashes.txt
+  Line  : 61
+  Entry : SourceNames     : ac.activclient.gui.scagent.exe
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 265c56cee5610631c814b9aadf149fd165509ad5813d9788a83fa20edb25cc4e
+SERVERS     : SPRN001_20260908_095526, SVWACS1_20260908_110451, SVWBNU01_20260908_131940, SVWBNU02_20260908_132052, SVWDAT1_20260908_132233, SVWDIP1_20260908_103936, SVWDNS01_20260908_132401, SVWDNS02_20260908_132603, SVWICA1_20260908_133119, SVWMEM1_20260908_133621, SVWMGT1_20260908_134016, SVWRLY01_20260908_134426, SVWRPS03_20260908_134607, SVWSPT1_20260908_134741, SVWSQL1_20260908_135257
+SERVER COUNT: 15
+
+SOURCE LOCATIONS:
+
+  Server: SPRN001_20260908_095526
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SPRN001_20260908_095526\Execution_Artifacts\FileHashes.txt
+  Line  : 53
+  Entry : FilePath        : C:\Program Files\HID Global\ActivClient\ac.activclient.gui.scagent.exe
+
+  Server: SVWACS1_20260908_110451
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWACS1_20260908_110451\Execution_Artifacts\FileHashes.txt
+  Line  : 33
+  Entry : FilePath        : C:\Program Files\HID Global\ActivClient\ac.activclient.gui.scagent.exe
+
+  Server: SVWBNU01_20260908_131940
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU01_20260908_131940\Execution_Artifacts\FileHashes.txt
+  Line  : 43
+  Entry : FilePath        : C:\Program Files\HID Global\ActivClient\ac.activclient.gui.scagent.exe
+
+  Server: SVWBNU02_20260908_132052
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU02_20260908_132052\Execution_Artifacts\FileHashes.txt
+  Line  : 3
+  Entry : FilePath        : C:\Program Files\HID Global\ActivClient\ac.activclient.gui.scagent.exe
+
+  Server: SVWDAT1_20260908_132233
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDAT1_20260908_132233\Execution_Artifacts\FileHashes.txt
+  Line  : 73
+  Entry : FilePath        : C:\Program Files\HID Global\ActivClient\ac.activclient.gui.scagent.exe
+
+  Server: SVWDIP1_20260908_103936
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDIP1_20260908_103936\Execution_Artifacts\FileHashes.txt
+  Line  : 73
+  Entry : FilePath        : C:\Program Files\HID Global\ActivClient\ac.activclient.gui.scagent.exe
+
+  Server: SVWDNS01_20260908_132401
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS01_20260908_132401\Execution_Artifacts\FileHashes.txt
+  Line  : 73
+  Entry : FilePath        : C:\Program Files\HID Global\ActivClient\ac.activclient.gui.scagent.exe
+
+  Server: SVWDNS02_20260908_132603
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS02_20260908_132603\Execution_Artifacts\FileHashes.txt
+  Line  : 43
+  Entry : FilePath        : C:\Program Files\HID Global\ActivClient\ac.activclient.gui.scagent.exe
+
+  Server: SVWICA1_20260908_133119
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWICA1_20260908_133119\Execution_Artifacts\FileHashes.txt
+  Line  : 43
+  Entry : FilePath        : C:\Program Files\HID Global\ActivClient\ac.activclient.gui.scagent.exe
+
+  Server: SVWMEM1_20260908_133621
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMEM1_20260908_133621\Execution_Artifacts\FileHashes.txt
+  Line  : 43
+  Entry : FilePath        : C:\Program Files\HID Global\ActivClient\ac.activclient.gui.scagent.exe
+
+  Server: SVWMGT1_20260908_134016
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMGT1_20260908_134016\Execution_Artifacts\FileHashes.txt
+  Line  : 63
+  Entry : FilePath        : C:\Program Files\HID Global\ActivClient\ac.activclient.gui.scagent.exe
+
+  Server: SVWRLY01_20260908_134426
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRLY01_20260908_134426\Execution_Artifacts\FileHashes.txt
+  Line  : 43
+  Entry : FilePath        : C:\Program Files\HID Global\ActivClient\ac.activclient.gui.scagent.exe
+
+  Server: SVWRPS03_20260908_134607
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRPS03_20260908_134607\Execution_Artifacts\FileHashes.txt
+  Line  : 33
+  Entry : FilePath        : C:\Program Files\HID Global\ActivClient\ac.activclient.gui.scagent.exe
+
+  Server: SVWSPT1_20260908_134741
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSPT1_20260908_134741\Execution_Artifacts\FileHashes.txt
+  Line  : 183
+  Entry : FilePath        : C:\Program Files\HID Global\ActivClient\ac.activclient.gui.scagent.exe
+
+  Server: SVWSQL1_20260908_135257
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSQL1_20260908_135257\Execution_Artifacts\FileHashes.txt
+  Line  : 53
+  Entry : FilePath        : C:\Program Files\HID Global\ActivClient\ac.activclient.gui.scagent.exe
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : b5ac8d0e8eebc9e93e34298cc623a34f66fbcd227592621bbbc452d3ddae9080
+SERVERS     : SVWADS1_20260908_131223, SVWADS2_20260908_131604
+SERVER COUNT: 2
+
+SOURCE LOCATIONS:
+
+  Server: SVWADS1_20260908_131223
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS1_20260908_131223\Execution_Artifacts\FileHashes.txt
+  Line  : 101
+  Entry : SourceNames     : ac.activclient.gui.scagent.exe
+
+  Server: SVWADS2_20260908_131604
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS2_20260908_131604\Execution_Artifacts\FileHashes.txt
+  Line  : 91
+  Entry : SourceNames     : ac.activclient.gui.scagent.exe
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : b9c9a76529ec6b5722c991d608b58aa08c10a33332f3d6bdf7a4336ca566da78
+SERVERS     : SVWADS1_20260908_131223, SVWADS2_20260908_131604
+SERVER COUNT: 2
+
+SOURCE LOCATIONS:
+
+  Server: SVWADS1_20260908_131223
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS1_20260908_131223\Execution_Artifacts\FileHashes.txt
+  Line  : 93
+  Entry : FilePath        : C:\Program Files\HID Global\ActivClient\ac.activclient.gui.scagent.exe
+
+  Server: SVWADS2_20260908_131604
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS2_20260908_131604\Execution_Artifacts\FileHashes.txt
+  Line  : 83
+  Entry : FilePath        : C:\Program Files\HID Global\ActivClient\ac.activclient.gui.scagent.exe
+
+==========================================================================================
+EXECUTABLE: AppHostRegistrationVerifier.exe
+==========================================================================================
+
+TOTAL UNIQUE HASH VALUES: 2
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 2da3f58d26ff34d4455399260f1d44acf1c967882100bb285d172762d472a049
+SERVERS     : SVWBNU02_20260908_132052, SVWDNS02_20260908_132603, SVWRPS03_20260908_134607
+SERVER COUNT: 3
+
+SOURCE LOCATIONS:
+
+  Server: SVWBNU02_20260908_132052
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU02_20260908_132052\Execution_Artifacts\FileHashes.txt
+  Line  : 293
+  Entry : FilePath        : C:\WINDOWS\system32\AppHostRegistrationVerifier.exe
+
+  Server: SVWDNS02_20260908_132603
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS02_20260908_132603\Execution_Artifacts\FileHashes.txt
+  Line  : 453
+  Entry : FilePath        : C:\WINDOWS\system32\AppHostRegistrationVerifier.exe
+
+  Server: SVWRPS03_20260908_134607
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRPS03_20260908_134607\Execution_Artifacts\FileHashes.txt
+  Line  : 453
+  Entry : FilePath        : C:\WINDOWS\system32\AppHostRegistrationVerifier.exe
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : f9cd903372e1ac1982d94ce279d420ce99a865d54681edf4d9512f319d7ede36
+SERVERS     : SPRN001_20260908_095526, SVWACS1_20260908_110451, SVWADS1_20260908_131223, SVWADS2_20260908_131604, SVWBNU01_20260908_131940, SVWDAT1_20260908_132233, SVWDIP1_20260908_103936, SVWDNS01_20260908_132401, SVWICA1_20260908_133119, SVWMEM1_20260908_133621, SVWMGT1_20260908_134016, SVWRLY01_20260908_134426, SVWSPT1_20260908_134741, SVWSQL1_20260908_135257
+SERVER COUNT: 14
+
+SOURCE LOCATIONS:
+
+  Server: SPRN001_20260908_095526
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SPRN001_20260908_095526\Execution_Artifacts\FileHashes.txt
+  Line  : 553
+  Entry : FilePath        : C:\Windows\system32\AppHostRegistrationVerifier.exe
+
+  Server: SVWACS1_20260908_110451
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWACS1_20260908_110451\Execution_Artifacts\FileHashes.txt
+  Line  : 353
+  Entry : FilePath        : C:\Windows\system32\AppHostRegistrationVerifier.exe
+
+  Server: SVWADS1_20260908_131223
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS1_20260908_131223\Execution_Artifacts\FileHashes.txt
+  Line  : 653
+  Entry : FilePath        : C:\Windows\system32\AppHostRegistrationVerifier.exe
+
+  Server: SVWADS2_20260908_131604
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS2_20260908_131604\Execution_Artifacts\FileHashes.txt
+  Line  : 633
+  Entry : FilePath        : C:\Windows\system32\AppHostRegistrationVerifier.exe
+
+  Server: SVWBNU01_20260908_131940
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU01_20260908_131940\Execution_Artifacts\FileHashes.txt
+  Line  : 473
+  Entry : FilePath        : C:\Windows\system32\AppHostRegistrationVerifier.exe
+
+  Server: SVWDAT1_20260908_132233
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDAT1_20260908_132233\Execution_Artifacts\FileHashes.txt
+  Line  : 643
+  Entry : FilePath        : C:\Windows\system32\AppHostRegistrationVerifier.exe
+
+  Server: SVWDIP1_20260908_103936
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDIP1_20260908_103936\Execution_Artifacts\FileHashes.txt
+  Line  : 583
+  Entry : FilePath        : C:\Windows\system32\AppHostRegistrationVerifier.exe
+
+  Server: SVWDNS01_20260908_132401
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS01_20260908_132401\Execution_Artifacts\FileHashes.txt
+  Line  : 573
+  Entry : FilePath        : C:\Windows\system32\AppHostRegistrationVerifier.exe
+
+  Server: SVWICA1_20260908_133119
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWICA1_20260908_133119\Execution_Artifacts\FileHashes.txt
+  Line  : 533
+  Entry : FilePath        : C:\Windows\system32\AppHostRegistrationVerifier.exe
+
+  Server: SVWMEM1_20260908_133621
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMEM1_20260908_133621\Execution_Artifacts\FileHashes.txt
+  Line  : 543
+  Entry : FilePath        : C:\Windows\system32\AppHostRegistrationVerifier.exe
+
+  Server: SVWMGT1_20260908_134016
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMGT1_20260908_134016\Execution_Artifacts\FileHashes.txt
+  Line  : 553
+  Entry : FilePath        : C:\Windows\system32\AppHostRegistrationVerifier.exe
+
+  Server: SVWRLY01_20260908_134426
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRLY01_20260908_134426\Execution_Artifacts\FileHashes.txt
+  Line  : 503
+  Entry : FilePath        : C:\Windows\system32\AppHostRegistrationVerifier.exe
+
+  Server: SVWSPT1_20260908_134741
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSPT1_20260908_134741\Execution_Artifacts\FileHashes.txt
+  Line  : 743
+  Entry : FilePath        : C:\Windows\system32\AppHostRegistrationVerifier.exe
+
+  Server: SVWSQL1_20260908_135257
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSQL1_20260908_135257\Execution_Artifacts\FileHashes.txt
+  Line  : 633
+  Entry : FilePath        : C:\Windows\system32\AppHostRegistrationVerifier.exe
+
+==========================================================================================
+EXECUTABLE: appidcertstorecheck.exe
+==========================================================================================
+
+TOTAL UNIQUE HASH VALUES: 3
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 259afe473da2af0d1e2886415560513fa9baf545542a4a8cc983ce063ebf415a
+SERVERS     : SVWACS1_20260908_110451
+SERVER COUNT: 1
+
+SOURCE LOCATIONS:
+
+  Server: SVWACS1_20260908_110451
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWACS1_20260908_110451\Execution_Artifacts\FileHashes.txt
+  Line  : 371
+  Entry : SourceNames     : \Microsoft\Windows\AppID\VerifiedPublisherCertStoreCheck, appidcertstorecheck.exe
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 2d4f39eb63c9cd89af0ccd2cc5e4bfcda1af4e913c7268494deb7f3dbd6d9895
+SERVERS     : SVWBNU02_20260908_132052, SVWDNS02_20260908_132603, SVWRPS03_20260908_134607
+SERVER COUNT: 3
+
+SOURCE LOCATIONS:
+
+  Server: SVWBNU02_20260908_132052
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU02_20260908_132052\Execution_Artifacts\FileHashes.txt
+  Line  : 303
+  Entry : FilePath        : C:\WINDOWS\system32\appidcertstorecheck.exe
+
+  Server: SVWDNS02_20260908_132603
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS02_20260908_132603\Execution_Artifacts\FileHashes.txt
+  Line  : 463
+  Entry : FilePath        : C:\WINDOWS\system32\appidcertstorecheck.exe
+
+  Server: SVWRPS03_20260908_134607
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRPS03_20260908_134607\Execution_Artifacts\FileHashes.txt
+  Line  : 463
+  Entry : FilePath        : C:\WINDOWS\system32\appidcertstorecheck.exe
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : e537a6470a706040d6b41a9c144d47e5b01da9cb85b9db7d35b9f3ed467961e1
+SERVERS     : SPRN001_20260908_095526, SVWACS1_20260908_110451, SVWADS1_20260908_131223, SVWADS2_20260908_131604, SVWBNU01_20260908_131940, SVWDAT1_20260908_132233, SVWDIP1_20260908_103936, SVWDNS01_20260908_132401, SVWICA1_20260908_133119, SVWMEM1_20260908_133621, SVWMGT1_20260908_134016, SVWRLY01_20260908_134426, SVWSPT1_20260908_134741, SVWSQL1_20260908_135257
+SERVER COUNT: 14
+
+SOURCE LOCATIONS:
+
+  Server: SPRN001_20260908_095526
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SPRN001_20260908_095526\Execution_Artifacts\FileHashes.txt
+  Line  : 563
+  Entry : FilePath        : C:\Windows\system32\appidcertstorecheck.exe
+
+  Server: SVWACS1_20260908_110451
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWACS1_20260908_110451\Execution_Artifacts\FileHashes.txt
+  Line  : 363
+  Entry : FilePath        : C:\Windows\system32\appidcertstorecheck.exe
+
+  Server: SVWADS1_20260908_131223
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS1_20260908_131223\Execution_Artifacts\FileHashes.txt
+  Line  : 663
+  Entry : FilePath        : C:\Windows\system32\appidcertstorecheck.exe
+
+  Server: SVWADS2_20260908_131604
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS2_20260908_131604\Execution_Artifacts\FileHashes.txt
+  Line  : 643
+  Entry : FilePath        : C:\Windows\system32\appidcertstorecheck.exe
+
+  Server: SVWBNU01_20260908_131940
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU01_20260908_131940\Execution_Artifacts\FileHashes.txt
+  Line  : 483
+  Entry : FilePath        : C:\Windows\system32\appidcertstorecheck.exe
+
+  Server: SVWDAT1_20260908_132233
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDAT1_20260908_132233\Execution_Artifacts\FileHashes.txt
+  Line  : 653
+  Entry : FilePath        : C:\Windows\system32\appidcertstorecheck.exe
+
+  Server: SVWDIP1_20260908_103936
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDIP1_20260908_103936\Execution_Artifacts\FileHashes.txt
+  Line  : 593
+  Entry : FilePath        : C:\Windows\system32\appidcertstorecheck.exe
+
+  Server: SVWDNS01_20260908_132401
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS01_20260908_132401\Execution_Artifacts\FileHashes.txt
+  Line  : 583
+  Entry : FilePath        : C:\Windows\system32\appidcertstorecheck.exe
+
+  Server: SVWICA1_20260908_133119
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWICA1_20260908_133119\Execution_Artifacts\FileHashes.txt
+  Line  : 543
+  Entry : FilePath        : C:\Windows\system32\appidcertstorecheck.exe
+
+  Server: SVWMEM1_20260908_133621
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMEM1_20260908_133621\Execution_Artifacts\FileHashes.txt
+  Line  : 553
+  Entry : FilePath        : C:\Windows\system32\appidcertstorecheck.exe
+
+  Server: SVWMGT1_20260908_134016
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMGT1_20260908_134016\Execution_Artifacts\FileHashes.txt
+  Line  : 563
+  Entry : FilePath        : C:\Windows\system32\appidcertstorecheck.exe
+
+  Server: SVWRLY01_20260908_134426
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRLY01_20260908_134426\Execution_Artifacts\FileHashes.txt
+  Line  : 513
+  Entry : FilePath        : C:\Windows\system32\appidcertstorecheck.exe
+
+  Server: SVWSPT1_20260908_134741
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSPT1_20260908_134741\Execution_Artifacts\FileHashes.txt
+  Line  : 753
+  Entry : FilePath        : C:\Windows\system32\appidcertstorecheck.exe
+
+  Server: SVWSQL1_20260908_135257
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSQL1_20260908_135257\Execution_Artifacts\FileHashes.txt
+  Line  : 643
+  Entry : FilePath        : C:\Windows\system32\appidcertstorecheck.exe
+
+==========================================================================================
+EXECUTABLE: appidpolicyconverter.exe
+==========================================================================================
+
+TOTAL UNIQUE HASH VALUES: 2
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 259afe473da2af0d1e2886415560513fa9baf545542a4a8cc983ce063ebf415a
+SERVERS     : SPRN001_20260908_095526, SVWACS1_20260908_110451, SVWADS1_20260908_131223, SVWADS2_20260908_131604, SVWBNU01_20260908_131940, SVWDAT1_20260908_132233, SVWDIP1_20260908_103936, SVWDNS01_20260908_132401, SVWICA1_20260908_133119, SVWMEM1_20260908_133621, SVWMGT1_20260908_134016, SVWRLY01_20260908_134426, SVWSPT1_20260908_134741, SVWSQL1_20260908_135257
+SERVER COUNT: 14
+
+SOURCE LOCATIONS:
+
+  Server: SPRN001_20260908_095526
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SPRN001_20260908_095526\Execution_Artifacts\FileHashes.txt
+  Line  : 573
+  Entry : FilePath        : C:\Windows\system32\appidpolicyconverter.exe
+
+  Server: SVWACS1_20260908_110451
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWACS1_20260908_110451\Execution_Artifacts\FileHashes.txt
+  Line  : 373
+  Entry : FilePath        : C:\Windows\system32\appidpolicyconverter.exe
+
+  Server: SVWADS1_20260908_131223
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS1_20260908_131223\Execution_Artifacts\FileHashes.txt
+  Line  : 673
+  Entry : FilePath        : C:\Windows\system32\appidpolicyconverter.exe
+
+  Server: SVWADS2_20260908_131604
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS2_20260908_131604\Execution_Artifacts\FileHashes.txt
+  Line  : 653
+  Entry : FilePath        : C:\Windows\system32\appidpolicyconverter.exe
+
+  Server: SVWBNU01_20260908_131940
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU01_20260908_131940\Execution_Artifacts\FileHashes.txt
+  Line  : 493
+  Entry : FilePath        : C:\Windows\system32\appidpolicyconverter.exe
+
+  Server: SVWDAT1_20260908_132233
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDAT1_20260908_132233\Execution_Artifacts\FileHashes.txt
+  Line  : 663
+  Entry : FilePath        : C:\Windows\system32\appidpolicyconverter.exe
+
+  Server: SVWDIP1_20260908_103936
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDIP1_20260908_103936\Execution_Artifacts\FileHashes.txt
+  Line  : 603
+  Entry : FilePath        : C:\Windows\system32\appidpolicyconverter.exe
+
+  Server: SVWDNS01_20260908_132401
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS01_20260908_132401\Execution_Artifacts\FileHashes.txt
+  Line  : 593
+  Entry : FilePath        : C:\Windows\system32\appidpolicyconverter.exe
+
+  Server: SVWICA1_20260908_133119
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWICA1_20260908_133119\Execution_Artifacts\FileHashes.txt
+  Line  : 553
+  Entry : FilePath        : C:\Windows\system32\appidpolicyconverter.exe
+
+  Server: SVWMEM1_20260908_133621
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMEM1_20260908_133621\Execution_Artifacts\FileHashes.txt
+  Line  : 563
+  Entry : FilePath        : C:\Windows\system32\appidpolicyconverter.exe
+
+  Server: SVWMGT1_20260908_134016
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMGT1_20260908_134016\Execution_Artifacts\FileHashes.txt
+  Line  : 573
+  Entry : FilePath        : C:\Windows\system32\appidpolicyconverter.exe
+
+  Server: SVWRLY01_20260908_134426
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRLY01_20260908_134426\Execution_Artifacts\FileHashes.txt
+  Line  : 523
+  Entry : FilePath        : C:\Windows\system32\appidpolicyconverter.exe
+
+  Server: SVWSPT1_20260908_134741
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSPT1_20260908_134741\Execution_Artifacts\FileHashes.txt
+  Line  : 763
+  Entry : FilePath        : C:\Windows\system32\appidpolicyconverter.exe
+
+  Server: SVWSQL1_20260908_135257
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSQL1_20260908_135257\Execution_Artifacts\FileHashes.txt
+  Line  : 653
+  Entry : FilePath        : C:\Windows\system32\appidpolicyconverter.exe
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 7f33cf8e91510ac2e91cba2f1853efd5b44563d498d16c1c4d1856a6c4541f81
+SERVERS     : SVWBNU02_20260908_132052, SVWDNS02_20260908_132603, SVWRPS03_20260908_134607
+SERVER COUNT: 3
+
+SOURCE LOCATIONS:
+
+  Server: SVWBNU02_20260908_132052
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU02_20260908_132052\Execution_Artifacts\FileHashes.txt
+  Line  : 313
+  Entry : FilePath        : C:\WINDOWS\system32\appidpolicyconverter.exe
+
+  Server: SVWDNS02_20260908_132603
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS02_20260908_132603\Execution_Artifacts\FileHashes.txt
+  Line  : 473
+  Entry : FilePath        : C:\WINDOWS\system32\appidpolicyconverter.exe
+
+  Server: SVWRPS03_20260908_134607
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRPS03_20260908_134607\Execution_Artifacts\FileHashes.txt
+  Line  : 473
+  Entry : FilePath        : C:\WINDOWS\system32\appidpolicyconverter.exe
+
+==========================================================================================
+EXECUTABLE: ccmeval.exe
+==========================================================================================
+
+TOTAL UNIQUE HASH VALUES: 1
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : fddc16ab478d86045767fe457ef4276390ef69b69eb3fa839056cd686f3699db
+SERVERS     : SPRN001_20260908_095526, SVWACS1_20260908_110451, SVWADS1_20260908_131223, SVWADS2_20260908_131604, SVWBNU01_20260908_131940, SVWBNU02_20260908_132052, SVWDAT1_20260908_132233, SVWDIP1_20260908_103936, SVWDNS01_20260908_132401, SVWDNS02_20260908_132603, SVWICA1_20260908_133119, SVWMEM1_20260908_133621, SVWMGT1_20260908_134016, SVWRLY01_20260908_134426, SVWRPS03_20260908_134607, SVWSPT1_20260908_134741, SVWSQL1_20260908_135257
+SERVER COUNT: 17
+
+SOURCE LOCATIONS:
+
+  Server: SPRN001_20260908_095526
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SPRN001_20260908_095526\Execution_Artifacts\FileHashes.txt
+  Line  : 443
+  Entry : FilePath        : C:\Windows\CCM\ccmeval.exe
+
+  Server: SVWACS1_20260908_110451
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWACS1_20260908_110451\Execution_Artifacts\FileHashes.txt
+  Line  : 233
+  Entry : FilePath        : C:\Windows\CCM\ccmeval.exe
+
+  Server: SVWADS1_20260908_131223
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS1_20260908_131223\Execution_Artifacts\FileHashes.txt
+  Line  : 533
+  Entry : FilePath        : C:\Windows\CCM\ccmeval.exe
+
+  Server: SVWADS2_20260908_131604
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS2_20260908_131604\Execution_Artifacts\FileHashes.txt
+  Line  : 513
+  Entry : FilePath        : C:\Windows\CCM\ccmeval.exe
+
+  Server: SVWBNU01_20260908_131940
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU01_20260908_131940\Execution_Artifacts\FileHashes.txt
+  Line  : 363
+  Entry : FilePath        : C:\Windows\CCM\ccmeval.exe
+
+  Server: SVWBNU02_20260908_132052
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU02_20260908_132052\Execution_Artifacts\FileHashes.txt
+  Line  : 183
+  Entry : FilePath        : C:\WINDOWS\CCM\ccmeval.exe
+
+  Server: SVWDAT1_20260908_132233
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDAT1_20260908_132233\Execution_Artifacts\FileHashes.txt
+  Line  : 493
+  Entry : FilePath        : C:\Windows\CCM\ccmeval.exe
+
+  Server: SVWDIP1_20260908_103936
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDIP1_20260908_103936\Execution_Artifacts\FileHashes.txt
+  Line  : 463
+  Entry : FilePath        : C:\Windows\CCM\ccmeval.exe
+
+  Server: SVWDNS01_20260908_132401
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS01_20260908_132401\Execution_Artifacts\FileHashes.txt
+  Line  : 453
+  Entry : FilePath        : C:\Windows\CCM\ccmeval.exe
+
+  Server: SVWDNS02_20260908_132603
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS02_20260908_132603\Execution_Artifacts\FileHashes.txt
+  Line  : 343
+  Entry : FilePath        : C:\WINDOWS\CCM\ccmeval.exe
+
+  Server: SVWICA1_20260908_133119
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWICA1_20260908_133119\Execution_Artifacts\FileHashes.txt
+  Line  : 413
+  Entry : FilePath        : C:\Windows\CCM\ccmeval.exe
+
+  Server: SVWMEM1_20260908_133621
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMEM1_20260908_133621\Execution_Artifacts\FileHashes.txt
+  Line  : 423
+  Entry : FilePath        : C:\Windows\CCM\ccmeval.exe
+
+  Server: SVWMGT1_20260908_134016
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMGT1_20260908_134016\Execution_Artifacts\FileHashes.txt
+  Line  : 423
+  Entry : FilePath        : C:\Windows\CCM\ccmeval.exe
+
+  Server: SVWRLY01_20260908_134426
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRLY01_20260908_134426\Execution_Artifacts\FileHashes.txt
+  Line  : 383
+  Entry : FilePath        : C:\Windows\CCM\ccmeval.exe
+
+  Server: SVWRPS03_20260908_134607
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRPS03_20260908_134607\Execution_Artifacts\FileHashes.txt
+  Line  : 333
+  Entry : FilePath        : C:\WINDOWS\CCM\ccmeval.exe
+
+  Server: SVWSPT1_20260908_134741
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSPT1_20260908_134741\Execution_Artifacts\FileHashes.txt
+  Line  : 593
+  Entry : FilePath        : C:\Windows\CCM\ccmeval.exe
+
+  Server: SVWSQL1_20260908_135257
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSQL1_20260908_135257\Execution_Artifacts\FileHashes.txt
+  Line  : 513
+  Entry : FilePath        : C:\Windows\CCM\ccmeval.exe
+
+==========================================================================================
+EXECUTABLE: cmd.exe
+==========================================================================================
+
+TOTAL UNIQUE HASH VALUES: 6
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 046f009960f70981597cd7b3a1e44cbb4ba5893cc1407734366aa55fbeda5d66
+SERVERS     : SPRN001_20260908_095526, SVWADS1_20260908_131223, SVWDNS01_20260908_132401
+SERVER COUNT: 3
+
+SOURCE LOCATIONS:
+
+  Server: SPRN001_20260908_095526
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SPRN001_20260908_095526\Execution_Artifacts\FileHashes.txt
+  Line  : 641
+  Entry : SourceNames     : \HID ActivClient startup, \Microsoft\Windows\Software Inventory Logging\Collection, \Microsoft\Windows\Software Inventory Logging\Configuration, cmd.exe
+
+  Server: SVWADS1_20260908_131223
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS1_20260908_131223\Execution_Artifacts\FileHashes.txt
+  Line  : 751
+  Entry : SourceNames     : \Microsoft\Windows\Software Inventory Logging\Collection, \Microsoft\Windows\Software Inventory Logging\Configuration, cmd.exe
+
+  Server: SVWDNS01_20260908_132401
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS01_20260908_132401\Execution_Artifacts\FileHashes.txt
+  Line  : 671
+  Entry : SourceNames     : \HID ActivClient startup, \Microsoft\Windows\Software Inventory Logging\Collection, \Microsoft\Windows\Software Inventory Logging\Configuration, cmd.exe
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 124cce1a21c09a5459b79f1212253674c5fc7d0b6a9072355b6603e113f02eb5
+SERVERS     : SVWDNS02_20260908_132603
+SERVER COUNT: 1
+
+SOURCE LOCATIONS:
+
+  Server: SVWDNS02_20260908_132603
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS02_20260908_132603\Execution_Artifacts\FileHashes.txt
+  Line  : 561
+  Entry : SourceNames     : \Microsoft\Windows\Hotpatch\Monitoring, \Microsoft\Windows\Software Inventory Logging\Collection, \Microsoft\Windows\Software Inventory Logging\Configuration, cmd.exe
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 64afc6db3aad1289533662e2d79e27dd55c7dcdb8cd918b08e145ad82ad5acb4
+SERVERS     : SVWBNU02_20260908_132052, SVWDNS02_20260908_132603, SVWRPS03_20260908_134607
+SERVER COUNT: 3
+
+SOURCE LOCATIONS:
+
+  Server: SVWBNU02_20260908_132052
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU02_20260908_132052\Execution_Artifacts\FileHashes.txt
+  Line  : 393
+  Entry : FilePath        : C:\WINDOWS\system32\cmd.exe
+
+  Server: SVWDNS02_20260908_132603
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS02_20260908_132603\Execution_Artifacts\FileHashes.txt
+  Line  : 553
+  Entry : FilePath        : C:\WINDOWS\system32\cmd.exe
+
+  Server: SVWRPS03_20260908_134607
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRPS03_20260908_134607\Execution_Artifacts\FileHashes.txt
+  Line  : 543
+  Entry : FilePath        : C:\WINDOWS\system32\cmd.exe
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : bc866cfcdda37e24dc2634dc282c7a0e6f55209da17a8fa105b07414c0e7c527
+SERVERS     : SPRN001_20260908_095526, SVWACS1_20260908_110451, SVWADS1_20260908_131223, SVWADS2_20260908_131604, SVWBNU01_20260908_131940, SVWDAT1_20260908_132233, SVWDIP1_20260908_103936, SVWDNS01_20260908_132401, SVWICA1_20260908_133119, SVWMEM1_20260908_133621, SVWMGT1_20260908_134016, SVWRLY01_20260908_134426, SVWSPT1_20260908_134741, SVWSQL1_20260908_135257
+SERVER COUNT: 14
+
+SOURCE LOCATIONS:
+
+  Server: SPRN001_20260908_095526
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SPRN001_20260908_095526\Execution_Artifacts\FileHashes.txt
+  Line  : 633
+  Entry : FilePath        : C:\Windows\system32\cmd.exe
+
+  Server: SVWACS1_20260908_110451
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWACS1_20260908_110451\Execution_Artifacts\FileHashes.txt
+  Line  : 433
+  Entry : FilePath        : C:\Windows\system32\cmd.exe
+
+  Server: SVWADS1_20260908_131223
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS1_20260908_131223\Execution_Artifacts\FileHashes.txt
+  Line  : 743
+  Entry : FilePath        : C:\Windows\system32\cmd.exe
+
+  Server: SVWADS2_20260908_131604
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS2_20260908_131604\Execution_Artifacts\FileHashes.txt
+  Line  : 713
+  Entry : FilePath        : C:\Windows\system32\cmd.exe
+
+  Server: SVWBNU01_20260908_131940
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU01_20260908_131940\Execution_Artifacts\FileHashes.txt
+  Line  : 553
+  Entry : FilePath        : C:\Windows\system32\cmd.exe
+
+  Server: SVWDAT1_20260908_132233
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDAT1_20260908_132233\Execution_Artifacts\FileHashes.txt
+  Line  : 713
+  Entry : FilePath        : C:\Windows\system32\cmd.exe
+
+  Server: SVWDIP1_20260908_103936
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDIP1_20260908_103936\Execution_Artifacts\FileHashes.txt
+  Line  : 663
+  Entry : FilePath        : C:\Windows\system32\cmd.exe
+
+  Server: SVWDNS01_20260908_132401
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS01_20260908_132401\Execution_Artifacts\FileHashes.txt
+  Line  : 663
+  Entry : FilePath        : C:\Windows\system32\cmd.exe
+
+  Server: SVWICA1_20260908_133119
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWICA1_20260908_133119\Execution_Artifacts\FileHashes.txt
+  Line  : 623
+  Entry : FilePath        : C:\Windows\system32\cmd.exe
+
+  Server: SVWMEM1_20260908_133621
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMEM1_20260908_133621\Execution_Artifacts\FileHashes.txt
+  Line  : 633
+  Entry : FilePath        : C:\Windows\system32\cmd.exe
+
+  Server: SVWMGT1_20260908_134016
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMGT1_20260908_134016\Execution_Artifacts\FileHashes.txt
+  Line  : 633
+  Entry : FilePath        : C:\Windows\system32\cmd.exe
+
+  Server: SVWRLY01_20260908_134426
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRLY01_20260908_134426\Execution_Artifacts\FileHashes.txt
+  Line  : 593
+  Entry : FilePath        : C:\Windows\system32\cmd.exe
+
+  Server: SVWSPT1_20260908_134741
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSPT1_20260908_134741\Execution_Artifacts\FileHashes.txt
+  Line  : 813
+  Entry : FilePath        : C:\Windows\system32\cmd.exe
+
+  Server: SVWSQL1_20260908_135257
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSQL1_20260908_135257\Execution_Artifacts\FileHashes.txt
+  Line  : 723
+  Entry : FilePath        : C:\Windows\system32\cmd.exe
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : df28efca1bf09c071f12c1ff8ec5c3fedffbeddf3b4ee45f704e22e1b6b4106b
+SERVERS     : SPRN001_20260908_095526, SVWACS1_20260908_110451, SVWADS1_20260908_131223, SVWADS2_20260908_131604, SVWBNU01_20260908_131940, SVWDAT1_20260908_132233, SVWDIP1_20260908_103936, SVWDNS01_20260908_132401, SVWICA1_20260908_133119, SVWMEM1_20260908_133621, SVWMGT1_20260908_134016, SVWRLY01_20260908_134426, SVWSPT1_20260908_134741, SVWSQL1_20260908_135257
+SERVER COUNT: 14
+
+SOURCE LOCATIONS:
+
+  Server: SPRN001_20260908_095526
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SPRN001_20260908_095526\Execution_Artifacts\FileHashes.txt
+  Line  : 4483
+  Entry : FilePath        : C:\Windows\System32\dsregcmd.exe
+
+  Server: SVWACS1_20260908_110451
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWACS1_20260908_110451\Execution_Artifacts\FileHashes.txt
+  Line  : 3993
+  Entry : FilePath        : C:\Windows\System32\dsregcmd.exe
+
+  Server: SVWADS1_20260908_131223
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS1_20260908_131223\Execution_Artifacts\FileHashes.txt
+  Line  : 4633
+  Entry : FilePath        : C:\Windows\System32\dsregcmd.exe
+
+  Server: SVWADS2_20260908_131604
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS2_20260908_131604\Execution_Artifacts\FileHashes.txt
+  Line  : 4603
+  Entry : FilePath        : C:\Windows\System32\dsregcmd.exe
+
+  Server: SVWBNU01_20260908_131940
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU01_20260908_131940\Execution_Artifacts\FileHashes.txt
+  Line  : 4383
+  Entry : FilePath        : C:\Windows\System32\dsregcmd.exe
+
+  Server: SVWDAT1_20260908_132233
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDAT1_20260908_132233\Execution_Artifacts\FileHashes.txt
+  Line  : 4653
+  Entry : FilePath        : C:\Windows\System32\dsregcmd.exe
+
+  Server: SVWDIP1_20260908_103936
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDIP1_20260908_103936\Execution_Artifacts\FileHashes.txt
+  Line  : 4493
+  Entry : FilePath        : C:\Windows\System32\dsregcmd.exe
+
+  Server: SVWDNS01_20260908_132401
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS01_20260908_132401\Execution_Artifacts\FileHashes.txt
+  Line  : 4533
+  Entry : FilePath        : C:\Windows\System32\dsregcmd.exe
+
+  Server: SVWICA1_20260908_133119
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWICA1_20260908_133119\Execution_Artifacts\FileHashes.txt
+  Line  : 4453
+  Entry : FilePath        : C:\Windows\System32\dsregcmd.exe
+
+  Server: SVWMEM1_20260908_133621
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMEM1_20260908_133621\Execution_Artifacts\FileHashes.txt
+  Line  : 4463
+  Entry : FilePath        : C:\Windows\System32\dsregcmd.exe
+
+  Server: SVWMGT1_20260908_134016
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMGT1_20260908_134016\Execution_Artifacts\FileHashes.txt
+  Line  : 4463
+  Entry : FilePath        : C:\Windows\System32\dsregcmd.exe
+
+  Server: SVWRLY01_20260908_134426
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRLY01_20260908_134426\Execution_Artifacts\FileHashes.txt
+  Line  : 4423
+  Entry : FilePath        : C:\Windows\System32\dsregcmd.exe
+
+  Server: SVWSPT1_20260908_134741
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSPT1_20260908_134741\Execution_Artifacts\FileHashes.txt
+  Line  : 4653
+  Entry : FilePath        : C:\Windows\System32\dsregcmd.exe
+
+  Server: SVWSQL1_20260908_135257
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSQL1_20260908_135257\Execution_Artifacts\FileHashes.txt
+  Line  : 4563
+  Entry : FilePath        : C:\Windows\System32\dsregcmd.exe
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : f85fd26a2d327c019a46ae61cea543bb6da35702e4915e2e40f52a5fde2620a5
+SERVERS     : SVWBNU02_20260908_132052, SVWDNS02_20260908_132603, SVWRPS03_20260908_134607
+SERVER COUNT: 3
+
+SOURCE LOCATIONS:
+
+  Server: SVWBNU02_20260908_132052
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU02_20260908_132052\Execution_Artifacts\FileHashes.txt
+  Line  : 4523
+  Entry : FilePath        : C:\WINDOWS\System32\dsregcmd.exe
+
+  Server: SVWDNS02_20260908_132603
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS02_20260908_132603\Execution_Artifacts\FileHashes.txt
+  Line  : 4993
+  Entry : FilePath        : C:\WINDOWS\System32\dsregcmd.exe
+
+  Server: SVWRPS03_20260908_134607
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRPS03_20260908_134607\Execution_Artifacts\FileHashes.txt
+  Line  : 4883
+  Entry : FilePath        : C:\WINDOWS\System32\dsregcmd.exe
+
+==========================================================================================
+EXECUTABLE: compattelrunner.exe
+==========================================================================================
+
+TOTAL UNIQUE HASH VALUES: 2
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 046f009960f70981597cd7b3a1e44cbb4ba5893cc1407734366aa55fbeda5d66
+SERVERS     : SPRN001_20260908_095526, SVWACS1_20260908_110451, SVWADS1_20260908_131223, SVWADS2_20260908_131604, SVWBNU01_20260908_131940, SVWDAT1_20260908_132233, SVWDIP1_20260908_103936, SVWDNS01_20260908_132401, SVWICA1_20260908_133119, SVWMEM1_20260908_133621, SVWMGT1_20260908_134016, SVWRLY01_20260908_134426, SVWSPT1_20260908_134741, SVWSQL1_20260908_135257
+SERVER COUNT: 14
+
+SOURCE LOCATIONS:
+
+  Server: SPRN001_20260908_095526
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SPRN001_20260908_095526\Execution_Artifacts\FileHashes.txt
+  Line  : 643
+  Entry : FilePath        : C:\Windows\system32\compattelrunner.exe
+
+  Server: SVWACS1_20260908_110451
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWACS1_20260908_110451\Execution_Artifacts\FileHashes.txt
+  Line  : 443
+  Entry : FilePath        : C:\Windows\system32\compattelrunner.exe
+
+  Server: SVWADS1_20260908_131223
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS1_20260908_131223\Execution_Artifacts\FileHashes.txt
+  Line  : 753
+  Entry : FilePath        : C:\Windows\system32\compattelrunner.exe
+
+  Server: SVWADS2_20260908_131604
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS2_20260908_131604\Execution_Artifacts\FileHashes.txt
+  Line  : 723
+  Entry : FilePath        : C:\Windows\system32\compattelrunner.exe
+
+  Server: SVWBNU01_20260908_131940
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU01_20260908_131940\Execution_Artifacts\FileHashes.txt
+  Line  : 563
+  Entry : FilePath        : C:\Windows\system32\compattelrunner.exe
+
+  Server: SVWDAT1_20260908_132233
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDAT1_20260908_132233\Execution_Artifacts\FileHashes.txt
+  Line  : 723
+  Entry : FilePath        : C:\Windows\system32\compattelrunner.exe
+
+  Server: SVWDIP1_20260908_103936
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDIP1_20260908_103936\Execution_Artifacts\FileHashes.txt
+  Line  : 673
+  Entry : FilePath        : C:\Windows\system32\compattelrunner.exe
+
+  Server: SVWDNS01_20260908_132401
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS01_20260908_132401\Execution_Artifacts\FileHashes.txt
+  Line  : 673
+  Entry : FilePath        : C:\Windows\system32\compattelrunner.exe
+
+  Server: SVWICA1_20260908_133119
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWICA1_20260908_133119\Execution_Artifacts\FileHashes.txt
+  Line  : 633
+  Entry : FilePath        : C:\Windows\system32\compattelrunner.exe
+
+  Server: SVWMEM1_20260908_133621
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMEM1_20260908_133621\Execution_Artifacts\FileHashes.txt
+  Line  : 643
+  Entry : FilePath        : C:\Windows\system32\compattelrunner.exe
+
+  Server: SVWMGT1_20260908_134016
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMGT1_20260908_134016\Execution_Artifacts\FileHashes.txt
+  Line  : 643
+  Entry : FilePath        : C:\Windows\system32\compattelrunner.exe
+
+  Server: SVWRLY01_20260908_134426
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRLY01_20260908_134426\Execution_Artifacts\FileHashes.txt
+  Line  : 603
+  Entry : FilePath        : C:\Windows\system32\compattelrunner.exe
+
+  Server: SVWSPT1_20260908_134741
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSPT1_20260908_134741\Execution_Artifacts\FileHashes.txt
+  Line  : 823
+  Entry : FilePath        : C:\Windows\system32\compattelrunner.exe
+
+  Server: SVWSQL1_20260908_135257
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSQL1_20260908_135257\Execution_Artifacts\FileHashes.txt
+  Line  : 733
+  Entry : FilePath        : C:\Windows\system32\compattelrunner.exe
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 124cce1a21c09a5459b79f1212253674c5fc7d0b6a9072355b6603e113f02eb5
+SERVERS     : SVWBNU02_20260908_132052, SVWDNS02_20260908_132603, SVWRPS03_20260908_134607
+SERVER COUNT: 3
+
+SOURCE LOCATIONS:
+
+  Server: SVWBNU02_20260908_132052
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU02_20260908_132052\Execution_Artifacts\FileHashes.txt
+  Line  : 403
+  Entry : FilePath        : C:\WINDOWS\system32\compattelrunner.exe
+
+  Server: SVWDNS02_20260908_132603
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS02_20260908_132603\Execution_Artifacts\FileHashes.txt
+  Line  : 563
+  Entry : FilePath        : C:\WINDOWS\system32\compattelrunner.exe
+
+  Server: SVWRPS03_20260908_134607
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRPS03_20260908_134607\Execution_Artifacts\FileHashes.txt
+  Line  : 553
+  Entry : FilePath        : C:\WINDOWS\system32\compattelrunner.exe
+
+==========================================================================================
+EXECUTABLE: DFDWiz.exe
+==========================================================================================
+
+TOTAL UNIQUE HASH VALUES: 2
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 211c577f2902087ad252982e90ac0f00c6712bd536fc99328e3572ae76263805
+SERVERS     : SVWBNU02_20260908_132052, SVWDNS02_20260908_132603, SVWRPS03_20260908_134607
+SERVER COUNT: 3
+
+SOURCE LOCATIONS:
+
+  Server: SVWBNU02_20260908_132052
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU02_20260908_132052\Execution_Artifacts\FileHashes.txt
+  Line  : 463
+  Entry : FilePath        : C:\WINDOWS\system32\DFDWiz.exe
+
+  Server: SVWDNS02_20260908_132603
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS02_20260908_132603\Execution_Artifacts\FileHashes.txt
+  Line  : 633
+  Entry : FilePath        : C:\WINDOWS\system32\DFDWiz.exe
+
+  Server: SVWRPS03_20260908_134607
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRPS03_20260908_134607\Execution_Artifacts\FileHashes.txt
+  Line  : 613
+  Entry : FilePath        : C:\WINDOWS\system32\DFDWiz.exe
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 6b2eea8205fb9a603f49a638cfba45a0c32d71c8f26e9b10cb01050b42fd0bd8
+SERVERS     : SPRN001_20260908_095526, SVWACS1_20260908_110451, SVWADS1_20260908_131223, SVWADS2_20260908_131604, SVWBNU01_20260908_131940, SVWDAT1_20260908_132233, SVWDIP1_20260908_103936, SVWDNS01_20260908_132401, SVWICA1_20260908_133119, SVWMEM1_20260908_133621, SVWMGT1_20260908_134016, SVWRLY01_20260908_134426, SVWSPT1_20260908_134741, SVWSQL1_20260908_135257
+SERVER COUNT: 14
+
+SOURCE LOCATIONS:
+
+  Server: SPRN001_20260908_095526
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SPRN001_20260908_095526\Execution_Artifacts\FileHashes.txt
+  Line  : 713
+  Entry : FilePath        : C:\Windows\system32\DFDWiz.exe
+
+  Server: SVWACS1_20260908_110451
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWACS1_20260908_110451\Execution_Artifacts\FileHashes.txt
+  Line  : 503
+  Entry : FilePath        : C:\Windows\system32\DFDWiz.exe
+
+  Server: SVWADS1_20260908_131223
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS1_20260908_131223\Execution_Artifacts\FileHashes.txt
+  Line  : 813
+  Entry : FilePath        : C:\Windows\system32\DFDWiz.exe
+
+  Server: SVWADS2_20260908_131604
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS2_20260908_131604\Execution_Artifacts\FileHashes.txt
+  Line  : 783
+  Entry : FilePath        : C:\Windows\system32\DFDWiz.exe
+
+  Server: SVWBNU01_20260908_131940
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU01_20260908_131940\Execution_Artifacts\FileHashes.txt
+  Line  : 623
+  Entry : FilePath        : C:\Windows\system32\DFDWiz.exe
+
+  Server: SVWDAT1_20260908_132233
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDAT1_20260908_132233\Execution_Artifacts\FileHashes.txt
+  Line  : 783
+  Entry : FilePath        : C:\Windows\system32\DFDWiz.exe
+
+  Server: SVWDIP1_20260908_103936
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDIP1_20260908_103936\Execution_Artifacts\FileHashes.txt
+  Line  : 733
+  Entry : FilePath        : C:\Windows\system32\DFDWiz.exe
+
+  Server: SVWDNS01_20260908_132401
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS01_20260908_132401\Execution_Artifacts\FileHashes.txt
+  Line  : 733
+  Entry : FilePath        : C:\Windows\system32\DFDWiz.exe
+
+  Server: SVWICA1_20260908_133119
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWICA1_20260908_133119\Execution_Artifacts\FileHashes.txt
+  Line  : 693
+  Entry : FilePath        : C:\Windows\system32\DFDWiz.exe
+
+  Server: SVWMEM1_20260908_133621
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMEM1_20260908_133621\Execution_Artifacts\FileHashes.txt
+  Line  : 703
+  Entry : FilePath        : C:\Windows\system32\DFDWiz.exe
+
+  Server: SVWMGT1_20260908_134016
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMGT1_20260908_134016\Execution_Artifacts\FileHashes.txt
+  Line  : 703
+  Entry : FilePath        : C:\Windows\system32\DFDWiz.exe
+
+  Server: SVWRLY01_20260908_134426
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRLY01_20260908_134426\Execution_Artifacts\FileHashes.txt
+  Line  : 663
+  Entry : FilePath        : C:\Windows\system32\DFDWiz.exe
+
+  Server: SVWSPT1_20260908_134741
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSPT1_20260908_134741\Execution_Artifacts\FileHashes.txt
+  Line  : 883
+  Entry : FilePath        : C:\Windows\system32\DFDWiz.exe
+
+  Server: SVWSQL1_20260908_135257
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSQL1_20260908_135257\Execution_Artifacts\FileHashes.txt
+  Line  : 793
+  Entry : FilePath        : C:\Windows\system32\DFDWiz.exe
+
+==========================================================================================
+EXECUTABLE: dstokenclean.exe
+==========================================================================================
+
+TOTAL UNIQUE HASH VALUES: 2
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 066aeb24ec4007483edb2ac0893236069f463e598fc18ff5646b28d067a74f58
+SERVERS     : SPRN001_20260908_095526, SVWACS1_20260908_110451, SVWADS1_20260908_131223, SVWADS2_20260908_131604, SVWBNU01_20260908_131940, SVWDAT1_20260908_132233, SVWDIP1_20260908_103936, SVWDNS01_20260908_132401, SVWICA1_20260908_133119, SVWMEM1_20260908_133621, SVWMGT1_20260908_134016, SVWRLY01_20260908_134426, SVWSPT1_20260908_134741, SVWSQL1_20260908_135257
+SERVER COUNT: 14
+
+SOURCE LOCATIONS:
+
+  Server: SPRN001_20260908_095526
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SPRN001_20260908_095526\Execution_Artifacts\FileHashes.txt
+  Line  : 4493
+  Entry : FilePath        : C:\Windows\system32\dstokenclean.exe
+
+  Server: SVWACS1_20260908_110451
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWACS1_20260908_110451\Execution_Artifacts\FileHashes.txt
+  Line  : 4003
+  Entry : FilePath        : C:\Windows\system32\dstokenclean.exe
+
+  Server: SVWADS1_20260908_131223
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS1_20260908_131223\Execution_Artifacts\FileHashes.txt
+  Line  : 4643
+  Entry : FilePath        : C:\Windows\system32\dstokenclean.exe
+
+  Server: SVWADS2_20260908_131604
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS2_20260908_131604\Execution_Artifacts\FileHashes.txt
+  Line  : 4613
+  Entry : FilePath        : C:\Windows\system32\dstokenclean.exe
+
+  Server: SVWBNU01_20260908_131940
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU01_20260908_131940\Execution_Artifacts\FileHashes.txt
+  Line  : 4393
+  Entry : FilePath        : C:\Windows\system32\dstokenclean.exe
+
+  Server: SVWDAT1_20260908_132233
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDAT1_20260908_132233\Execution_Artifacts\FileHashes.txt
+  Line  : 4663
+  Entry : FilePath        : C:\Windows\system32\dstokenclean.exe
+
+  Server: SVWDIP1_20260908_103936
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDIP1_20260908_103936\Execution_Artifacts\FileHashes.txt
+  Line  : 4503
+  Entry : FilePath        : C:\Windows\system32\dstokenclean.exe
+
+  Server: SVWDNS01_20260908_132401
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS01_20260908_132401\Execution_Artifacts\FileHashes.txt
+  Line  : 4543
+  Entry : FilePath        : C:\Windows\system32\dstokenclean.exe
+
+  Server: SVWICA1_20260908_133119
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWICA1_20260908_133119\Execution_Artifacts\FileHashes.txt
+  Line  : 4463
+  Entry : FilePath        : C:\Windows\system32\dstokenclean.exe
+
+  Server: SVWMEM1_20260908_133621
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMEM1_20260908_133621\Execution_Artifacts\FileHashes.txt
+  Line  : 4473
+  Entry : FilePath        : C:\Windows\system32\dstokenclean.exe
+
+  Server: SVWMGT1_20260908_134016
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMGT1_20260908_134016\Execution_Artifacts\FileHashes.txt
+  Line  : 4473
+  Entry : FilePath        : C:\Windows\system32\dstokenclean.exe
+
+  Server: SVWRLY01_20260908_134426
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRLY01_20260908_134426\Execution_Artifacts\FileHashes.txt
+  Line  : 4433
+  Entry : FilePath        : C:\Windows\system32\dstokenclean.exe
+
+  Server: SVWSPT1_20260908_134741
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSPT1_20260908_134741\Execution_Artifacts\FileHashes.txt
+  Line  : 4663
+  Entry : FilePath        : C:\Windows\system32\dstokenclean.exe
+
+  Server: SVWSQL1_20260908_135257
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSQL1_20260908_135257\Execution_Artifacts\FileHashes.txt
+  Line  : 4573
+  Entry : FilePath        : C:\Windows\system32\dstokenclean.exe
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 38e4dbbe77423773545def4fedcad64357ea1db16b2f6617a4aaedae5da3c947
+SERVERS     : SVWBNU02_20260908_132052, SVWDNS02_20260908_132603, SVWRPS03_20260908_134607
+SERVER COUNT: 3
+
+SOURCE LOCATIONS:
+
+  Server: SVWBNU02_20260908_132052
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU02_20260908_132052\Execution_Artifacts\FileHashes.txt
+  Line  : 4533
+  Entry : FilePath        : C:\WINDOWS\system32\dstokenclean.exe
+
+  Server: SVWDNS02_20260908_132603
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS02_20260908_132603\Execution_Artifacts\FileHashes.txt
+  Line  : 5003
+  Entry : FilePath        : C:\WINDOWS\system32\dstokenclean.exe
+
+  Server: SVWRPS03_20260908_134607
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRPS03_20260908_134607\Execution_Artifacts\FileHashes.txt
+  Line  : 4893
+  Entry : FilePath        : C:\WINDOWS\system32\dstokenclean.exe
+
+==========================================================================================
+EXECUTABLE: dxgiadaptercache.exe
+==========================================================================================
+
+TOTAL UNIQUE HASH VALUES: 2
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 9fae7b4f1e94bdc83e593d056dda7ac801fc382781659099a0c61f9ccf3c234a
+SERVERS     : SVWBNU02_20260908_132052, SVWDNS02_20260908_132603, SVWRPS03_20260908_134607
+SERVER COUNT: 3
+
+SOURCE LOCATIONS:
+
+  Server: SVWBNU02_20260908_132052
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU02_20260908_132052\Execution_Artifacts\FileHashes.txt
+  Line  : 4543
+  Entry : FilePath        : C:\WINDOWS\system32\dxgiadaptercache.exe
+
+  Server: SVWDNS02_20260908_132603
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS02_20260908_132603\Execution_Artifacts\FileHashes.txt
+  Line  : 5013
+  Entry : FilePath        : C:\WINDOWS\system32\dxgiadaptercache.exe
+
+  Server: SVWRPS03_20260908_134607
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRPS03_20260908_134607\Execution_Artifacts\FileHashes.txt
+  Line  : 4903
+  Entry : FilePath        : C:\WINDOWS\system32\dxgiadaptercache.exe
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : ba598efd9d9c4449deac83f78cec893aa127f31767902d6dd69a157b65450240
+SERVERS     : SPRN001_20260908_095526, SVWACS1_20260908_110451, SVWADS1_20260908_131223, SVWADS2_20260908_131604, SVWBNU01_20260908_131940, SVWDAT1_20260908_132233, SVWDIP1_20260908_103936, SVWDNS01_20260908_132401, SVWICA1_20260908_133119, SVWMEM1_20260908_133621, SVWMGT1_20260908_134016, SVWRLY01_20260908_134426, SVWSPT1_20260908_134741, SVWSQL1_20260908_135257
+SERVER COUNT: 14
+
+SOURCE LOCATIONS:
+
+  Server: SPRN001_20260908_095526
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SPRN001_20260908_095526\Execution_Artifacts\FileHashes.txt
+  Line  : 4513
+  Entry : FilePath        : C:\Windows\system32\dxgiadaptercache.exe
+
+  Server: SVWACS1_20260908_110451
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWACS1_20260908_110451\Execution_Artifacts\FileHashes.txt
+  Line  : 4023
+  Entry : FilePath        : C:\Windows\system32\dxgiadaptercache.exe
+
+  Server: SVWADS1_20260908_131223
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS1_20260908_131223\Execution_Artifacts\FileHashes.txt
+  Line  : 4663
+  Entry : FilePath        : C:\Windows\system32\dxgiadaptercache.exe
+
+  Server: SVWADS2_20260908_131604
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS2_20260908_131604\Execution_Artifacts\FileHashes.txt
+  Line  : 4633
+  Entry : FilePath        : C:\Windows\system32\dxgiadaptercache.exe
+
+  Server: SVWBNU01_20260908_131940
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU01_20260908_131940\Execution_Artifacts\FileHashes.txt
+  Line  : 4413
+  Entry : FilePath        : C:\Windows\system32\dxgiadaptercache.exe
+
+  Server: SVWDAT1_20260908_132233
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDAT1_20260908_132233\Execution_Artifacts\FileHashes.txt
+  Line  : 4683
+  Entry : FilePath        : C:\Windows\system32\dxgiadaptercache.exe
+
+  Server: SVWDIP1_20260908_103936
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDIP1_20260908_103936\Execution_Artifacts\FileHashes.txt
+  Line  : 4523
+  Entry : FilePath        : C:\Windows\system32\dxgiadaptercache.exe
+
+  Server: SVWDNS01_20260908_132401
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS01_20260908_132401\Execution_Artifacts\FileHashes.txt
+  Line  : 4563
+  Entry : FilePath        : C:\Windows\system32\dxgiadaptercache.exe
+
+  Server: SVWICA1_20260908_133119
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWICA1_20260908_133119\Execution_Artifacts\FileHashes.txt
+  Line  : 4483
+  Entry : FilePath        : C:\Windows\system32\dxgiadaptercache.exe
+
+  Server: SVWMEM1_20260908_133621
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMEM1_20260908_133621\Execution_Artifacts\FileHashes.txt
+  Line  : 4493
+  Entry : FilePath        : C:\Windows\system32\dxgiadaptercache.exe
+
+  Server: SVWMGT1_20260908_134016
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMGT1_20260908_134016\Execution_Artifacts\FileHashes.txt
+  Line  : 4493
+  Entry : FilePath        : C:\Windows\system32\dxgiadaptercache.exe
+
+  Server: SVWRLY01_20260908_134426
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRLY01_20260908_134426\Execution_Artifacts\FileHashes.txt
+  Line  : 4453
+  Entry : FilePath        : C:\Windows\system32\dxgiadaptercache.exe
+
+  Server: SVWSPT1_20260908_134741
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSPT1_20260908_134741\Execution_Artifacts\FileHashes.txt
+  Line  : 4683
+  Entry : FilePath        : C:\Windows\system32\dxgiadaptercache.exe
+
+  Server: SVWSQL1_20260908_135257
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSQL1_20260908_135257\Execution_Artifacts\FileHashes.txt
+  Line  : 4593
+  Entry : FilePath        : C:\Windows\system32\dxgiadaptercache.exe
+
+==========================================================================================
+EXECUTABLE: Execute=cmd.exe
+==========================================================================================
+
+No hashes found.
+
+==========================================================================================
+EXECUTABLE: lpremove.exe
+==========================================================================================
+
+TOTAL UNIQUE HASH VALUES: 2
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : db71a7cda42c05b624ceb4b21f079b8acbedefc3288bdda61d279b78e2f38af8
+SERVERS     : SPRN001_20260908_095526, SVWACS1_20260908_110451, SVWADS1_20260908_131223, SVWADS2_20260908_131604, SVWBNU01_20260908_131940, SVWDAT1_20260908_132233, SVWDIP1_20260908_103936, SVWDNS01_20260908_132401, SVWICA1_20260908_133119, SVWMEM1_20260908_133621, SVWMGT1_20260908_134016, SVWRLY01_20260908_134426, SVWSPT1_20260908_134741, SVWSQL1_20260908_135257
+SERVER COUNT: 14
+
+SOURCE LOCATIONS:
+
+  Server: SPRN001_20260908_095526
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SPRN001_20260908_095526\Execution_Artifacts\FileHashes.txt
+  Line  : 4573
+  Entry : FilePath        : C:\Windows\system32\lpremove.exe
+
+  Server: SVWACS1_20260908_110451
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWACS1_20260908_110451\Execution_Artifacts\FileHashes.txt
+  Line  : 4083
+  Entry : FilePath        : C:\Windows\system32\lpremove.exe
+
+  Server: SVWADS1_20260908_131223
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS1_20260908_131223\Execution_Artifacts\FileHashes.txt
+  Line  : 4733
+  Entry : FilePath        : C:\Windows\system32\lpremove.exe
+
+  Server: SVWADS2_20260908_131604
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS2_20260908_131604\Execution_Artifacts\FileHashes.txt
+  Line  : 4703
+  Entry : FilePath        : C:\Windows\system32\lpremove.exe
+
+  Server: SVWBNU01_20260908_131940
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU01_20260908_131940\Execution_Artifacts\FileHashes.txt
+  Line  : 4473
+  Entry : FilePath        : C:\Windows\system32\lpremove.exe
+
+  Server: SVWDAT1_20260908_132233
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDAT1_20260908_132233\Execution_Artifacts\FileHashes.txt
+  Line  : 4743
+  Entry : FilePath        : C:\Windows\system32\lpremove.exe
+
+  Server: SVWDIP1_20260908_103936
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDIP1_20260908_103936\Execution_Artifacts\FileHashes.txt
+  Line  : 4583
+  Entry : FilePath        : C:\Windows\system32\lpremove.exe
+
+  Server: SVWDNS01_20260908_132401
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS01_20260908_132401\Execution_Artifacts\FileHashes.txt
+  Line  : 4623
+  Entry : FilePath        : C:\Windows\system32\lpremove.exe
+
+  Server: SVWICA1_20260908_133119
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWICA1_20260908_133119\Execution_Artifacts\FileHashes.txt
+  Line  : 4563
+  Entry : FilePath        : C:\Windows\system32\lpremove.exe
+
+  Server: SVWMEM1_20260908_133621
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMEM1_20260908_133621\Execution_Artifacts\FileHashes.txt
+  Line  : 4563
+  Entry : FilePath        : C:\Windows\system32\lpremove.exe
+
+  Server: SVWMGT1_20260908_134016
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMGT1_20260908_134016\Execution_Artifacts\FileHashes.txt
+  Line  : 4553
+  Entry : FilePath        : C:\Windows\system32\lpremove.exe
+
+  Server: SVWRLY01_20260908_134426
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRLY01_20260908_134426\Execution_Artifacts\FileHashes.txt
+  Line  : 4523
+  Entry : FilePath        : C:\Windows\system32\lpremove.exe
+
+  Server: SVWSPT1_20260908_134741
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSPT1_20260908_134741\Execution_Artifacts\FileHashes.txt
+  Line  : 4753
+  Entry : FilePath        : C:\Windows\system32\lpremove.exe
+
+  Server: SVWSQL1_20260908_135257
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSQL1_20260908_135257\Execution_Artifacts\FileHashes.txt
+  Line  : 4653
+  Entry : FilePath        : C:\Windows\system32\lpremove.exe
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : e7094471d2f70c5007ca9d34499eb27f76ca8e799441d9e2628e714fc50b5644
+SERVERS     : SVWBNU02_20260908_132052, SVWDNS02_20260908_132603, SVWRPS03_20260908_134607
+SERVER COUNT: 3
+
+SOURCE LOCATIONS:
+
+  Server: SVWBNU02_20260908_132052
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU02_20260908_132052\Execution_Artifacts\FileHashes.txt
+  Line  : 4583
+  Entry : FilePath        : C:\WINDOWS\system32\lpremove.exe
+
+  Server: SVWDNS02_20260908_132603
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS02_20260908_132603\Execution_Artifacts\FileHashes.txt
+  Line  : 5053
+  Entry : FilePath        : C:\WINDOWS\system32\lpremove.exe
+
+  Server: SVWRPS03_20260908_134607
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRPS03_20260908_134607\Execution_Artifacts\FileHashes.txt
+  Line  : 4943
+  Entry : FilePath        : C:\WINDOWS\system32\lpremove.exe
+
+==========================================================================================
+EXECUTABLE: MusNotification.exe
+==========================================================================================
+
+TOTAL UNIQUE HASH VALUES: 1
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 34784ed4664f8471142dea564c286f4ec00fdcc8e29070046c9cb3a7d5db1233
+SERVERS     : SPRN001_20260908_095526, SVWACS1_20260908_110451, SVWADS1_20260908_131223, SVWADS2_20260908_131604, SVWBNU01_20260908_131940, SVWDAT1_20260908_132233, SVWDIP1_20260908_103936, SVWDNS01_20260908_132401, SVWICA1_20260908_133119, SVWMEM1_20260908_133621, SVWMGT1_20260908_134016, SVWRLY01_20260908_134426, SVWSPT1_20260908_134741, SVWSQL1_20260908_135257
+SERVER COUNT: 14
+
+SOURCE LOCATIONS:
+
+  Server: SPRN001_20260908_095526
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SPRN001_20260908_095526\Execution_Artifacts\FileHashes.txt
+  Line  : 4633
+  Entry : FilePath        : C:\Windows\system32\MusNotification.exe
+
+  Server: SVWACS1_20260908_110451
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWACS1_20260908_110451\Execution_Artifacts\FileHashes.txt
+  Line  : 4153
+  Entry : FilePath        : C:\Windows\system32\MusNotification.exe
+
+  Server: SVWADS1_20260908_131223
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS1_20260908_131223\Execution_Artifacts\FileHashes.txt
+  Line  : 4793
+  Entry : FilePath        : C:\Windows\system32\MusNotification.exe
+
+  Server: SVWADS2_20260908_131604
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS2_20260908_131604\Execution_Artifacts\FileHashes.txt
+  Line  : 4753
+  Entry : FilePath        : C:\Windows\system32\MusNotification.exe
+
+  Server: SVWBNU01_20260908_131940
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU01_20260908_131940\Execution_Artifacts\FileHashes.txt
+  Line  : 4533
+  Entry : FilePath        : C:\Windows\system32\MusNotification.exe
+
+  Server: SVWDAT1_20260908_132233
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDAT1_20260908_132233\Execution_Artifacts\FileHashes.txt
+  Line  : 4803
+  Entry : FilePath        : C:\Windows\system32\MusNotification.exe
+
+  Server: SVWDIP1_20260908_103936
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDIP1_20260908_103936\Execution_Artifacts\FileHashes.txt
+  Line  : 4633
+  Entry : FilePath        : C:\Windows\system32\MusNotification.exe
+
+  Server: SVWDNS01_20260908_132401
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS01_20260908_132401\Execution_Artifacts\FileHashes.txt
+  Line  : 4683
+  Entry : FilePath        : C:\Windows\system32\MusNotification.exe
+
+  Server: SVWICA1_20260908_133119
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWICA1_20260908_133119\Execution_Artifacts\FileHashes.txt
+  Line  : 4623
+  Entry : FilePath        : C:\Windows\system32\MusNotification.exe
+
+  Server: SVWMEM1_20260908_133621
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMEM1_20260908_133621\Execution_Artifacts\FileHashes.txt
+  Line  : 4623
+  Entry : FilePath        : C:\Windows\system32\MusNotification.exe
+
+  Server: SVWMGT1_20260908_134016
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMGT1_20260908_134016\Execution_Artifacts\FileHashes.txt
+  Line  : 4613
+  Entry : FilePath        : C:\Windows\system32\MusNotification.exe
+
+  Server: SVWRLY01_20260908_134426
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRLY01_20260908_134426\Execution_Artifacts\FileHashes.txt
+  Line  : 4583
+  Entry : FilePath        : C:\Windows\system32\MusNotification.exe
+
+  Server: SVWSPT1_20260908_134741
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSPT1_20260908_134741\Execution_Artifacts\FileHashes.txt
+  Line  : 4813
+  Entry : FilePath        : C:\Windows\system32\MusNotification.exe
+
+  Server: SVWSQL1_20260908_135257
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSQL1_20260908_135257\Execution_Artifacts\FileHashes.txt
+  Line  : 4713
+  Entry : FilePath        : C:\Windows\system32\MusNotification.exe
+
+==========================================================================================
+EXECUTABLE: netbanner.exe
+==========================================================================================
+
+TOTAL UNIQUE HASH VALUES: 10
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 07221debc2f10f3bf7ee2d5c32109eb67369e3eb8aac26a4c14e8bd9cf7836f0
+SERVERS     : SVWACS1_20260908_110451
+SERVER COUNT: 1
+
+SOURCE LOCATIONS:
+
+  Server: SVWACS1_20260908_110451
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWACS1_20260908_110451\Execution_Artifacts\FileHashes.txt
+  Line  : 61
+  Entry : SourceNames     : netbanner.exe, NetBanner.lnk
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 1790372c9a2a276fba536b8ac26c28bdb9d81f06f6b910efd1ca431bf793e75b
+SERVERS     : SVWACS1_20260908_110451
+SERVER COUNT: 1
+
+SOURCE LOCATIONS:
+
+  Server: SVWACS1_20260908_110451
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWACS1_20260908_110451\Execution_Artifacts\FileHashes.txt
+  Line  : 23
+  Entry : FilePath        : C:\Program Files (x86)\Microsoft\NetBanner\NetBanner.exe
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 265c56cee5610631c814b9aadf149fd165509ad5813d9788a83fa20edb25cc4e
+SERVERS     : SVWACS1_20260908_110451
+SERVER COUNT: 1
+
+SOURCE LOCATIONS:
+
+  Server: SVWACS1_20260908_110451
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWACS1_20260908_110451\Execution_Artifacts\FileHashes.txt
+  Line  : 31
+  Entry : SourceNames     : \Microsoft\NetBanner\NetBannerLogon, NetBanner.exe
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 3d84698700920b06bfbd6b26dab9535d90012b487b5e991dfcffa458ce1fc390
+SERVERS     : SVWBNU02_20260908_132052
+SERVER COUNT: 1
+
+SOURCE LOCATIONS:
+
+  Server: SVWBNU02_20260908_132052
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU02_20260908_132052\Execution_Artifacts\FileHashes.txt
+  Line  : 31
+  Entry : SourceNames     : netbanner.exe, NetBanner.lnk
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 5954ccaa303aaa33a8844515b0809920fa908f8d806f8860b98d1f557a79adee
+SERVERS     : SPRN001_20260908_095526, SVWDAT1_20260908_132233
+SERVER COUNT: 2
+
+SOURCE LOCATIONS:
+
+  Server: SPRN001_20260908_095526
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SPRN001_20260908_095526\Execution_Artifacts\FileHashes.txt
+  Line  : 21
+  Entry : SourceNames     : \Microsoft\NetBanner\NetBannerLogon, NetBanner.exe
+
+  Server: SVWDAT1_20260908_132233
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDAT1_20260908_132233\Execution_Artifacts\FileHashes.txt
+  Line  : 21
+  Entry : SourceNames     : \Microsoft\NetBanner\NetBannerLogon, NetBanner.exe
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 5d59691843a2e431b86404ec5c1affcfffa6eb5a30c4092b66571e5c92b5839f
+SERVERS     : SVWDIP1_20260908_103936
+SERVER COUNT: 1
+
+SOURCE LOCATIONS:
+
+  Server: SVWDIP1_20260908_103936
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDIP1_20260908_103936\Execution_Artifacts\FileHashes.txt
+  Line  : 21
+  Entry : SourceNames     : \Microsoft\NetBanner\NetBannerLogon, NetBanner.exe
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA1
+HASH        : 6b7dc62fd1492acf67e390ad0b77447ef98f83c5
+SERVERS     : SPRN001_20260908_095526, SVWACS1_20260908_110451, SVWADS1_20260908_131223, SVWADS2_20260908_131604, SVWBNU01_20260908_131940, SVWBNU02_20260908_132052, SVWDAT1_20260908_132233, SVWDIP1_20260908_103936, SVWDNS01_20260908_132401, SVWDNS02_20260908_132603, SVWICA1_20260908_133119, SVWMEM1_20260908_133621, SVWMGT1_20260908_134016, SVWRLY01_20260908_134426, SVWRPS03_20260908_134607, SVWSPT1_20260908_134741, SVWSQL1_20260908_135257
+SERVER COUNT: 17
+
+SOURCE LOCATIONS:
+
+  Server: SPRN001_20260908_095526
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SPRN001_20260908_095526\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 7
+  Entry : Summary          : AllUsers - NetBanner.lnk -> C:\Program Files\JSP\netbanner.exe
+
+  Server: SPRN001_20260908_095526
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SPRN001_20260908_095526\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 11
+  Entry : Evidence         : {"Scope":"AllUsers","ProfileSid":null,"ProfilePath":"C:\\ProgramData","StartupPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup","ItemName":"NetBanner.lnk","ItemPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\NetBanner.lnk","ItemExtension":".lnk","Length":904,"CreationTime":"\/Date(1724727805812)\/","LastWriteTime":"\/Date(1788828375725)\/","ShortcutResolved":true,"ResolvedTarget":"C:\\Program Files\\JSP\\netbanner.exe","TargetExtension":".exe","TargetExists":true,"Arguments":"","WorkingDirectory":"","IconLocation":",0","SignatureStatus":"UnknownError","IsSigned":false,"IsMicrosoftSigner":false,"SignerSubject":"CN=NAEAAZAHSUCA1.adds.navy.mil, CN=NAEAAZAHSUCA1","SignerIssuer":"CN=Flankspeed-S-CA-01, DC=adds, DC=navy, DC=mil","SignerThumbprint":"6B7DC62FD1492ACF67E390AD0B77447EF98F83C5","StatusMessage":"A certificate chain processed, but terminated in a root certificate which is not trusted by the trust provider"}
+
+  Server: SVWACS1_20260908_110451
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWACS1_20260908_110451\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 7
+  Entry : Summary          : AllUsers - NetBanner.lnk -> C:\Program Files\JSP\netbanner.exe
+
+  Server: SVWACS1_20260908_110451
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWACS1_20260908_110451\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 11
+  Entry : Evidence         : {"Scope":"AllUsers","ProfileSid":null,"ProfilePath":"C:\\ProgramData","StartupPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup","ItemName":"NetBanner.lnk","ItemPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\NetBanner.lnk","ItemExtension":".lnk","Length":904,"CreationTime":"\/Date(1750899208126)\/","LastWriteTime":"\/Date(1788829022578)\/","ShortcutResolved":true,"ResolvedTarget":"C:\\Program Files\\JSP\\netbanner.exe","TargetExtension":".exe","TargetExists":true,"Arguments":"","WorkingDirectory":"","IconLocation":",0","SignatureStatus":"UnknownError","IsSigned":false,"IsMicrosoftSigner":false,"SignerSubject":"CN=NAEAAZAHSUCA1.adds.navy.mil, CN=NAEAAZAHSUCA1","SignerIssuer":"CN=Flankspeed-S-CA-01, DC=adds, DC=navy, DC=mil","SignerThumbprint":"6B7DC62FD1492ACF67E390AD0B77447EF98F83C5","StatusMessage":"A certificate chain processed, but terminated in a root certificate which is not trusted by the trust provider"}
+
+  Server: SVWADS1_20260908_131223
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS1_20260908_131223\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 7
+  Entry : Summary          : AllUsers - NetBanner.lnk -> C:\Program Files\JSP\netbanner.exe
+
+  Server: SVWADS1_20260908_131223
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS1_20260908_131223\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 11
+  Entry : Evidence         : {"Scope":"AllUsers","ProfileSid":null,"ProfilePath":"C:\\ProgramData","StartupPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup","ItemName":"NetBanner.lnk","ItemPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\NetBanner.lnk","ItemExtension":".lnk","Length":904,"CreationTime":"\/Date(1724721767476)\/","LastWriteTime":"\/Date(1788841503295)\/","ShortcutResolved":true,"ResolvedTarget":"C:\\Program Files\\JSP\\netbanner.exe","TargetExtension":".exe","TargetExists":true,"Arguments":"","WorkingDirectory":"","IconLocation":",0","SignatureStatus":"UnknownError","IsSigned":false,"IsMicrosoftSigner":false,"SignerSubject":"CN=NAEAAZAHSUCA1.adds.navy.mil, CN=NAEAAZAHSUCA1","SignerIssuer":"CN=Flankspeed-S-CA-01, DC=adds, DC=navy, DC=mil","SignerThumbprint":"6B7DC62FD1492ACF67E390AD0B77447EF98F83C5","StatusMessage":"A certificate chain processed, but terminated in a root certificate which is not trusted by the trust provider"}
+
+  Server: SVWADS2_20260908_131604
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS2_20260908_131604\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 7
+  Entry : Summary          : AllUsers - NetBanner.lnk -> C:\Program Files\JSP\netbanner.exe
+
+  Server: SVWADS2_20260908_131604
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS2_20260908_131604\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 11
+  Entry : Evidence         : {"Scope":"AllUsers","ProfileSid":null,"ProfilePath":"C:\\ProgramData","StartupPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup","ItemName":"NetBanner.lnk","ItemPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\NetBanner.lnk","ItemExtension":".lnk","Length":904,"CreationTime":"\/Date(1724721652292)\/","LastWriteTime":"\/Date(1788841746914)\/","ShortcutResolved":true,"ResolvedTarget":"C:\\Program Files\\JSP\\netbanner.exe","TargetExtension":".exe","TargetExists":true,"Arguments":"","WorkingDirectory":"","IconLocation":",0","SignatureStatus":"UnknownError","IsSigned":false,"IsMicrosoftSigner":false,"SignerSubject":"CN=NAEAAZAHSUCA1.adds.navy.mil, CN=NAEAAZAHSUCA1","SignerIssuer":"CN=Flankspeed-S-CA-01, DC=adds, DC=navy, DC=mil","SignerThumbprint":"6B7DC62FD1492ACF67E390AD0B77447EF98F83C5","StatusMessage":"A certificate chain processed, but terminated in a root certificate which is not trusted by the trust provider"}
+
+  Server: SVWBNU01_20260908_131940
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU01_20260908_131940\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 7
+  Entry : Summary          : AllUsers - NetBanner.lnk -> C:\Program Files\JSP\netbanner.exe
+
+  Server: SVWBNU01_20260908_131940
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU01_20260908_131940\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 11
+  Entry : Evidence         : {"Scope":"AllUsers","ProfileSid":null,"ProfilePath":"C:\\ProgramData","StartupPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup","ItemName":"NetBanner.lnk","ItemPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\NetBanner.lnk","ItemExtension":".lnk","Length":904,"CreationTime":"\/Date(1746755197411)\/","LastWriteTime":"\/Date(1788836070728)\/","ShortcutResolved":true,"ResolvedTarget":"C:\\Program Files\\JSP\\netbanner.exe","TargetExtension":".exe","TargetExists":true,"Arguments":"","WorkingDirectory":"","IconLocation":",0","SignatureStatus":"UnknownError","IsSigned":false,"IsMicrosoftSigner":false,"SignerSubject":"CN=NAEAAZAHSUCA1.adds.navy.mil, CN=NAEAAZAHSUCA1","SignerIssuer":"CN=Flankspeed-S-CA-01, DC=adds, DC=navy, DC=mil","SignerThumbprint":"6B7DC62FD1492ACF67E390AD0B77447EF98F83C5","StatusMessage":"A certificate chain processed, but terminated in a root certificate which is not trusted by the trust provider"}
+
+  Server: SVWBNU02_20260908_132052
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU02_20260908_132052\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 7
+  Entry : Summary          : AllUsers - NetBanner.lnk -> C:\Program Files\JSP\netbanner.exe
+
+  Server: SVWBNU02_20260908_132052
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU02_20260908_132052\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 11
+  Entry : Evidence         : {"Scope":"AllUsers","ProfileSid":null,"ProfilePath":"C:\\ProgramData","StartupPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup","ItemName":"NetBanner.lnk","ItemPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\NetBanner.lnk","ItemExtension":".lnk","Length":902,"CreationTime":"\/Date(1764911336947)\/","LastWriteTime":"\/Date(1788836791342)\/","ShortcutResolved":true,"ResolvedTarget":"C:\\Program Files\\JSP\\netbanner.exe","TargetExtension":".exe","TargetExists":true,"Arguments":"","WorkingDirectory":"","IconLocation":",0","SignatureStatus":"UnknownError","IsSigned":false,"IsMicrosoftSigner":false,"SignerSubject":"CN=NAEAAZAHSUCA1.adds.navy.mil, CN=NAEAAZAHSUCA1","SignerIssuer":"CN=Flankspeed-S-CA-01, DC=adds, DC=navy, DC=mil","SignerThumbprint":"6B7DC62FD1492ACF67E390AD0B77447EF98F83C5","StatusMessage":"A certificate chain processed, but terminated in a root certificate which is not trusted by the trust provider"}
+
+  Server: SVWDAT1_20260908_132233
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDAT1_20260908_132233\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 7
+  Entry : Summary          : AllUsers - NetBanner.lnk -> C:\Program Files\JSP\netbanner.exe
+
+  Server: SVWDAT1_20260908_132233
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDAT1_20260908_132233\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 11
+  Entry : Evidence         : {"Scope":"AllUsers","ProfileSid":null,"ProfilePath":"C:\\ProgramData","StartupPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup","ItemName":"NetBanner.lnk","ItemPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\NetBanner.lnk","ItemExtension":".lnk","Length":904,"CreationTime":"\/Date(1724723330245)\/","LastWriteTime":"\/Date(1788841358448)\/","ShortcutResolved":true,"ResolvedTarget":"C:\\Program Files\\JSP\\netbanner.exe","TargetExtension":".exe","TargetExists":true,"Arguments":"","WorkingDirectory":"","IconLocation":",0","SignatureStatus":"UnknownError","IsSigned":false,"IsMicrosoftSigner":false,"SignerSubject":"CN=NAEAAZAHSUCA1.adds.navy.mil, CN=NAEAAZAHSUCA1","SignerIssuer":"CN=Flankspeed-S-CA-01, DC=adds, DC=navy, DC=mil","SignerThumbprint":"6B7DC62FD1492ACF67E390AD0B77447EF98F83C5","StatusMessage":"A certificate chain processed, but terminated in a root certificate which is not trusted by the trust provider"}
+
+  Server: SVWDIP1_20260908_103936
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDIP1_20260908_103936\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 7
+  Entry : Summary          : AllUsers - NetBanner.lnk -> C:\Program Files\JSP\netbanner.exe
+
+  Server: SVWDIP1_20260908_103936
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDIP1_20260908_103936\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 11
+  Entry : Evidence         : {"Scope":"AllUsers","ProfileSid":null,"ProfilePath":"C:\\ProgramData","StartupPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup","ItemName":"NetBanner.lnk","ItemPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\NetBanner.lnk","ItemExtension":".lnk","Length":904,"CreationTime":"\/Date(1724724407149)\/","LastWriteTime":"\/Date(1788831638612)\/","ShortcutResolved":true,"ResolvedTarget":"C:\\Program Files\\JSP\\netbanner.exe","TargetExtension":".exe","TargetExists":true,"Arguments":"","WorkingDirectory":"","IconLocation":",0","SignatureStatus":"UnknownError","IsSigned":false,"IsMicrosoftSigner":false,"SignerSubject":"CN=NAEAAZAHSUCA1.adds.navy.mil, CN=NAEAAZAHSUCA1","SignerIssuer":"CN=Flankspeed-S-CA-01, DC=adds, DC=navy, DC=mil","SignerThumbprint":"6B7DC62FD1492ACF67E390AD0B77447EF98F83C5","StatusMessage":"A certificate chain processed, but terminated in a root certificate which is not trusted by the trust provider"}
+
+  Server: SVWDNS01_20260908_132401
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS01_20260908_132401\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 7
+  Entry : Summary          : AllUsers - NetBanner.lnk -> C:\Program Files\JSP\netbanner.exe
+
+  Server: SVWDNS01_20260908_132401
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS01_20260908_132401\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 11
+  Entry : Evidence         : {"Scope":"AllUsers","ProfileSid":null,"ProfilePath":"C:\\ProgramData","StartupPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup","ItemName":"NetBanner.lnk","ItemPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\NetBanner.lnk","ItemExtension":".lnk","Length":904,"CreationTime":"\/Date(1741127331137)\/","LastWriteTime":"\/Date(1788839207920)\/","ShortcutResolved":true,"ResolvedTarget":"C:\\Program Files\\JSP\\netbanner.exe","TargetExtension":".exe","TargetExists":true,"Arguments":"","WorkingDirectory":"","IconLocation":",0","SignatureStatus":"UnknownError","IsSigned":false,"IsMicrosoftSigner":false,"SignerSubject":"CN=NAEAAZAHSUCA1.adds.navy.mil, CN=NAEAAZAHSUCA1","SignerIssuer":"CN=Flankspeed-S-CA-01, DC=adds, DC=navy, DC=mil","SignerThumbprint":"6B7DC62FD1492ACF67E390AD0B77447EF98F83C5","StatusMessage":"A certificate chain processed, but terminated in a root certificate which is not trusted by the trust provider"}
+
+  Server: SVWDNS02_20260908_132603
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS02_20260908_132603\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 7
+  Entry : Summary          : AllUsers - NetBanner.lnk -> C:\Program Files\JSP\netbanner.exe
+
+  Server: SVWDNS02_20260908_132603
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS02_20260908_132603\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 11
+  Entry : Evidence         : {"Scope":"AllUsers","ProfileSid":null,"ProfilePath":"C:\\ProgramData","StartupPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup","ItemName":"NetBanner.lnk","ItemPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\NetBanner.lnk","ItemExtension":".lnk","Length":902,"CreationTime":"\/Date(1764911336947)\/","LastWriteTime":"\/Date(1788838267050)\/","ShortcutResolved":true,"ResolvedTarget":"C:\\Program Files\\JSP\\netbanner.exe","TargetExtension":".exe","TargetExists":true,"Arguments":"","WorkingDirectory":"","IconLocation":",0","SignatureStatus":"UnknownError","IsSigned":false,"IsMicrosoftSigner":false,"SignerSubject":"CN=NAEAAZAHSUCA1.adds.navy.mil, CN=NAEAAZAHSUCA1","SignerIssuer":"CN=Flankspeed-S-CA-01, DC=adds, DC=navy, DC=mil","SignerThumbprint":"6B7DC62FD1492ACF67E390AD0B77447EF98F83C5","StatusMessage":"A certificate chain processed, but terminated in a root certificate which is not trusted by the trust provider"}
+
+  Server: SVWICA1_20260908_133119
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWICA1_20260908_133119\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 7
+  Entry : Summary          : AllUsers - NetBanner.lnk -> C:\Program Files\JSP\netbanner.exe
+
+  Server: SVWICA1_20260908_133119
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWICA1_20260908_133119\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 11
+  Entry : Evidence         : {"Scope":"AllUsers","ProfileSid":null,"ProfilePath":"C:\\ProgramData","StartupPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup","ItemName":"NetBanner.lnk","ItemPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\NetBanner.lnk","ItemExtension":".lnk","Length":904,"CreationTime":"\/Date(1724724308265)\/","LastWriteTime":"\/Date(1788840213113)\/","ShortcutResolved":true,"ResolvedTarget":"C:\\Program Files\\JSP\\netbanner.exe","TargetExtension":".exe","TargetExists":true,"Arguments":"","WorkingDirectory":"","IconLocation":",0","SignatureStatus":"UnknownError","IsSigned":false,"IsMicrosoftSigner":false,"SignerSubject":"CN=NAEAAZAHSUCA1.adds.navy.mil, CN=NAEAAZAHSUCA1","SignerIssuer":"CN=Flankspeed-S-CA-01, DC=adds, DC=navy, DC=mil","SignerThumbprint":"6B7DC62FD1492ACF67E390AD0B77447EF98F83C5","StatusMessage":"A certificate chain processed, but terminated in a root certificate which is not trusted by the trust provider"}
+
+  Server: SVWMEM1_20260908_133621
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMEM1_20260908_133621\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 7
+  Entry : Summary          : AllUsers - NetBanner.lnk -> C:\Program Files\JSP\netbanner.exe
+
+  Server: SVWMEM1_20260908_133621
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMEM1_20260908_133621\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 11
+  Entry : Evidence         : {"Scope":"AllUsers","ProfileSid":null,"ProfilePath":"C:\\ProgramData","StartupPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup","ItemName":"NetBanner.lnk","ItemPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\NetBanner.lnk","ItemExtension":".lnk","Length":904,"CreationTime":"\/Date(1724724736684)\/","LastWriteTime":"\/Date(1788842093514)\/","ShortcutResolved":true,"ResolvedTarget":"C:\\Program Files\\JSP\\netbanner.exe","TargetExtension":".exe","TargetExists":true,"Arguments":"","WorkingDirectory":"","IconLocation":",0","SignatureStatus":"UnknownError","IsSigned":false,"IsMicrosoftSigner":false,"SignerSubject":"CN=NAEAAZAHSUCA1.adds.navy.mil, CN=NAEAAZAHSUCA1","SignerIssuer":"CN=Flankspeed-S-CA-01, DC=adds, DC=navy, DC=mil","SignerThumbprint":"6B7DC62FD1492ACF67E390AD0B77447EF98F83C5","StatusMessage":"A certificate chain processed, but terminated in a root certificate which is not trusted by the trust provider"}
+
+  Server: SVWMGT1_20260908_134016
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMGT1_20260908_134016\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 7
+  Entry : Summary          : AllUsers - NetBanner.lnk -> C:\Program Files\JSP\netbanner.exe
+
+  Server: SVWMGT1_20260908_134016
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMGT1_20260908_134016\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 11
+  Entry : Evidence         : {"Scope":"AllUsers","ProfileSid":null,"ProfilePath":"C:\\ProgramData","StartupPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup","ItemName":"NetBanner.lnk","ItemPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\NetBanner.lnk","ItemExtension":".lnk","Length":904,"CreationTime":"\/Date(1724727105792)\/","LastWriteTime":"\/Date(1788839227447)\/","ShortcutResolved":true,"ResolvedTarget":"C:\\Program Files\\JSP\\netbanner.exe","TargetExtension":".exe","TargetExists":true,"Arguments":"","WorkingDirectory":"","IconLocation":",0","SignatureStatus":"UnknownError","IsSigned":false,"IsMicrosoftSigner":false,"SignerSubject":"CN=NAEAAZAHSUCA1.adds.navy.mil, CN=NAEAAZAHSUCA1","SignerIssuer":"CN=Flankspeed-S-CA-01, DC=adds, DC=navy, DC=mil","SignerThumbprint":"6B7DC62FD1492ACF67E390AD0B77447EF98F83C5","StatusMessage":"A certificate chain processed, but terminated in a root certificate which is not trusted by the trust provider"}
+
+  Server: SVWRLY01_20260908_134426
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRLY01_20260908_134426\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 7
+  Entry : Summary          : AllUsers - NetBanner.lnk -> C:\Program Files\JSP\netbanner.exe
+
+  Server: SVWRLY01_20260908_134426
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRLY01_20260908_134426\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 11
+  Entry : Evidence         : {"Scope":"AllUsers","ProfileSid":null,"ProfilePath":"C:\\ProgramData","StartupPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup","ItemName":"NetBanner.lnk","ItemPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\NetBanner.lnk","ItemExtension":".lnk","Length":904,"CreationTime":"\/Date(1724727144048)\/","LastWriteTime":"\/Date(1788838427036)\/","ShortcutResolved":true,"ResolvedTarget":"C:\\Program Files\\JSP\\netbanner.exe","TargetExtension":".exe","TargetExists":true,"Arguments":"","WorkingDirectory":"","IconLocation":",0","SignatureStatus":"UnknownError","IsSigned":false,"IsMicrosoftSigner":false,"SignerSubject":"CN=NAEAAZAHSUCA1.adds.navy.mil, CN=NAEAAZAHSUCA1","SignerIssuer":"CN=Flankspeed-S-CA-01, DC=adds, DC=navy, DC=mil","SignerThumbprint":"6B7DC62FD1492ACF67E390AD0B77447EF98F83C5","StatusMessage":"A certificate chain processed, but terminated in a root certificate which is not trusted by the trust provider"}
+
+  Server: SVWRPS03_20260908_134607
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRPS03_20260908_134607\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 7
+  Entry : Summary          : AllUsers - NetBanner.lnk -> C:\Program Files\JSP\netbanner.exe
+
+  Server: SVWRPS03_20260908_134607
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRPS03_20260908_134607\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 11
+  Entry : Evidence         : {"Scope":"AllUsers","ProfileSid":null,"ProfilePath":"C:\\ProgramData","StartupPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup","ItemName":"NetBanner.lnk","ItemPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\NetBanner.lnk","ItemExtension":".lnk","Length":902,"CreationTime":"\/Date(1764911336947)\/","LastWriteTime":"\/Date(1788841408540)\/","ShortcutResolved":true,"ResolvedTarget":"C:\\Program Files\\JSP\\netbanner.exe","TargetExtension":".exe","TargetExists":true,"Arguments":"","WorkingDirectory":"","IconLocation":",0","SignatureStatus":"UnknownError","IsSigned":false,"IsMicrosoftSigner":false,"SignerSubject":"CN=NAEAAZAHSUCA1.adds.navy.mil, CN=NAEAAZAHSUCA1","SignerIssuer":"CN=Flankspeed-S-CA-01, DC=adds, DC=navy, DC=mil","SignerThumbprint":"6B7DC62FD1492ACF67E390AD0B77447EF98F83C5","StatusMessage":"A certificate chain processed, but terminated in a root certificate which is not trusted by the trust provider"}
+
+  Server: SVWSPT1_20260908_134741
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSPT1_20260908_134741\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 7
+  Entry : Summary          : AllUsers - NetBanner.lnk -> C:\Program Files\JSP\netbanner.exe
+
+  Server: SVWSPT1_20260908_134741
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSPT1_20260908_134741\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 11
+  Entry : Evidence         : {"Scope":"AllUsers","ProfileSid":null,"ProfilePath":"C:\\ProgramData","StartupPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup","ItemName":"NetBanner.lnk","ItemPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\NetBanner.lnk","ItemExtension":".lnk","Length":904,"CreationTime":"\/Date(1724726896384)\/","LastWriteTime":"\/Date(1788838933556)\/","ShortcutResolved":true,"ResolvedTarget":"C:\\Program Files\\JSP\\netbanner.exe","TargetExtension":".exe","TargetExists":true,"Arguments":"","WorkingDirectory":"","IconLocation":",0","SignatureStatus":"UnknownError","IsSigned":false,"IsMicrosoftSigner":false,"SignerSubject":"CN=NAEAAZAHSUCA1.adds.navy.mil, CN=NAEAAZAHSUCA1","SignerIssuer":"CN=Flankspeed-S-CA-01, DC=adds, DC=navy, DC=mil","SignerThumbprint":"6B7DC62FD1492ACF67E390AD0B77447EF98F83C5","StatusMessage":"A certificate chain processed, but terminated in a root certificate which is not trusted by the trust provider"}
+
+  Server: SVWSQL1_20260908_135257
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSQL1_20260908_135257\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 7
+  Entry : Summary          : AllUsers - NetBanner.lnk -> C:\Program Files\JSP\netbanner.exe
+
+  Server: SVWSQL1_20260908_135257
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSQL1_20260908_135257\Red_Flags\Persistence\Invalid_Startup_Target_Signature\Invalid_Startup_Target_Signature.txt
+  Line  : 11
+  Entry : Evidence         : {"Scope":"AllUsers","ProfileSid":null,"ProfilePath":"C:\\ProgramData","StartupPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup","ItemName":"NetBanner.lnk","ItemPath":"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\NetBanner.lnk","ItemExtension":".lnk","Length":904,"CreationTime":"\/Date(1724726722514)\/","LastWriteTime":"\/Date(1788840901498)\/","ShortcutResolved":true,"ResolvedTarget":"C:\\Program Files\\JSP\\netbanner.exe","TargetExtension":".exe","TargetExists":true,"Arguments":"","WorkingDirectory":"","IconLocation":",0","SignatureStatus":"UnknownError","IsSigned":false,"IsMicrosoftSigner":false,"SignerSubject":"CN=NAEAAZAHSUCA1.adds.navy.mil, CN=NAEAAZAHSUCA1","SignerIssuer":"CN=Flankspeed-S-CA-01, DC=adds, DC=navy, DC=mil","SignerThumbprint":"6B7DC62FD1492ACF67E390AD0B77447EF98F83C5","StatusMessage":"A certificate chain processed, but terminated in a root certificate which is not trusted by the trust provider"}
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 7195a9c8e854307546b7d750796c49c867c69c1343b1b81139300e3db874f73b
+SERVERS     : SPRN001_20260908_095526, SVWACS1_20260908_110451, SVWADS1_20260908_131223, SVWADS2_20260908_131604, SVWBNU01_20260908_131940, SVWBNU02_20260908_132052, SVWDAT1_20260908_132233, SVWDIP1_20260908_103936, SVWDNS01_20260908_132401, SVWDNS02_20260908_132603, SVWICA1_20260908_133119, SVWMEM1_20260908_133621, SVWMGT1_20260908_134016, SVWRLY01_20260908_134426, SVWRPS03_20260908_134607, SVWSPT1_20260908_134741, SVWSQL1_20260908_135257
+SERVER COUNT: 17
+
+SOURCE LOCATIONS:
+
+  Server: SPRN001_20260908_095526
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SPRN001_20260908_095526\Execution_Artifacts\FileHashes.txt
+  Line  : 73
+  Entry : FilePath        : C:\Program Files\JSP\netbanner.exe
+
+  Server: SVWACS1_20260908_110451
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWACS1_20260908_110451\Execution_Artifacts\FileHashes.txt
+  Line  : 53
+  Entry : FilePath        : C:\Program Files\JSP\netbanner.exe
+
+  Server: SVWADS1_20260908_131223
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS1_20260908_131223\Execution_Artifacts\FileHashes.txt
+  Line  : 113
+  Entry : FilePath        : C:\Program Files\JSP\netbanner.exe
+
+  Server: SVWADS2_20260908_131604
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS2_20260908_131604\Execution_Artifacts\FileHashes.txt
+  Line  : 103
+  Entry : FilePath        : C:\Program Files\JSP\netbanner.exe
+
+  Server: SVWBNU01_20260908_131940
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU01_20260908_131940\Execution_Artifacts\FileHashes.txt
+  Line  : 63
+  Entry : FilePath        : C:\Program Files\JSP\netbanner.exe
+
+  Server: SVWBNU02_20260908_132052
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU02_20260908_132052\Execution_Artifacts\FileHashes.txt
+  Line  : 23
+  Entry : FilePath        : C:\Program Files\JSP\netbanner.exe
+
+  Server: SVWDAT1_20260908_132233
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDAT1_20260908_132233\Execution_Artifacts\FileHashes.txt
+  Line  : 93
+  Entry : FilePath        : C:\Program Files\JSP\netbanner.exe
+
+  Server: SVWDIP1_20260908_103936
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDIP1_20260908_103936\Execution_Artifacts\FileHashes.txt
+  Line  : 93
+  Entry : FilePath        : C:\Program Files\JSP\netbanner.exe
+
+  Server: SVWDNS01_20260908_132401
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS01_20260908_132401\Execution_Artifacts\FileHashes.txt
+  Line  : 93
+  Entry : FilePath        : C:\Program Files\JSP\netbanner.exe
+
+  Server: SVWDNS02_20260908_132603
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS02_20260908_132603\Execution_Artifacts\FileHashes.txt
+  Line  : 63
+  Entry : FilePath        : C:\Program Files\JSP\netbanner.exe
+
+  Server: SVWICA1_20260908_133119
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWICA1_20260908_133119\Execution_Artifacts\FileHashes.txt
+  Line  : 63
+  Entry : FilePath        : C:\Program Files\JSP\netbanner.exe
+
+  Server: SVWMEM1_20260908_133621
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMEM1_20260908_133621\Execution_Artifacts\FileHashes.txt
+  Line  : 63
+  Entry : FilePath        : C:\Program Files\JSP\netbanner.exe
+
+  Server: SVWMGT1_20260908_134016
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMGT1_20260908_134016\Execution_Artifacts\FileHashes.txt
+  Line  : 83
+  Entry : FilePath        : C:\Program Files\JSP\netbanner.exe
+
+  Server: SVWRLY01_20260908_134426
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRLY01_20260908_134426\Execution_Artifacts\FileHashes.txt
+  Line  : 63
+  Entry : FilePath        : C:\Program Files\JSP\netbanner.exe
+
+  Server: SVWRPS03_20260908_134607
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRPS03_20260908_134607\Execution_Artifacts\FileHashes.txt
+  Line  : 53
+  Entry : FilePath        : C:\Program Files\JSP\netbanner.exe
+
+  Server: SVWSPT1_20260908_134741
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSPT1_20260908_134741\Execution_Artifacts\FileHashes.txt
+  Line  : 203
+  Entry : FilePath        : C:\Program Files\JSP\netbanner.exe
+
+  Server: SVWSQL1_20260908_135257
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSQL1_20260908_135257\Execution_Artifacts\FileHashes.txt
+  Line  : 73
+  Entry : FilePath        : C:\Program Files\JSP\netbanner.exe
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : a22d72945aa59b51407cddb35b261527d89d0c8eee56c1c4061212593bfc868b
+SERVERS     : SPRN001_20260908_095526, SVWDAT1_20260908_132233, SVWDIP1_20260908_103936
+SERVER COUNT: 3
+
+SOURCE LOCATIONS:
+
+  Server: SPRN001_20260908_095526
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SPRN001_20260908_095526\Execution_Artifacts\FileHashes.txt
+  Line  : 13
+  Entry : FilePath        : C:\Program Files (x86)\Microsoft\NetBanner\NetBanner.exe
+
+  Server: SVWDAT1_20260908_132233
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDAT1_20260908_132233\Execution_Artifacts\FileHashes.txt
+  Line  : 13
+  Entry : FilePath        : C:\Program Files (x86)\Microsoft\NetBanner\NetBanner.exe
+
+  Server: SVWDIP1_20260908_103936
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDIP1_20260908_103936\Execution_Artifacts\FileHashes.txt
+  Line  : 13
+  Entry : FilePath        : C:\Program Files (x86)\Microsoft\NetBanner\NetBanner.exe
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : ce85b1a5f0d72c0692acee933c17ee3d93fb938f914005e63989521e94f327a5
+SERVERS     : SPRN001_20260908_095526, SVWADS1_20260908_131223, SVWADS2_20260908_131604, SVWBNU01_20260908_131940, SVWDAT1_20260908_132233, SVWDIP1_20260908_103936, SVWDNS01_20260908_132401, SVWDNS02_20260908_132603, SVWICA1_20260908_133119, SVWMEM1_20260908_133621, SVWMGT1_20260908_134016, SVWRLY01_20260908_134426, SVWSPT1_20260908_134741, SVWSQL1_20260908_135257
+SERVER COUNT: 14
+
+SOURCE LOCATIONS:
+
+  Server: SPRN001_20260908_095526
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SPRN001_20260908_095526\Execution_Artifacts\FileHashes.txt
+  Line  : 81
+  Entry : SourceNames     : netbanner.exe, NetBanner.lnk
+
+  Server: SVWADS1_20260908_131223
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS1_20260908_131223\Execution_Artifacts\FileHashes.txt
+  Line  : 121
+  Entry : SourceNames     : netbanner.exe, NetBanner.lnk
+
+  Server: SVWADS2_20260908_131604
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS2_20260908_131604\Execution_Artifacts\FileHashes.txt
+  Line  : 111
+  Entry : SourceNames     : netbanner.exe, NetBanner.lnk
+
+  Server: SVWBNU01_20260908_131940
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU01_20260908_131940\Execution_Artifacts\FileHashes.txt
+  Line  : 71
+  Entry : SourceNames     : netbanner.exe, NetBanner.lnk
+
+  Server: SVWDAT1_20260908_132233
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDAT1_20260908_132233\Execution_Artifacts\FileHashes.txt
+  Line  : 101
+  Entry : SourceNames     : netbanner.exe, NetBanner.lnk
+
+  Server: SVWDIP1_20260908_103936
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDIP1_20260908_103936\Execution_Artifacts\FileHashes.txt
+  Line  : 101
+  Entry : SourceNames     : netbanner.exe, NetBanner.lnk
+
+  Server: SVWDNS01_20260908_132401
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS01_20260908_132401\Execution_Artifacts\FileHashes.txt
+  Line  : 101
+  Entry : SourceNames     : netbanner.exe, NetBanner.lnk
+
+  Server: SVWDNS02_20260908_132603
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS02_20260908_132603\Execution_Artifacts\FileHashes.txt
+  Line  : 71
+  Entry : SourceNames     : netbanner.exe, NetBanner.lnk
+
+  Server: SVWICA1_20260908_133119
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWICA1_20260908_133119\Execution_Artifacts\FileHashes.txt
+  Line  : 71
+  Entry : SourceNames     : netbanner.exe, NetBanner.lnk
+
+  Server: SVWMEM1_20260908_133621
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMEM1_20260908_133621\Execution_Artifacts\FileHashes.txt
+  Line  : 71
+  Entry : SourceNames     : netbanner.exe, NetBanner.lnk
+
+  Server: SVWMGT1_20260908_134016
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMGT1_20260908_134016\Execution_Artifacts\FileHashes.txt
+  Line  : 91
+  Entry : SourceNames     : netbanner.exe, NetBanner.lnk
+
+  Server: SVWRLY01_20260908_134426
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRLY01_20260908_134426\Execution_Artifacts\FileHashes.txt
+  Line  : 71
+  Entry : SourceNames     : netbanner.exe, NetBanner.lnk
+
+  Server: SVWSPT1_20260908_134741
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSPT1_20260908_134741\Execution_Artifacts\FileHashes.txt
+  Line  : 211
+  Entry : SourceNames     : netbanner.exe, NetBanner.lnk
+
+  Server: SVWSQL1_20260908_135257
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSQL1_20260908_135257\Execution_Artifacts\FileHashes.txt
+  Line  : 81
+  Entry : SourceNames     : netbanner.exe, NetBanner.lnk
+
+==========================================================================================
+EXECUTABLE: SDNDiagnosticsTask.exe
+==========================================================================================
+
+TOTAL UNIQUE HASH VALUES: 2
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : bcd016a12224ef58bc28d77d6e241107ce596cc29c977f7550ce4aa003898c57
+SERVERS     : SPRN001_20260908_095526, SVWACS1_20260908_110451, SVWADS1_20260908_131223, SVWADS2_20260908_131604, SVWBNU01_20260908_131940, SVWDAT1_20260908_132233, SVWDIP1_20260908_103936, SVWDNS01_20260908_132401, SVWICA1_20260908_133119, SVWMEM1_20260908_133621, SVWMGT1_20260908_134016, SVWRLY01_20260908_134426, SVWSPT1_20260908_134741, SVWSQL1_20260908_135257
+SERVER COUNT: 14
+
+SOURCE LOCATIONS:
+
+  Server: SPRN001_20260908_095526
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SPRN001_20260908_095526\Execution_Artifacts\FileHashes.txt
+  Line  : 4723
+  Entry : FilePath        : C:\Windows\System32\SDNDiagnosticsTask.exe
+
+  Server: SVWACS1_20260908_110451
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWACS1_20260908_110451\Execution_Artifacts\FileHashes.txt
+  Line  : 4223
+  Entry : FilePath        : C:\Windows\System32\SDNDiagnosticsTask.exe
+
+  Server: SVWADS1_20260908_131223
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS1_20260908_131223\Execution_Artifacts\FileHashes.txt
+  Line  : 4873
+  Entry : FilePath        : C:\Windows\System32\SDNDiagnosticsTask.exe
+
+  Server: SVWADS2_20260908_131604
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS2_20260908_131604\Execution_Artifacts\FileHashes.txt
+  Line  : 4833
+  Entry : FilePath        : C:\Windows\System32\SDNDiagnosticsTask.exe
+
+  Server: SVWBNU01_20260908_131940
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU01_20260908_131940\Execution_Artifacts\FileHashes.txt
+  Line  : 4593
+  Entry : FilePath        : C:\Windows\System32\SDNDiagnosticsTask.exe
+
+  Server: SVWDAT1_20260908_132233
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDAT1_20260908_132233\Execution_Artifacts\FileHashes.txt
+  Line  : 4893
+  Entry : FilePath        : C:\Windows\System32\SDNDiagnosticsTask.exe
+
+  Server: SVWDIP1_20260908_103936
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDIP1_20260908_103936\Execution_Artifacts\FileHashes.txt
+  Line  : 4703
+  Entry : FilePath        : C:\Windows\System32\SDNDiagnosticsTask.exe
+
+  Server: SVWDNS01_20260908_132401
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS01_20260908_132401\Execution_Artifacts\FileHashes.txt
+  Line  : 4743
+  Entry : FilePath        : C:\Windows\System32\SDNDiagnosticsTask.exe
+
+  Server: SVWICA1_20260908_133119
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWICA1_20260908_133119\Execution_Artifacts\FileHashes.txt
+  Line  : 4693
+  Entry : FilePath        : C:\Windows\System32\SDNDiagnosticsTask.exe
+
+  Server: SVWMEM1_20260908_133621
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMEM1_20260908_133621\Execution_Artifacts\FileHashes.txt
+  Line  : 4683
+  Entry : FilePath        : C:\Windows\System32\SDNDiagnosticsTask.exe
+
+  Server: SVWMGT1_20260908_134016
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMGT1_20260908_134016\Execution_Artifacts\FileHashes.txt
+  Line  : 4673
+  Entry : FilePath        : C:\Windows\System32\SDNDiagnosticsTask.exe
+
+  Server: SVWRLY01_20260908_134426
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRLY01_20260908_134426\Execution_Artifacts\FileHashes.txt
+  Line  : 4643
+  Entry : FilePath        : C:\Windows\System32\SDNDiagnosticsTask.exe
+
+  Server: SVWSPT1_20260908_134741
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSPT1_20260908_134741\Execution_Artifacts\FileHashes.txt
+  Line  : 4883
+  Entry : FilePath        : C:\Windows\System32\SDNDiagnosticsTask.exe
+
+  Server: SVWSQL1_20260908_135257
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSQL1_20260908_135257\Execution_Artifacts\FileHashes.txt
+  Line  : 4773
+  Entry : FilePath        : C:\Windows\System32\SDNDiagnosticsTask.exe
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : e6579cd4788f4238888128ebedc09e9d0867723a7eaf467f1cb42dc7e271a601
+SERVERS     : SVWBNU02_20260908_132052, SVWDNS02_20260908_132603, SVWRPS03_20260908_134607
+SERVER COUNT: 3
+
+SOURCE LOCATIONS:
+
+  Server: SVWBNU02_20260908_132052
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU02_20260908_132052\Execution_Artifacts\FileHashes.txt
+  Line  : 4763
+  Entry : FilePath        : C:\WINDOWS\System32\SDNDiagnosticsTask.exe
+
+  Server: SVWDNS02_20260908_132603
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS02_20260908_132603\Execution_Artifacts\FileHashes.txt
+  Line  : 5263
+  Entry : FilePath        : C:\WINDOWS\System32\SDNDiagnosticsTask.exe
+
+  Server: SVWRPS03_20260908_134607
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRPS03_20260908_134607\Execution_Artifacts\FileHashes.txt
+  Line  : 5113
+  Entry : FilePath        : C:\WINDOWS\System32\SDNDiagnosticsTask.exe
+
+==========================================================================================
+EXECUTABLE: SecurityHealthSystray.exe
+==========================================================================================
+
+TOTAL UNIQUE HASH VALUES: 2
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 0235838bc7668b37cf7bb534f927fda83a04b0076a5a37097a4741c840d744be
+SERVERS     : SVWBNU02_20260908_132052, SVWDNS02_20260908_132603, SVWRPS03_20260908_134607
+SERVER COUNT: 3
+
+SOURCE LOCATIONS:
+
+  Server: SVWBNU02_20260908_132052
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU02_20260908_132052\Execution_Artifacts\FileHashes.txt
+  Line  : 4793
+  Entry : FilePath        : C:\WINDOWS\system32\SecurityHealthSystray.exe
+
+  Server: SVWDNS02_20260908_132603
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS02_20260908_132603\Execution_Artifacts\FileHashes.txt
+  Line  : 5293
+  Entry : FilePath        : C:\WINDOWS\system32\SecurityHealthSystray.exe
+
+  Server: SVWRPS03_20260908_134607
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRPS03_20260908_134607\Execution_Artifacts\FileHashes.txt
+  Line  : 5143
+  Entry : FilePath        : C:\WINDOWS\system32\SecurityHealthSystray.exe
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 48f852164ef4747fcddff463034cad33167e341d241536b122ae74fc8841c941
+SERVERS     : SPRN001_20260908_095526, SVWACS1_20260908_110451, SVWADS1_20260908_131223, SVWADS2_20260908_131604, SVWBNU01_20260908_131940, SVWDAT1_20260908_132233, SVWDIP1_20260908_103936, SVWDNS01_20260908_132401, SVWICA1_20260908_133119, SVWMEM1_20260908_133621, SVWMGT1_20260908_134016, SVWRLY01_20260908_134426, SVWSPT1_20260908_134741, SVWSQL1_20260908_135257
+SERVER COUNT: 14
+
+SOURCE LOCATIONS:
+
+  Server: SPRN001_20260908_095526
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SPRN001_20260908_095526\Execution_Artifacts\FileHashes.txt
+  Line  : 4763
+  Entry : FilePath        : C:\Windows\system32\SecurityHealthSystray.exe
+
+  Server: SVWACS1_20260908_110451
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWACS1_20260908_110451\Execution_Artifacts\FileHashes.txt
+  Line  : 4263
+  Entry : FilePath        : C:\Windows\system32\SecurityHealthSystray.exe
+
+  Server: SVWADS1_20260908_131223
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS1_20260908_131223\Execution_Artifacts\FileHashes.txt
+  Line  : 4913
+  Entry : FilePath        : C:\Windows\system32\SecurityHealthSystray.exe
+
+  Server: SVWADS2_20260908_131604
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS2_20260908_131604\Execution_Artifacts\FileHashes.txt
+  Line  : 4873
+  Entry : FilePath        : C:\Windows\system32\SecurityHealthSystray.exe
+
+  Server: SVWBNU01_20260908_131940
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU01_20260908_131940\Execution_Artifacts\FileHashes.txt
+  Line  : 4633
+  Entry : FilePath        : C:\Windows\system32\SecurityHealthSystray.exe
+
+  Server: SVWDAT1_20260908_132233
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDAT1_20260908_132233\Execution_Artifacts\FileHashes.txt
+  Line  : 4953
+  Entry : FilePath        : C:\Windows\system32\SecurityHealthSystray.exe
+
+  Server: SVWDIP1_20260908_103936
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDIP1_20260908_103936\Execution_Artifacts\FileHashes.txt
+  Line  : 4743
+  Entry : FilePath        : C:\Windows\system32\SecurityHealthSystray.exe
+
+  Server: SVWDNS01_20260908_132401
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS01_20260908_132401\Execution_Artifacts\FileHashes.txt
+  Line  : 4783
+  Entry : FilePath        : C:\Windows\system32\SecurityHealthSystray.exe
+
+  Server: SVWICA1_20260908_133119
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWICA1_20260908_133119\Execution_Artifacts\FileHashes.txt
+  Line  : 4733
+  Entry : FilePath        : C:\Windows\system32\SecurityHealthSystray.exe
+
+  Server: SVWMEM1_20260908_133621
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMEM1_20260908_133621\Execution_Artifacts\FileHashes.txt
+  Line  : 4723
+  Entry : FilePath        : C:\Windows\system32\SecurityHealthSystray.exe
+
+  Server: SVWMGT1_20260908_134016
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMGT1_20260908_134016\Execution_Artifacts\FileHashes.txt
+  Line  : 4713
+  Entry : FilePath        : C:\Windows\system32\SecurityHealthSystray.exe
+
+  Server: SVWRLY01_20260908_134426
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRLY01_20260908_134426\Execution_Artifacts\FileHashes.txt
+  Line  : 4683
+  Entry : FilePath        : C:\Windows\system32\SecurityHealthSystray.exe
+
+  Server: SVWSPT1_20260908_134741
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSPT1_20260908_134741\Execution_Artifacts\FileHashes.txt
+  Line  : 4923
+  Entry : FilePath        : C:\Windows\system32\SecurityHealthSystray.exe
+
+  Server: SVWSQL1_20260908_135257
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSQL1_20260908_135257\Execution_Artifacts\FileHashes.txt
+  Line  : 4813
+  Entry : FilePath        : C:\Windows\system32\SecurityHealthSystray.exe
+
+==========================================================================================
+EXECUTABLE: ServerManagerLauncher.exe
+==========================================================================================
+
+TOTAL UNIQUE HASH VALUES: 2
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 2deffe76195637770cc039756b9233fa01aba05527206561215a5c9902b44f6f
+SERVERS     : SVWBNU02_20260908_132052, SVWDNS02_20260908_132603, SVWRPS03_20260908_134607
+SERVER COUNT: 3
+
+SOURCE LOCATIONS:
+
+  Server: SVWBNU02_20260908_132052
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU02_20260908_132052\Execution_Artifacts\FileHashes.txt
+  Line  : 4823
+  Entry : FilePath        : C:\WINDOWS\system32\ServerManagerLauncher.exe
+
+  Server: SVWDNS02_20260908_132603
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS02_20260908_132603\Execution_Artifacts\FileHashes.txt
+  Line  : 5313
+  Entry : FilePath        : C:\WINDOWS\system32\ServerManagerLauncher.exe
+
+  Server: SVWRPS03_20260908_134607
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRPS03_20260908_134607\Execution_Artifacts\FileHashes.txt
+  Line  : 5173
+  Entry : FilePath        : C:\WINDOWS\system32\ServerManagerLauncher.exe
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : cc870dc8d82e5bd43928ec74d1220488837941cfc683b389941a416bf18b2ab1
+SERVERS     : SPRN001_20260908_095526, SVWACS1_20260908_110451, SVWADS1_20260908_131223, SVWADS2_20260908_131604, SVWBNU01_20260908_131940, SVWDAT1_20260908_132233, SVWDIP1_20260908_103936, SVWDNS01_20260908_132401, SVWICA1_20260908_133119, SVWMEM1_20260908_133621, SVWMGT1_20260908_134016, SVWRLY01_20260908_134426, SVWSPT1_20260908_134741, SVWSQL1_20260908_135257
+SERVER COUNT: 14
+
+SOURCE LOCATIONS:
+
+  Server: SPRN001_20260908_095526
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SPRN001_20260908_095526\Execution_Artifacts\FileHashes.txt
+  Line  : 4793
+  Entry : FilePath        : C:\Windows\system32\ServerManagerLauncher.exe
+
+  Server: SVWACS1_20260908_110451
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWACS1_20260908_110451\Execution_Artifacts\FileHashes.txt
+  Line  : 4293
+  Entry : FilePath        : C:\Windows\system32\ServerManagerLauncher.exe
+
+  Server: SVWADS1_20260908_131223
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS1_20260908_131223\Execution_Artifacts\FileHashes.txt
+  Line  : 4943
+  Entry : FilePath        : C:\Windows\system32\ServerManagerLauncher.exe
+
+  Server: SVWADS2_20260908_131604
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS2_20260908_131604\Execution_Artifacts\FileHashes.txt
+  Line  : 4903
+  Entry : FilePath        : C:\Windows\system32\ServerManagerLauncher.exe
+
+  Server: SVWBNU01_20260908_131940
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU01_20260908_131940\Execution_Artifacts\FileHashes.txt
+  Line  : 4653
+  Entry : FilePath        : C:\Windows\system32\ServerManagerLauncher.exe
+
+  Server: SVWDAT1_20260908_132233
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDAT1_20260908_132233\Execution_Artifacts\FileHashes.txt
+  Line  : 4973
+  Entry : FilePath        : C:\Windows\system32\ServerManagerLauncher.exe
+
+  Server: SVWDIP1_20260908_103936
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDIP1_20260908_103936\Execution_Artifacts\FileHashes.txt
+  Line  : 4763
+  Entry : FilePath        : C:\Windows\system32\ServerManagerLauncher.exe
+
+  Server: SVWDNS01_20260908_132401
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS01_20260908_132401\Execution_Artifacts\FileHashes.txt
+  Line  : 4813
+  Entry : FilePath        : C:\Windows\system32\ServerManagerLauncher.exe
+
+  Server: SVWICA1_20260908_133119
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWICA1_20260908_133119\Execution_Artifacts\FileHashes.txt
+  Line  : 4763
+  Entry : FilePath        : C:\Windows\system32\ServerManagerLauncher.exe
+
+  Server: SVWMEM1_20260908_133621
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMEM1_20260908_133621\Execution_Artifacts\FileHashes.txt
+  Line  : 4743
+  Entry : FilePath        : C:\Windows\system32\ServerManagerLauncher.exe
+
+  Server: SVWMGT1_20260908_134016
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMGT1_20260908_134016\Execution_Artifacts\FileHashes.txt
+  Line  : 4733
+  Entry : FilePath        : C:\Windows\system32\ServerManagerLauncher.exe
+
+  Server: SVWRLY01_20260908_134426
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRLY01_20260908_134426\Execution_Artifacts\FileHashes.txt
+  Line  : 4703
+  Entry : FilePath        : C:\Windows\system32\ServerManagerLauncher.exe
+
+  Server: SVWSPT1_20260908_134741
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSPT1_20260908_134741\Execution_Artifacts\FileHashes.txt
+  Line  : 4943
+  Entry : FilePath        : C:\Windows\system32\ServerManagerLauncher.exe
+
+  Server: SVWSQL1_20260908_135257
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSQL1_20260908_135257\Execution_Artifacts\FileHashes.txt
+  Line  : 4833
+  Entry : FilePath        : C:\Windows\system32\ServerManagerLauncher.exe
+
+==========================================================================================
+EXECUTABLE: SpaceAgent.exe
+==========================================================================================
+
+TOTAL UNIQUE HASH VALUES: 2
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 77b1c6d9bdcf850c7f505b56719427fe67347201fa3c3c5fcc00c5071878c355
+SERVERS     : SPRN001_20260908_095526, SVWACS1_20260908_110451, SVWADS1_20260908_131223, SVWADS2_20260908_131604, SVWBNU01_20260908_131940, SVWDAT1_20260908_132233, SVWDIP1_20260908_103936, SVWDNS01_20260908_132401, SVWICA1_20260908_133119, SVWMEM1_20260908_133621, SVWMGT1_20260908_134016, SVWRLY01_20260908_134426, SVWSPT1_20260908_134741, SVWSQL1_20260908_135257
+SERVER COUNT: 14
+
+SOURCE LOCATIONS:
+
+  Server: SPRN001_20260908_095526
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SPRN001_20260908_095526\Execution_Artifacts\FileHashes.txt
+  Line  : 4843
+  Entry : FilePath        : C:\Windows\system32\SpaceAgent.exe
+
+  Server: SVWACS1_20260908_110451
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWACS1_20260908_110451\Execution_Artifacts\FileHashes.txt
+  Line  : 4333
+  Entry : FilePath        : C:\Windows\system32\SpaceAgent.exe
+
+  Server: SVWADS1_20260908_131223
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS1_20260908_131223\Execution_Artifacts\FileHashes.txt
+  Line  : 4993
+  Entry : FilePath        : C:\Windows\system32\SpaceAgent.exe
+
+  Server: SVWADS2_20260908_131604
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS2_20260908_131604\Execution_Artifacts\FileHashes.txt
+  Line  : 4963
+  Entry : FilePath        : C:\Windows\system32\SpaceAgent.exe
+
+  Server: SVWBNU01_20260908_131940
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU01_20260908_131940\Execution_Artifacts\FileHashes.txt
+  Line  : 4713
+  Entry : FilePath        : C:\Windows\system32\SpaceAgent.exe
+
+  Server: SVWDAT1_20260908_132233
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDAT1_20260908_132233\Execution_Artifacts\FileHashes.txt
+  Line  : 5023
+  Entry : FilePath        : C:\Windows\system32\SpaceAgent.exe
+
+  Server: SVWDIP1_20260908_103936
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDIP1_20260908_103936\Execution_Artifacts\FileHashes.txt
+  Line  : 4823
+  Entry : FilePath        : C:\Windows\system32\SpaceAgent.exe
+
+  Server: SVWDNS01_20260908_132401
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS01_20260908_132401\Execution_Artifacts\FileHashes.txt
+  Line  : 4863
+  Entry : FilePath        : C:\Windows\system32\SpaceAgent.exe
+
+  Server: SVWICA1_20260908_133119
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWICA1_20260908_133119\Execution_Artifacts\FileHashes.txt
+  Line  : 4823
+  Entry : FilePath        : C:\Windows\system32\SpaceAgent.exe
+
+  Server: SVWMEM1_20260908_133621
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMEM1_20260908_133621\Execution_Artifacts\FileHashes.txt
+  Line  : 4803
+  Entry : FilePath        : C:\Windows\system32\SpaceAgent.exe
+
+  Server: SVWMGT1_20260908_134016
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMGT1_20260908_134016\Execution_Artifacts\FileHashes.txt
+  Line  : 4793
+  Entry : FilePath        : C:\Windows\system32\SpaceAgent.exe
+
+  Server: SVWRLY01_20260908_134426
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRLY01_20260908_134426\Execution_Artifacts\FileHashes.txt
+  Line  : 4763
+  Entry : FilePath        : C:\Windows\system32\SpaceAgent.exe
+
+  Server: SVWSPT1_20260908_134741
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSPT1_20260908_134741\Execution_Artifacts\FileHashes.txt
+  Line  : 4993
+  Entry : FilePath        : C:\Windows\system32\SpaceAgent.exe
+
+  Server: SVWSQL1_20260908_135257
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSQL1_20260908_135257\Execution_Artifacts\FileHashes.txt
+  Line  : 4883
+  Entry : FilePath        : C:\Windows\system32\SpaceAgent.exe
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : a4c20200832268d3a2077a8fda2d543c41e6b8b026a4d2b4835b459a8258929e
+SERVERS     : SVWBNU02_20260908_132052, SVWDNS02_20260908_132603, SVWRPS03_20260908_134607
+SERVER COUNT: 3
+
+SOURCE LOCATIONS:
+
+  Server: SVWBNU02_20260908_132052
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU02_20260908_132052\Execution_Artifacts\FileHashes.txt
+  Line  : 4873
+  Entry : FilePath        : C:\WINDOWS\system32\SpaceAgent.exe
+
+  Server: SVWDNS02_20260908_132603
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS02_20260908_132603\Execution_Artifacts\FileHashes.txt
+  Line  : 5353
+  Entry : FilePath        : C:\WINDOWS\system32\SpaceAgent.exe
+
+  Server: SVWRPS03_20260908_134607
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRPS03_20260908_134607\Execution_Artifacts\FileHashes.txt
+  Line  : 5223
+  Entry : FilePath        : C:\WINDOWS\system32\SpaceAgent.exe
+
+==========================================================================================
+EXECUTABLE: SpeechModelDownload.exe
+==========================================================================================
+
+TOTAL UNIQUE HASH VALUES: 2
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : d117873f942da288f2592b6d28c82270aa6964c5ac5890406bbe180df9a2525f
+SERVERS     : SVWBNU02_20260908_132052, SVWDNS02_20260908_132603, SVWRPS03_20260908_134607
+SERVER COUNT: 3
+
+SOURCE LOCATIONS:
+
+  Server: SVWBNU02_20260908_132052
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU02_20260908_132052\Execution_Artifacts\FileHashes.txt
+  Line  : 4893
+  Entry : FilePath        : C:\WINDOWS\system32\speech_onecore\common\SpeechModelDownload.exe
+
+  Server: SVWDNS02_20260908_132603
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS02_20260908_132603\Execution_Artifacts\FileHashes.txt
+  Line  : 5373
+  Entry : FilePath        : C:\WINDOWS\system32\speech_onecore\common\SpeechModelDownload.exe
+
+  Server: SVWRPS03_20260908_134607
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRPS03_20260908_134607\Execution_Artifacts\FileHashes.txt
+  Line  : 5243
+  Entry : FilePath        : C:\WINDOWS\system32\speech_onecore\common\SpeechModelDownload.exe
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : f0171d29467d8c3bfc2be6eccdca8cfb76bc52baee325aaf4b2d1dd355ca5912
+SERVERS     : SPRN001_20260908_095526, SVWACS1_20260908_110451, SVWADS1_20260908_131223, SVWADS2_20260908_131604, SVWBNU01_20260908_131940, SVWDAT1_20260908_132233, SVWDIP1_20260908_103936, SVWDNS01_20260908_132401, SVWICA1_20260908_133119, SVWMEM1_20260908_133621, SVWMGT1_20260908_134016, SVWRLY01_20260908_134426, SVWSPT1_20260908_134741, SVWSQL1_20260908_135257
+SERVER COUNT: 14
+
+SOURCE LOCATIONS:
+
+  Server: SPRN001_20260908_095526
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SPRN001_20260908_095526\Execution_Artifacts\FileHashes.txt
+  Line  : 4863
+  Entry : FilePath        : C:\Windows\system32\speech_onecore\common\SpeechModelDownload.exe
+
+  Server: SVWACS1_20260908_110451
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWACS1_20260908_110451\Execution_Artifacts\FileHashes.txt
+  Line  : 4353
+  Entry : FilePath        : C:\Windows\system32\speech_onecore\common\SpeechModelDownload.exe
+
+  Server: SVWADS1_20260908_131223
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS1_20260908_131223\Execution_Artifacts\FileHashes.txt
+  Line  : 5013
+  Entry : FilePath        : C:\Windows\system32\speech_onecore\common\SpeechModelDownload.exe
+
+  Server: SVWADS2_20260908_131604
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS2_20260908_131604\Execution_Artifacts\FileHashes.txt
+  Line  : 4983
+  Entry : FilePath        : C:\Windows\system32\speech_onecore\common\SpeechModelDownload.exe
+
+  Server: SVWBNU01_20260908_131940
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU01_20260908_131940\Execution_Artifacts\FileHashes.txt
+  Line  : 4733
+  Entry : FilePath        : C:\Windows\system32\speech_onecore\common\SpeechModelDownload.exe
+
+  Server: SVWDAT1_20260908_132233
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDAT1_20260908_132233\Execution_Artifacts\FileHashes.txt
+  Line  : 5043
+  Entry : FilePath        : C:\Windows\system32\speech_onecore\common\SpeechModelDownload.exe
+
+  Server: SVWDIP1_20260908_103936
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDIP1_20260908_103936\Execution_Artifacts\FileHashes.txt
+  Line  : 4843
+  Entry : FilePath        : C:\Windows\system32\speech_onecore\common\SpeechModelDownload.exe
+
+  Server: SVWDNS01_20260908_132401
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS01_20260908_132401\Execution_Artifacts\FileHashes.txt
+  Line  : 4883
+  Entry : FilePath        : C:\Windows\system32\speech_onecore\common\SpeechModelDownload.exe
+
+  Server: SVWICA1_20260908_133119
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWICA1_20260908_133119\Execution_Artifacts\FileHashes.txt
+  Line  : 4843
+  Entry : FilePath        : C:\Windows\system32\speech_onecore\common\SpeechModelDownload.exe
+
+  Server: SVWMEM1_20260908_133621
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMEM1_20260908_133621\Execution_Artifacts\FileHashes.txt
+  Line  : 4823
+  Entry : FilePath        : C:\Windows\system32\speech_onecore\common\SpeechModelDownload.exe
+
+  Server: SVWMGT1_20260908_134016
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMGT1_20260908_134016\Execution_Artifacts\FileHashes.txt
+  Line  : 4813
+  Entry : FilePath        : C:\Windows\system32\speech_onecore\common\SpeechModelDownload.exe
+
+  Server: SVWRLY01_20260908_134426
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRLY01_20260908_134426\Execution_Artifacts\FileHashes.txt
+  Line  : 4783
+  Entry : FilePath        : C:\Windows\system32\speech_onecore\common\SpeechModelDownload.exe
+
+  Server: SVWSPT1_20260908_134741
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSPT1_20260908_134741\Execution_Artifacts\FileHashes.txt
+  Line  : 5013
+  Entry : FilePath        : C:\Windows\system32\speech_onecore\common\SpeechModelDownload.exe
+
+  Server: SVWSQL1_20260908_135257
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSQL1_20260908_135257\Execution_Artifacts\FileHashes.txt
+  Line  : 4903
+  Entry : FilePath        : C:\Windows\system32\speech_onecore\common\SpeechModelDownload.exe
+
+==========================================================================================
+EXECUTABLE: tzsync.exe
+==========================================================================================
+
+TOTAL UNIQUE HASH VALUES: 2
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 26a12639ef4893a2a9fb3970661956b21c500b8a61d8b07dde53100a17970559
+SERVERS     : SPRN001_20260908_095526, SVWACS1_20260908_110451, SVWADS1_20260908_131223, SVWADS2_20260908_131604, SVWBNU01_20260908_131940, SVWDAT1_20260908_132233, SVWDIP1_20260908_103936, SVWDNS01_20260908_132401, SVWICA1_20260908_133119, SVWMEM1_20260908_133621, SVWMGT1_20260908_134016, SVWRLY01_20260908_134426, SVWSPT1_20260908_134741, SVWSQL1_20260908_135257
+SERVER COUNT: 14
+
+SOURCE LOCATIONS:
+
+  Server: SPRN001_20260908_095526
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SPRN001_20260908_095526\Execution_Artifacts\FileHashes.txt
+  Line  : 4945
+  Entry : FilePath        : C:\Windows\system32\tzsync.exe
+
+  Server: SVWACS1_20260908_110451
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWACS1_20260908_110451\Execution_Artifacts\FileHashes.txt
+  Line  : 4435
+  Entry : FilePath        : C:\Windows\system32\tzsync.exe
+
+  Server: SVWADS1_20260908_131223
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS1_20260908_131223\Execution_Artifacts\FileHashes.txt
+  Line  : 5095
+  Entry : FilePath        : C:\Windows\system32\tzsync.exe
+
+  Server: SVWADS2_20260908_131604
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS2_20260908_131604\Execution_Artifacts\FileHashes.txt
+  Line  : 5065
+  Entry : FilePath        : C:\Windows\system32\tzsync.exe
+
+  Server: SVWBNU01_20260908_131940
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU01_20260908_131940\Execution_Artifacts\FileHashes.txt
+  Line  : 4815
+  Entry : FilePath        : C:\Windows\system32\tzsync.exe
+
+  Server: SVWDAT1_20260908_132233
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDAT1_20260908_132233\Execution_Artifacts\FileHashes.txt
+  Line  : 5135
+  Entry : FilePath        : C:\Windows\system32\tzsync.exe
+
+  Server: SVWDIP1_20260908_103936
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDIP1_20260908_103936\Execution_Artifacts\FileHashes.txt
+  Line  : 4925
+  Entry : FilePath        : C:\Windows\system32\tzsync.exe
+
+  Server: SVWDNS01_20260908_132401
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS01_20260908_132401\Execution_Artifacts\FileHashes.txt
+  Line  : 4966
+  Entry : FilePath        : C:\Windows\system32\tzsync.exe
+
+  Server: SVWICA1_20260908_133119
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWICA1_20260908_133119\Execution_Artifacts\FileHashes.txt
+  Line  : 4925
+  Entry : FilePath        : C:\Windows\system32\tzsync.exe
+
+  Server: SVWMEM1_20260908_133621
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMEM1_20260908_133621\Execution_Artifacts\FileHashes.txt
+  Line  : 4905
+  Entry : FilePath        : C:\Windows\system32\tzsync.exe
+
+  Server: SVWMGT1_20260908_134016
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMGT1_20260908_134016\Execution_Artifacts\FileHashes.txt
+  Line  : 4895
+  Entry : FilePath        : C:\Windows\system32\tzsync.exe
+
+  Server: SVWRLY01_20260908_134426
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRLY01_20260908_134426\Execution_Artifacts\FileHashes.txt
+  Line  : 4865
+  Entry : FilePath        : C:\Windows\system32\tzsync.exe
+
+  Server: SVWSPT1_20260908_134741
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSPT1_20260908_134741\Execution_Artifacts\FileHashes.txt
+  Line  : 5095
+  Entry : FilePath        : C:\Windows\system32\tzsync.exe
+
+  Server: SVWSQL1_20260908_135257
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSQL1_20260908_135257\Execution_Artifacts\FileHashes.txt
+  Line  : 4985
+  Entry : FilePath        : C:\Windows\system32\tzsync.exe
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 8509f25fbfb64d082e80c4bdce5dea54ee5be8c978ab6add9dcfa3b94ed1b19e
+SERVERS     : SVWBNU02_20260908_132052, SVWDNS02_20260908_132603, SVWRPS03_20260908_134607
+SERVER COUNT: 3
+
+SOURCE LOCATIONS:
+
+  Server: SVWBNU02_20260908_132052
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU02_20260908_132052\Execution_Artifacts\FileHashes.txt
+  Line  : 4965
+  Entry : FilePath        : C:\WINDOWS\system32\tzsync.exe
+
+  Server: SVWDNS02_20260908_132603
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS02_20260908_132603\Execution_Artifacts\FileHashes.txt
+  Line  : 5445
+  Entry : FilePath        : C:\WINDOWS\system32\tzsync.exe
+
+  Server: SVWRPS03_20260908_134607
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRPS03_20260908_134607\Execution_Artifacts\FileHashes.txt
+  Line  : 5316
+  Entry : FilePath        : C:\WINDOWS\system32\tzsync.exe
+
+==========================================================================================
+EXECUTABLE: WindowsActionDialog.exe
+==========================================================================================
+
+TOTAL UNIQUE HASH VALUES: 2
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 1d5e841d4f53393a361990a4bd3dde3689c95b1b40f6380974f9f1d1b0cfaec5
+SERVERS     : SPRN001_20260908_095526, SVWACS1_20260908_110451, SVWADS1_20260908_131223, SVWADS2_20260908_131604, SVWBNU01_20260908_131940, SVWDAT1_20260908_132233, SVWDIP1_20260908_103936, SVWDNS01_20260908_132401, SVWICA1_20260908_133119, SVWMEM1_20260908_133621, SVWMGT1_20260908_134016, SVWRLY01_20260908_134426, SVWSPT1_20260908_134741, SVWSQL1_20260908_135257
+SERVER COUNT: 14
+
+SOURCE LOCATIONS:
+
+  Server: SPRN001_20260908_095526
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SPRN001_20260908_095526\Execution_Artifacts\FileHashes.txt
+  Line  : 5015
+  Entry : FilePath        : C:\Windows\System32\WindowsActionDialog.exe
+
+  Server: SVWACS1_20260908_110451
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWACS1_20260908_110451\Execution_Artifacts\FileHashes.txt
+  Line  : 4505
+  Entry : FilePath        : C:\Windows\System32\WindowsActionDialog.exe
+
+  Server: SVWADS1_20260908_131223
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS1_20260908_131223\Execution_Artifacts\FileHashes.txt
+  Line  : 5165
+  Entry : FilePath        : C:\Windows\System32\WindowsActionDialog.exe
+
+  Server: SVWADS2_20260908_131604
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS2_20260908_131604\Execution_Artifacts\FileHashes.txt
+  Line  : 5135
+  Entry : FilePath        : C:\Windows\System32\WindowsActionDialog.exe
+
+  Server: SVWBNU01_20260908_131940
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU01_20260908_131940\Execution_Artifacts\FileHashes.txt
+  Line  : 4885
+  Entry : FilePath        : C:\Windows\System32\WindowsActionDialog.exe
+
+  Server: SVWDAT1_20260908_132233
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDAT1_20260908_132233\Execution_Artifacts\FileHashes.txt
+  Line  : 5205
+  Entry : FilePath        : C:\Windows\System32\WindowsActionDialog.exe
+
+  Server: SVWDIP1_20260908_103936
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDIP1_20260908_103936\Execution_Artifacts\FileHashes.txt
+  Line  : 4995
+  Entry : FilePath        : C:\Windows\System32\WindowsActionDialog.exe
+
+  Server: SVWDNS01_20260908_132401
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS01_20260908_132401\Execution_Artifacts\FileHashes.txt
+  Line  : 5036
+  Entry : FilePath        : C:\Windows\System32\WindowsActionDialog.exe
+
+  Server: SVWICA1_20260908_133119
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWICA1_20260908_133119\Execution_Artifacts\FileHashes.txt
+  Line  : 4995
+  Entry : FilePath        : C:\Windows\System32\WindowsActionDialog.exe
+
+  Server: SVWMEM1_20260908_133621
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMEM1_20260908_133621\Execution_Artifacts\FileHashes.txt
+  Line  : 4975
+  Entry : FilePath        : C:\Windows\System32\WindowsActionDialog.exe
+
+  Server: SVWMGT1_20260908_134016
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMGT1_20260908_134016\Execution_Artifacts\FileHashes.txt
+  Line  : 4965
+  Entry : FilePath        : C:\Windows\System32\WindowsActionDialog.exe
+
+  Server: SVWRLY01_20260908_134426
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRLY01_20260908_134426\Execution_Artifacts\FileHashes.txt
+  Line  : 4935
+  Entry : FilePath        : C:\Windows\System32\WindowsActionDialog.exe
+
+  Server: SVWSPT1_20260908_134741
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSPT1_20260908_134741\Execution_Artifacts\FileHashes.txt
+  Line  : 5165
+  Entry : FilePath        : C:\Windows\System32\WindowsActionDialog.exe
+
+  Server: SVWSQL1_20260908_135257
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSQL1_20260908_135257\Execution_Artifacts\FileHashes.txt
+  Line  : 5055
+  Entry : FilePath        : C:\Windows\System32\WindowsActionDialog.exe
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 42839157a4317ea7c8e7da890d5ec0d127345f77ae1995410e98197ab9ffb9bb
+SERVERS     : SVWBNU02_20260908_132052, SVWDNS02_20260908_132603, SVWRPS03_20260908_134607
+SERVER COUNT: 3
+
+SOURCE LOCATIONS:
+
+  Server: SVWBNU02_20260908_132052
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU02_20260908_132052\Execution_Artifacts\FileHashes.txt
+  Line  : 5035
+  Entry : FilePath        : C:\WINDOWS\System32\WindowsActionDialog.exe
+
+  Server: SVWDNS02_20260908_132603
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS02_20260908_132603\Execution_Artifacts\FileHashes.txt
+  Line  : 5515
+  Entry : FilePath        : C:\WINDOWS\System32\WindowsActionDialog.exe
+
+  Server: SVWRPS03_20260908_134607
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRPS03_20260908_134607\Execution_Artifacts\FileHashes.txt
+  Line  : 5386
+  Entry : FilePath        : C:\WINDOWS\System32\WindowsActionDialog.exe
+
+==========================================================================================
+EXECUTABLE: wsqmcons.exe
+==========================================================================================
+
+TOTAL UNIQUE HASH VALUES: 2
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : 756d691be2e3e5c810a00f3143b6fe766e98262df53c2999d439e3117147d711
+SERVERS     : SPRN001_20260908_095526, SVWACS1_20260908_110451, SVWADS1_20260908_131223, SVWADS2_20260908_131604, SVWBNU01_20260908_131940, SVWDAT1_20260908_132233, SVWDIP1_20260908_103936, SVWDNS01_20260908_132401, SVWICA1_20260908_133119, SVWMEM1_20260908_133621, SVWMGT1_20260908_134016, SVWRLY01_20260908_134426, SVWSPT1_20260908_134741, SVWSQL1_20260908_135257
+SERVER COUNT: 14
+
+SOURCE LOCATIONS:
+
+  Server: SPRN001_20260908_095526
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SPRN001_20260908_095526\Execution_Artifacts\FileHashes.txt
+  Line  : 5045
+  Entry : FilePath        : C:\Windows\System32\wsqmcons.exe
+
+  Server: SVWACS1_20260908_110451
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWACS1_20260908_110451\Execution_Artifacts\FileHashes.txt
+  Line  : 4535
+  Entry : FilePath        : C:\Windows\System32\wsqmcons.exe
+
+  Server: SVWADS1_20260908_131223
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS1_20260908_131223\Execution_Artifacts\FileHashes.txt
+  Line  : 5205
+  Entry : FilePath        : C:\Windows\System32\wsqmcons.exe
+
+  Server: SVWADS2_20260908_131604
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWADS2_20260908_131604\Execution_Artifacts\FileHashes.txt
+  Line  : 5175
+  Entry : FilePath        : C:\Windows\System32\wsqmcons.exe
+
+  Server: SVWBNU01_20260908_131940
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU01_20260908_131940\Execution_Artifacts\FileHashes.txt
+  Line  : 4915
+  Entry : FilePath        : C:\Windows\System32\wsqmcons.exe
+
+  Server: SVWDAT1_20260908_132233
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDAT1_20260908_132233\Execution_Artifacts\FileHashes.txt
+  Line  : 5245
+  Entry : FilePath        : C:\Windows\System32\wsqmcons.exe
+
+  Server: SVWDIP1_20260908_103936
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDIP1_20260908_103936\Execution_Artifacts\FileHashes.txt
+  Line  : 5035
+  Entry : FilePath        : C:\Windows\System32\wsqmcons.exe
+
+  Server: SVWDNS01_20260908_132401
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS01_20260908_132401\Execution_Artifacts\FileHashes.txt
+  Line  : 5086
+  Entry : FilePath        : C:\Windows\System32\wsqmcons.exe
+
+  Server: SVWICA1_20260908_133119
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWICA1_20260908_133119\Execution_Artifacts\FileHashes.txt
+  Line  : 5035
+  Entry : FilePath        : C:\Windows\System32\wsqmcons.exe
+
+  Server: SVWMEM1_20260908_133621
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMEM1_20260908_133621\Execution_Artifacts\FileHashes.txt
+  Line  : 5015
+  Entry : FilePath        : C:\Windows\System32\wsqmcons.exe
+
+  Server: SVWMGT1_20260908_134016
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWMGT1_20260908_134016\Execution_Artifacts\FileHashes.txt
+  Line  : 5005
+  Entry : FilePath        : C:\Windows\System32\wsqmcons.exe
+
+  Server: SVWRLY01_20260908_134426
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRLY01_20260908_134426\Execution_Artifacts\FileHashes.txt
+  Line  : 4975
+  Entry : FilePath        : C:\Windows\System32\wsqmcons.exe
+
+  Server: SVWSPT1_20260908_134741
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSPT1_20260908_134741\Execution_Artifacts\FileHashes.txt
+  Line  : 5205
+  Entry : FilePath        : C:\Windows\System32\wsqmcons.exe
+
+  Server: SVWSQL1_20260908_135257
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWSQL1_20260908_135257\Execution_Artifacts\FileHashes.txt
+  Line  : 5095
+  Entry : FilePath        : C:\Windows\System32\wsqmcons.exe
+
+------------------------------------------------------------------------------------------
+HASH TYPE   : SHA256
+HASH        : c2b0c827b8d6bd5718a3330d6db1b5a1e3ec6bcb5004666003da5d2135515a27
+SERVERS     : SVWBNU02_20260908_132052, SVWDNS02_20260908_132603, SVWRPS03_20260908_134607
+SERVER COUNT: 3
+
+SOURCE LOCATIONS:
+
+  Server: SVWBNU02_20260908_132052
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWBNU02_20260908_132052\Execution_Artifacts\FileHashes.txt
+  Line  : 5055
+  Entry : FilePath        : C:\WINDOWS\System32\wsqmcons.exe
+
+  Server: SVWDNS02_20260908_132603
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWDNS02_20260908_132603\Execution_Artifacts\FileHashes.txt
+  Line  : 5535
+  Entry : FilePath        : C:\WINDOWS\System32\wsqmcons.exe
+
+  Server: SVWRPS03_20260908_134607
+  File  : C:\Users\admin\Documents\SPRN001_20260908_095526\SVWRPS03_20260908_134607\Execution_Artifacts\FileHashes.txt
+  Line  : 5416
+  Entry : FilePath        : C:\WINDOWS\System32\wsqmcons.exe
+
+
+==========================================================================================
+SUMMARY - TRUE UNIQUE HASH VALUES ACROSS ALL SERVERS
+==========================================================================================
+
+CustomerExperienceImprovement.exe: 1 unique hash value(s)
+DWTRIG20.EXE: 1 unique hash value(s)
+smsdpmon.exe: 1 unique hash value(s)
+smsdpusage.exe: 1 unique hash value(s)
+certutil.exe: 0 unique hash value(s)
+regsvr32.exe: 0 unique hash value(s)
+la57setup.exe: 1 unique hash value(s)
+OOBEFodSetup.exe: 1 unique hash value(s)
+UCConfigTask.exe: 1 unique hash value(s)
+wmpnscfg.exe : 0 unique hash value(s)
+DVTrayApp.exe: 2 unique hash value(s)
+devicecensus.exe: 2 unique hash value(s)
+MbaeParserTask.exe: 1 unique hash value(s)
+ac.activclient.gui.scagent.exe: 4 unique hash value(s)
+AppHostRegistrationVerifier.exe: 2 unique hash value(s)
+appidcertstorecheck.exe: 3 unique hash value(s)
+appidpolicyconverter.exe: 2 unique hash value(s)
+ccmeval.exe: 1 unique hash value(s)
+cmd.exe: 6 unique hash value(s)
+compattelrunner.exe: 2 unique hash value(s)
+DFDWiz.exe: 2 unique hash value(s)
+dstokenclean.exe: 2 unique hash value(s)
+dxgiadaptercache.exe: 2 unique hash value(s)
+Execute=cmd.exe: 0 unique hash value(s)
+lpremove.exe: 2 unique hash value(s)
+MusNotification.exe: 1 unique hash value(s)
+netbanner.exe: 10 unique hash value(s)
+SDNDiagnosticsTask.exe: 2 unique hash value(s)
+SecurityHealthSystray.exe: 2 unique hash value(s)
+ServerManagerLauncher.exe: 2 unique hash value(s)
+SpaceAgent.exe: 2 unique hash value(s)
+SpeechModelDownload.exe: 2 unique hash value(s)
+tzsync.exe: 2 unique hash value(s)
+WindowsActionDialog.exe: 2 unique hash value(s)
+wsqmcons.exe: 2 unique hash value(s)

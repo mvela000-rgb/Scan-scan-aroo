@@ -1,0 +1,526 @@
+# =====================================================================
+# UNIQUE REGISTRY PERSISTENCE SCANNER - POWERSHELL 5.1
+# =====================================================================
+# Scans multiple server collection folders in parallel and reports
+# UNIQUE registry persistence targets from:
+#   Autoruns.csv / Autoruns.txt
+#   TaskRegistry.csv / TaskRegistry.txt
+#   ServiceRegistry.csv / ServiceRegistry.txt
+#
+# Duplicate logic:
+#   Autoruns        -> unique by normalized Command
+#   ServiceRegistry -> unique by normalized ImagePath
+#   TaskRegistry    -> unique by RegisteredPath, else TaskRegistryPath
+#
+# Same target/path on many servers = ONE unique target.
+# All servers and registry locations where it was seen are preserved.
+# =====================================================================
+
+$RootFolder = "C:\Users\admin\Documents\Collections"
+$OutputFile = "unique_registry_persistence_report.txt"
+$MaxThreads = 4
+
+if (-not (Test-Path -LiteralPath $RootFolder -PathType Container)) {
+    Write-Host ""
+    Write-Host "[!] ERROR: Root folder does not exist:"
+    Write-Host "    $RootFolder"
+    Write-Host ""
+    exit 1
+}
+
+$ServerFolders = @(
+    Get-ChildItem -LiteralPath $RootFolder -Directory -ErrorAction Stop
+)
+
+if ($ServerFolders.Count -eq 0) {
+    Write-Host ""
+    Write-Host "[!] No server folders found beneath:"
+    Write-Host "    $RootFolder"
+    Write-Host ""
+    exit 1
+}
+
+$ServerScanScript = {
+    param(
+        [string]$ServerPath,
+        [string]$ServerName
+    )
+
+    function Normalize-Value {
+        param([AllowNull()][string]$Value)
+
+        if ([string]::IsNullOrWhiteSpace($Value)) {
+            return ""
+        }
+
+        $Normalized = [Environment]::ExpandEnvironmentVariables($Value)
+        $Normalized = $Normalized.Trim()
+        $Normalized = $Normalized -replace '\s+', ' '
+
+        if (
+            $Normalized.Length -ge 2 -and
+            $Normalized.StartsWith('"') -and
+            $Normalized.EndsWith('"')
+        ) {
+            $Normalized = $Normalized.Substring(1, $Normalized.Length - 2)
+        }
+
+        $Normalized = $Normalized -replace '/', '\'
+        return $Normalized.ToLowerInvariant()
+    }
+
+    function Read-KeyValueTextFile {
+        param([string]$Path)
+
+        $Results = New-Object System.Collections.ArrayList
+
+        try {
+            $Lines = Get-Content -LiteralPath $Path -ErrorAction Stop
+        }
+        catch {
+            return $Results
+        }
+
+        $Current = [ordered]@{}
+
+        foreach ($Line in $Lines) {
+            $Text = [string]$Line
+
+            if ([string]::IsNullOrWhiteSpace($Text)) {
+                if ($Current.Count -gt 0) {
+                    [void]$Results.Add([PSCustomObject]$Current)
+                    $Current = [ordered]@{}
+                }
+                continue
+            }
+
+            if ($Text -match '^\s*([^:]+?)\s*:\s*(.*)$') {
+                $PropertyName = $Matches[1].Trim()
+                $PropertyValue = $Matches[2].Trim()
+
+                if ($Current.Contains($PropertyName)) {
+                    $Current[$PropertyName] = (
+                        [string]$Current[$PropertyName] + " " + $PropertyValue
+                    ).Trim()
+                }
+                else {
+                    $Current[$PropertyName] = $PropertyValue
+                }
+            }
+            else {
+                if ($Current.Count -gt 0) {
+                    $LastKey = @($Current.Keys)[$Current.Count - 1]
+                    $Current[$LastKey] = (
+                        [string]$Current[$LastKey] + " " + $Text.Trim()
+                    ).Trim()
+                }
+            }
+        }
+
+        if ($Current.Count -gt 0) {
+            [void]$Results.Add([PSCustomObject]$Current)
+        }
+
+        return $Results
+    }
+
+    function Load-CollectionFile {
+        param(
+            [string]$ServerPath,
+            [string]$CollectionName
+        )
+
+        $CsvFiles = @(
+            Get-ChildItem `
+                -LiteralPath $ServerPath `
+                -File `
+                -Recurse `
+                -Filter "$CollectionName.csv" `
+                -ErrorAction SilentlyContinue
+        )
+
+        if ($CsvFiles.Count -gt 0) {
+            $Loaded = New-Object System.Collections.ArrayList
+
+            foreach ($CsvFile in $CsvFiles) {
+                try {
+                    $Rows = Import-Csv -LiteralPath $CsvFile.FullName -ErrorAction Stop
+
+                    foreach ($Row in $Rows) {
+                        $Row | Add-Member `
+                            -NotePropertyName "_SourceFile" `
+                            -NotePropertyValue $CsvFile.FullName `
+                            -Force
+
+                        [void]$Loaded.Add($Row)
+                    }
+                }
+                catch {}
+            }
+
+            return $Loaded
+        }
+
+        $TxtFiles = @(
+            Get-ChildItem `
+                -LiteralPath $ServerPath `
+                -File `
+                -Recurse `
+                -Filter "$CollectionName.txt" `
+                -ErrorAction SilentlyContinue
+        )
+
+        $Loaded = New-Object System.Collections.ArrayList
+
+        foreach ($TxtFile in $TxtFiles) {
+            $Rows = Read-KeyValueTextFile -Path $TxtFile.FullName
+
+            foreach ($Row in $Rows) {
+                $Row | Add-Member `
+                    -NotePropertyName "_SourceFile" `
+                    -NotePropertyValue $TxtFile.FullName `
+                    -Force
+
+                [void]$Loaded.Add($Row)
+            }
+        }
+
+        return $Loaded
+    }
+
+    $Findings = New-Object System.Collections.ArrayList
+
+    # AUTORUNS
+    $Autoruns = Load-CollectionFile -ServerPath $ServerPath -CollectionName "Autoruns"
+
+    foreach ($Item in $Autoruns) {
+        $Command = [string]$Item.Command
+        if ([string]::IsNullOrWhiteSpace($Command)) { continue }
+
+        $NormalizedTarget = Normalize-Value -Value $Command
+
+        [void]$Findings.Add(
+            [PSCustomObject]@{
+                Type = "Autorun"
+                UniqueKey = "autorun|$NormalizedTarget"
+                Target = $Command
+                Server = $ServerName
+                RegistryPath = [string]$Item.RegistryPath
+                EntryName = [string]$Item.Entry
+                Scope = [string]$Item.Scope
+                Location = [string]$Item.Location
+                ServiceName = ""
+                TaskRegistryPath = ""
+                TaskId = ""
+                SourceFile = [string]$Item._SourceFile
+            }
+        )
+    }
+
+    # SERVICE REGISTRY
+    $Services = Load-CollectionFile -ServerPath $ServerPath -CollectionName "ServiceRegistry"
+
+    foreach ($Item in $Services) {
+        $ImagePath = [string]$Item.ImagePath
+        if ([string]::IsNullOrWhiteSpace($ImagePath)) { continue }
+
+        $NormalizedTarget = Normalize-Value -Value $ImagePath
+
+        [void]$Findings.Add(
+            [PSCustomObject]@{
+                Type = "ServiceRegistry"
+                UniqueKey = "service|$NormalizedTarget"
+                Target = $ImagePath
+                Server = $ServerName
+                RegistryPath = "HKLM:\SYSTEM\CurrentControlSet\Services\$([string]$Item.ServiceName)"
+                EntryName = [string]$Item.DisplayName
+                Scope = "Machine"
+                Location = "Service"
+                ServiceName = [string]$Item.ServiceName
+                TaskRegistryPath = ""
+                TaskId = ""
+                SourceFile = [string]$Item._SourceFile
+            }
+        )
+    }
+
+    # TASK REGISTRY
+    $Tasks = Load-CollectionFile -ServerPath $ServerPath -CollectionName "TaskRegistry"
+
+    foreach ($Item in $Tasks) {
+        $RegisteredPath = [string]$Item.RegisteredPath
+        $TaskRegistryPath = [string]$Item.TaskRegistryPath
+
+        if (-not [string]::IsNullOrWhiteSpace($RegisteredPath)) {
+            $Target = $RegisteredPath
+        }
+        else {
+            $Target = $TaskRegistryPath
+        }
+
+        if ([string]::IsNullOrWhiteSpace($Target)) { continue }
+
+        $NormalizedTarget = Normalize-Value -Value $Target
+
+        [void]$Findings.Add(
+            [PSCustomObject]@{
+                Type = "TaskRegistry"
+                UniqueKey = "task|$NormalizedTarget"
+                Target = $Target
+                Server = $ServerName
+                RegistryPath = "HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree$TaskRegistryPath"
+                EntryName = [string]$Item.URI
+                Scope = "Machine"
+                Location = "TaskCache"
+                ServiceName = ""
+                TaskRegistryPath = $TaskRegistryPath
+                TaskId = [string]$Item.TaskId
+                SourceFile = [string]$Item._SourceFile
+            }
+        )
+    }
+
+    [PSCustomObject]@{
+        Server = $ServerName
+        Findings = $Findings
+        AutorunCount = @($Autoruns).Count
+        ServiceCount = @($Services).Count
+        TaskCount = @($Tasks).Count
+    }
+}
+
+Write-Host ""
+Write-Host ("=" * 76)
+Write-Host "UNIQUE REGISTRY PERSISTENCE SCANNER"
+Write-Host ("=" * 76)
+Write-Host ""
+Write-Host "Root Folder:"
+Write-Host "  $RootFolder"
+Write-Host ""
+Write-Host "Servers found : $($ServerFolders.Count)"
+Write-Host "Parallel scans: $MaxThreads"
+Write-Host ""
+Write-Host "Collections scanned:"
+Write-Host "  - Autoruns"
+Write-Host "  - ServiceRegistry"
+Write-Host "  - TaskRegistry"
+Write-Host ""
+Write-Host "Starting parallel scan..."
+Write-Host ""
+
+$RunspacePool = [RunspaceFactory]::CreateRunspacePool(1, $MaxThreads)
+$RunspacePool.Open()
+
+$Jobs = New-Object System.Collections.ArrayList
+
+foreach ($ServerFolder in $ServerFolders) {
+    Write-Host "[+] Queuing: $($ServerFolder.Name)"
+
+    $PowerShell = [PowerShell]::Create()
+    $PowerShell.RunspacePool = $RunspacePool
+
+    [void]$PowerShell.AddScript($ServerScanScript)
+    [void]$PowerShell.AddArgument($ServerFolder.FullName)
+    [void]$PowerShell.AddArgument($ServerFolder.Name)
+
+    $Handle = $PowerShell.BeginInvoke()
+
+    [void]$Jobs.Add(
+        [PSCustomObject]@{
+            Server = $ServerFolder.Name
+            PowerShell = $PowerShell
+            Handle = $Handle
+        }
+    )
+}
+
+$AllFindings = New-Object System.Collections.ArrayList
+
+foreach ($Job in $Jobs) {
+    $Results = $Job.PowerShell.EndInvoke($Job.Handle)
+
+    foreach ($ServerResult in $Results) {
+        Write-Host (
+            "[+] Completed: " +
+            $ServerResult.Server +
+            " | Autoruns: " +
+            $ServerResult.AutorunCount +
+            " | Services: " +
+            $ServerResult.ServiceCount +
+            " | Tasks: " +
+            $ServerResult.TaskCount
+        )
+
+        foreach ($Finding in $ServerResult.Findings) {
+            [void]$AllFindings.Add($Finding)
+        }
+    }
+
+    $Job.PowerShell.Dispose()
+}
+
+$RunspacePool.Close()
+$RunspacePool.Dispose()
+
+$UniqueGroups = @(
+    $AllFindings |
+    Group-Object -Property UniqueKey |
+    Sort-Object Name
+)
+
+$Report = New-Object System.Collections.Generic.List[string]
+
+$Report.Add("=" * 96)
+$Report.Add("UNIQUE REGISTRY PERSISTENCE REPORT")
+$Report.Add("=" * 96)
+$Report.Add("")
+$Report.Add("Root Directory: $RootFolder")
+$Report.Add("Servers Scanned: $($ServerFolders.Count)")
+$Report.Add("Total Raw Registry Records: $($AllFindings.Count)")
+$Report.Add("Total Unique Persistence Targets: $($UniqueGroups.Count)")
+$Report.Add("")
+
+foreach ($Type in @("Autorun","ServiceRegistry","TaskRegistry")) {
+
+    $TypeGroups = @(
+        $UniqueGroups |
+        Where-Object { $_.Group[0].Type -eq $Type }
+    )
+
+    $Report.Add("")
+    $Report.Add("=" * 96)
+    $Report.Add("$Type - UNIQUE TARGETS: $($TypeGroups.Count)")
+    $Report.Add("=" * 96)
+
+    if ($TypeGroups.Count -eq 0) {
+        $Report.Add("")
+        $Report.Add("No entries found.")
+        continue
+    }
+
+    foreach ($Group in $TypeGroups) {
+
+        $First = $Group.Group | Select-Object -First 1
+
+        $Servers = @(
+            $Group.Group |
+            Select-Object -ExpandProperty Server -Unique |
+            Sort-Object
+        )
+
+        $RegistryLocations = @(
+            $Group.Group |
+            Where-Object {
+                -not [string]::IsNullOrWhiteSpace($_.RegistryPath)
+            } |
+            Select-Object -ExpandProperty RegistryPath -Unique |
+            Sort-Object
+        )
+
+        $EntryNames = @(
+            $Group.Group |
+            Where-Object {
+                -not [string]::IsNullOrWhiteSpace($_.EntryName)
+            } |
+            Select-Object -ExpandProperty EntryName -Unique |
+            Sort-Object
+        )
+
+        $Report.Add("")
+        $Report.Add("-" * 96)
+        $Report.Add("TYPE        : $($First.Type)")
+        $Report.Add("TARGET      : $($First.Target)")
+        $Report.Add("SERVER COUNT: $($Servers.Count)")
+        $Report.Add("SERVERS     : $($Servers -join ', ')")
+
+        if ($EntryNames.Count -gt 0) {
+            $Report.Add("ENTRY NAME(S): $($EntryNames -join ', ')")
+        }
+
+        $Report.Add("")
+        $Report.Add("REGISTRY LOCATIONS:")
+
+        foreach ($RegistryLocation in $RegistryLocations) {
+            $Report.Add("  $RegistryLocation")
+        }
+
+        $Occurrences = @(
+            $Group.Group |
+            Sort-Object Server,RegistryPath,EntryName,SourceFile -Unique
+        )
+
+        $Report.Add("")
+        $Report.Add("UNIQUE OCCURRENCES: $($Occurrences.Count)")
+
+        foreach ($Occurrence in $Occurrences) {
+
+            $Report.Add("")
+            $Report.Add("  Server       : $($Occurrence.Server)")
+
+            if (-not [string]::IsNullOrWhiteSpace($Occurrence.RegistryPath)) {
+                $Report.Add("  Registry Path: $($Occurrence.RegistryPath)")
+            }
+
+            if (-not [string]::IsNullOrWhiteSpace($Occurrence.EntryName)) {
+                $Report.Add("  Entry        : $($Occurrence.EntryName)")
+            }
+
+            if (-not [string]::IsNullOrWhiteSpace($Occurrence.ServiceName)) {
+                $Report.Add("  Service      : $($Occurrence.ServiceName)")
+            }
+
+            if (-not [string]::IsNullOrWhiteSpace($Occurrence.TaskId)) {
+                $Report.Add("  Task ID      : $($Occurrence.TaskId)")
+            }
+
+            $Report.Add("  Source File  : $($Occurrence.SourceFile)")
+        }
+    }
+}
+
+$Report.Add("")
+$Report.Add("")
+$Report.Add("=" * 96)
+$Report.Add("SUMMARY")
+$Report.Add("=" * 96)
+$Report.Add("")
+
+foreach ($Type in @("Autorun","ServiceRegistry","TaskRegistry")) {
+    $Count = @(
+        $UniqueGroups |
+        Where-Object { $_.Group[0].Type -eq $Type }
+    ).Count
+
+    $Report.Add("${Type}: $Count unique target(s)")
+}
+
+$Report.Add("")
+$Report.Add("Total unique persistence targets: $($UniqueGroups.Count)")
+
+$OutputPath = Join-Path -Path $RootFolder -ChildPath $OutputFile
+
+try {
+    $Report |
+        Out-File `
+            -LiteralPath $OutputPath `
+            -Encoding UTF8 `
+            -Force
+
+    Write-Host ""
+    Write-Host ("=" * 76)
+    Write-Host "SCAN COMPLETE"
+    Write-Host ("=" * 76)
+    Write-Host ""
+    Write-Host ("Raw records    : " + $AllFindings.Count)
+    Write-Host ("Unique targets : " + $UniqueGroups.Count)
+    Write-Host ""
+    Write-Host "[+] Report created:"
+    Write-Host "    $OutputPath"
+    Write-Host ""
+}
+catch {
+    Write-Host ""
+    Write-Host "[!] ERROR: Unable to write report:"
+    Write-Host "    $($_.Exception.Message)"
+    Write-Host ""
+}
